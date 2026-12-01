@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:10:34.255312+00:00",
+  "updated_at": "2026-12-01T22:55:33.937804+00:00",
   "source": "Yahoo Finance via yfinance; unofficial, delayed quotes",
   "indices": [
     {
@@ -26,8 +26,8 @@
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "price": 2767.866,
-      "as_of": "2026-12-01T20:50:00+00:00",
+      "price": 2766.061,
+      "as_of": "2026-12-01T20:55:00+00:00",
       "session_date": "2026-12-01"
     },
     {
