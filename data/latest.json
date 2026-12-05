@@ -1,28 +1,28 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-04T01:39:30.397132+00:00",
+  "updated_at": "2026-12-05T00:31:38.920911+00:00",
   "source": "Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)",
   "stocks": [
     {
       "opportunity": {
-        "score": 39,
+        "score": 37,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 45",
-          "2.1% below one-year closing high",
-          "Forward/trailing P/E: 32.8",
+          "RSI(14): 38",
+          "3.5% below one-year closing high",
+          "Forward/trailing P/E: 32.7",
           "Above 50-day average"
         ],
-        "rsi": 44.5,
-        "drawdown_pct": -2.12
+        "rsi": 38.0,
+        "drawdown_pct": -3.53
       },
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "sector": "Technology",
-      "price": 350.95001220703125,
-      "as_of": "2026-12-02",
+      "price": 345.8699951171875,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 49,
+        "value": 50,
         "growth": 56,
         "income": 30,
         "speculative": 36
@@ -32,39 +32,39 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 38.624725,
-        "forward_pe": 32.806095,
-        "pb": 44.969532,
+        "pe": 38.51559,
+        "forward_pe": 32.713406,
+        "pb": 44.842476,
         "roe": 1.42257,
         "margin": 0.27604,
         "revenue_growth": 0.117,
         "earnings_growth": 0.141,
-        "dividend_yield": 0.003113737927057806,
+        "dividend_yield": 0.00312256049960968,
         "payout": 0.118,
-        "market_cap": 5040487530496.0
+        "market_cap": 5026245771264.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 56,
-        "label": "Wait / Higher Risk",
+        "score": 62,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 24",
-          "14.1% below one-year closing high",
-          "Forward/trailing P/E: 19.3",
+          "RSI(14): 16",
+          "18.9% below one-year closing high",
+          "Forward/trailing P/E: 18.6",
           "Below 50-day average"
         ],
-        "rsi": 24.2,
-        "drawdown_pct": -14.09
+        "rsi": 16.3,
+        "drawdown_pct": -18.88
       },
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "sector": "Technology",
-      "price": 476.5400085449219,
-      "as_of": "2026-12-02",
+      "price": 450.0,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 75,
+        "value": 76,
         "growth": 74,
         "income": 30,
         "speculative": 44
@@ -74,16 +74,16 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 24.379436,
-        "forward_pe": 19.299067,
-        "pb": 7.373364,
+        "pe": 23.486431,
+        "forward_pe": 18.573696,
+        "pb": 7.1032815,
         "roe": 0.34221,
         "margin": 0.41169998,
         "revenue_growth": 0.188,
         "earnings_growth": 0.323,
-        "dividend_yield": 0.008392027573804885,
+        "dividend_yield": 0.00871111111111111,
         "payout": 0.19,
-        "market_cap": 3468849577984.0
+        "market_cap": 3341787594752.0
       },
       "status": "Delayed public feed"
     },
@@ -92,21 +92,21 @@
         "score": 82,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 41",
-          "36.5% below one-year closing high",
-          "Forward/trailing P/E: 9.1",
+          "RSI(14): 40",
+          "41.9% below one-year closing high",
+          "Forward/trailing P/E: 8.4",
           "Below 50-day average"
         ],
-        "rsi": 40.6,
-        "drawdown_pct": -36.48
+        "rsi": 39.9,
+        "drawdown_pct": -41.89
       },
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Technology",
-      "price": 151.72000122070312,
-      "as_of": "2026-12-02",
+      "price": 138.80999755859375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 78,
+        "value": 79,
         "growth": 100,
         "income": 30,
         "speculative": 80
@@ -116,37 +116,37 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 16.172932,
-        "forward_pe": 9.067598,
-        "pb": 13.611463,
+        "pe": 14.909774,
+        "forward_pe": 8.359389,
+        "pb": 12.548364,
         "roe": 1.17364,
         "margin": 0.62535,
         "revenue_growth": 1.032,
         "earnings_growth": 1.077,
-        "dividend_yield": 0.006641429235571495,
+        "dividend_yield": 0.007204091924212953,
         "payout": 0.0354,
-        "market_cap": 3635813810176.0
+        "market_cap": 3351845011456.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 57,
+        "score": 52,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 48",
-          "7.6% below one-year closing high",
-          "Forward/trailing P/E: 23.7",
-          "Above 50-day average"
+          "RSI(14): 43",
+          "10.4% below one-year closing high",
+          "Forward/trailing P/E: 23.3",
+          "Below 50-day average"
         ],
-        "rsi": 47.7,
-        "drawdown_pct": -7.59
+        "rsi": 42.9,
+        "drawdown_pct": -10.39
       },
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 262.4700012207031,
-      "as_of": "2026-12-02",
+      "price": 254.52000427246094,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 68,
         "growth": 41,
@@ -155,42 +155,42 @@
       },
       "risk_score": 11,
       "risk": "Lower",
-      "entry_score": 80,
+      "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 20.919968,
-        "forward_pe": 23.684616,
-        "pb": 4.5594378,
+        "pe": 20.575586,
+        "forward_pe": 23.294724,
+        "pb": 4.4843807,
         "roe": 0.27416,
         "margin": 0.16900998,
         "revenue_growth": 0.121,
         "earnings_growth": -0.031,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 2798223884288.0
+        "market_cap": 2752159940608.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 74,
+        "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 49",
-          "27.5% below one-year closing high",
-          "Forward/trailing P/E: 18.9",
+          "RSI(14): 45",
+          "29.0% below one-year closing high",
+          "Forward/trailing P/E: 18.7",
           "Below 50-day average"
         ],
-        "rsi": 49.1,
-        "drawdown_pct": -27.48
+        "rsi": 44.9,
+        "drawdown_pct": -29.03
       },
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "sector": "Communication Services",
-      "price": 291.6300048828125,
-      "as_of": "2026-12-02",
+      "price": 285.3900146484375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 79,
+        "value": 80,
         "growth": 55,
         "income": 30,
         "speculative": 34
@@ -200,16 +200,16 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 15.130186,
-        "forward_pe": 18.933367,
-        "pb": 5.437684,
+        "pe": 14.902873,
+        "forward_pe": 18.656136,
+        "pb": 5.3198752,
         "roe": 0.44286,
         "margin": 0.50031,
         "revenue_growth": 0.247,
-        "earnings_growth": -0.253,
-        "dividend_yield": 0.003016694662507285,
+        "earnings_growth": -0.262,
+        "dividend_yield": 0.0030834997722414942,
         "payout": 0.044899996,
-        "market_cap": 3586282487808.0
+        "market_cap": 3508584841216.0
       },
       "status": "Delayed public feed"
     },
@@ -218,19 +218,19 @@
         "score": 75,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 54",
-          "16.9% below one-year closing high",
+          "RSI(14): 46",
+          "19.5% below one-year closing high",
           "Forward/trailing P/E: 17.6",
           "Below 50-day average"
         ],
-        "rsi": 54.2,
-        "drawdown_pct": -16.88
+        "rsi": 46.1,
+        "drawdown_pct": -19.53
       },
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
       "sector": "Communication Services",
-      "price": 646.2999877929688,
-      "as_of": "2026-12-02",
+      "price": 625.7000122070312,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 79,
         "growth": 91,
@@ -239,40 +239,40 @@
       },
       "risk_score": 6,
       "risk": "Lower",
-      "entry_score": 50,
+      "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 21.409418,
-        "forward_pe": 17.58955,
-        "pb": 5.888408,
+        "pe": 20.643353,
+        "forward_pe": 17.596613,
+        "pb": 5.8714237,
         "roe": 0.32264,
         "margin": 0.31145,
         "revenue_growth": 0.261,
         "earnings_growth": 2.648,
-        "dividend_yield": 0.0033465602141798537,
+        "dividend_yield": 0.003356241010068723,
         "payout": 0.0716,
-        "market_cap": 1604066869248.0
+        "market_cap": 1599440158720.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 45,
+        "score": 46,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 37",
-          "2.9% below one-year closing high",
-          "Forward/trailing P/E: 25.2",
+          "RSI(14): 39",
+          "1.9% below one-year closing high",
+          "Forward/trailing P/E: 25.5",
           "Above 50-day average"
         ],
-        "rsi": 37.1,
-        "drawdown_pct": -2.86
+        "rsi": 39.4,
+        "drawdown_pct": -1.85
       },
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway Inc. New",
       "sector": "Financial Services",
-      "price": 575.9600219726562,
-      "as_of": "2026-12-02",
+      "price": 581.9500122070312,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 64,
         "growth": 32,
@@ -284,79 +284,79 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 16.077806,
-        "forward_pe": 25.177261,
-        "pb": 0.0010709286,
+        "pe": 16.287434,
+        "forward_pe": 25.505531,
+        "pb": 0.0010848917,
         "roe": 0.10574,
         "margin": 0.19497,
         "revenue_growth": 0.112,
         "earnings_growth": -0.276,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 1220451368960.0
+        "market_cap": 1236364034048.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 84,
-        "label": "Potential Buying Opportunity",
+        "score": 79,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 49",
-          "29.1% below one-year closing high",
-          "Forward/trailing P/E: 17.8",
-          "Above 50-day average"
+          "RSI(14): 42",
+          "33.9% below one-year closing high",
+          "Forward/trailing P/E: 16.4",
+          "Below 50-day average"
         ],
-        "rsi": 48.7,
-        "drawdown_pct": -29.08
+        "rsi": 41.7,
+        "drawdown_pct": -33.91
       },
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
       "sector": "Technology",
-      "price": 340.3599853515625,
-      "as_of": "2026-12-02",
+      "price": 317.17999267578125,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 67,
+        "value": 68,
         "growth": 100,
         "income": 30,
         "speculative": 80
       },
       "risk_score": 8,
       "risk": "Lower",
-      "entry_score": 55,
+      "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 43.943806,
-        "forward_pe": 17.79799,
-        "pb": 16.477348,
+        "pe": 38.44606,
+        "forward_pe": 16.428988,
+        "pb": 15.1891575,
         "roe": 0.44245,
         "margin": 0.42944,
         "revenue_growth": 0.855,
         "earnings_growth": 2.153,
-        "dividend_yield": 0.007556382236689143,
+        "dividend_yield": 0.008197238161296425,
         "payout": 0.32439998,
-        "market_cap": 1642510548992.0
+        "market_cap": 1514099965952.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 35,
+        "score": 39,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 61",
-          "13.3% below one-year closing high",
-          "Forward/trailing P/E: 196.3",
+          "RSI(14): 57",
+          "16.2% below one-year closing high",
+          "Forward/trailing P/E: 190.2",
           "Above 50-day average"
         ],
-        "rsi": 60.8,
-        "drawdown_pct": -13.33
+        "rsi": 56.5,
+        "drawdown_pct": -16.17
       },
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 424.5899963378906,
-      "as_of": "2026-12-02",
+      "price": 410.6499938964844,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 14,
         "growth": 10,
@@ -368,37 +368,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 466.76923,
-        "forward_pe": 196.30463,
-        "pb": 18.804676,
+        "pe": 451.2637,
+        "forward_pe": 190.18442,
+        "pb": 18.180008,
         "roe": 0.03844,
         "margin": 0.031070001,
         "revenue_growth": -0.002,
         "earnings_growth": -0.436,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 1678973468672.0
+        "market_cap": 1623200104448.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 61,
+        "score": 62,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 34",
-          "10.5% below one-year closing high",
-          "Forward/trailing P/E: 12.5",
+          "RSI(14): 26",
+          "12.5% below one-year closing high",
+          "Forward/trailing P/E: 12.4",
           "Below 50-day average"
         ],
-        "rsi": 33.7,
-        "drawdown_pct": -10.53
+        "rsi": 26.2,
+        "drawdown_pct": -12.53
       },
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
       "sector": "Financial Services",
-      "price": 325.1000061035156,
-      "as_of": "2026-12-02",
+      "price": 317.8500061035156,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 80,
         "growth": 48,
@@ -407,19 +407,19 @@
       },
       "risk_score": 20,
       "risk": "Lower",
-      "entry_score": 50,
+      "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 13.46099,
-        "forward_pe": 12.496315,
-        "pb": 2.4256787,
+        "pe": 13.332634,
+        "forward_pe": 12.38349,
+        "pb": 2.402549,
         "roe": 0.18013,
         "margin": 0.34592,
         "revenue_growth": 0.102,
         "earnings_growth": 0.099,
-        "dividend_yield": 0.020566513975881086,
+        "dividend_yield": 0.02076451156205757,
         "payout": 0.258,
-        "market_cap": 852211662848.0
+        "market_cap": 844085526528.0
       },
       "status": "Delayed public feed"
     },
@@ -428,19 +428,19 @@
         "score": 52,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "0.6% below one-year closing high",
+          "RSI(14): 54",
+          "1.1% below one-year closing high",
           "Forward/trailing P/E: 25.1",
           "Above 50-day average"
         ],
-        "rsi": 54.9,
-        "drawdown_pct": -0.61
+        "rsi": 53.8,
+        "drawdown_pct": -1.1
       },
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financial Services",
-      "price": 433.1099853515625,
-      "as_of": "2026-12-02",
+      "price": 430.9700012207031,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 59,
         "growth": 62,
@@ -452,37 +452,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 34.929382,
-        "forward_pe": 25.117641,
-        "pb": 22.451609,
+        "pe": 34.98133,
+        "forward_pe": 25.14352,
+        "pb": 22.485,
         "roe": 0.63507,
         "margin": 0.51203996,
         "revenue_growth": 0.132,
         "earnings_growth": 0.219,
-        "dividend_yield": 0.0072502498082866644,
+        "dividend_yield": 0.007239483026660788,
         "payout": 0.2175,
-        "market_cap": 802909716480.0
+        "market_cap": 804103847936.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 61,
+        "score": 60,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 34",
-          "17.2% below one-year closing high",
-          "Forward/trailing P/E: 15.5",
+          "RSI(14): 33",
+          "16.5% below one-year closing high",
+          "Forward/trailing P/E: 15.4",
           "Below 50-day average"
         ],
-        "rsi": 33.9,
-        "drawdown_pct": -17.16
+        "rsi": 33.3,
+        "drawdown_pct": -16.49
       },
       "ticker": "UNH",
       "name": "UnitedHealth Group Incorporated",
       "sector": "Healthcare",
-      "price": 359.25,
-      "as_of": "2026-12-02",
+      "price": 362.1600036621094,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 63,
         "growth": 49,
@@ -494,37 +494,37 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 20.717464,
-        "forward_pe": 15.467344,
-        "pb": 3.3153396,
+        "pe": 20.671232,
+        "forward_pe": 15.432828,
+        "pb": 3.307941,
         "roe": 0.15773,
         "margin": 0.03529,
         "revenue_growth": -0.004,
         "earnings_growth": 0.761,
-        "dividend_yield": 0.025566851254924645,
+        "dividend_yield": 0.025624033576319854,
         "payout": 0.5171,
-        "market_cap": 325229314048.0
+        "market_cap": 324503535616.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 69,
+        "score": 65,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 45",
-          "12.4% below one-year closing high",
-          "Forward/trailing P/E: 12.9",
+          "RSI(14): 35",
+          "12.8% below one-year closing high",
+          "Forward/trailing P/E: 13.0",
           "Below 50-day average"
         ],
-        "rsi": 44.9,
-        "drawdown_pct": -12.37
+        "rsi": 35.3,
+        "drawdown_pct": -12.78
       },
       "ticker": "XOM",
       "name": "ExxonMobil Holdings Corporation",
       "sector": "Energy",
-      "price": 163.05999755859375,
-      "as_of": "2026-12-02",
+      "price": 162.3000030517578,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 73,
         "growth": 86,
@@ -536,37 +536,37 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 16.60185,
-        "forward_pe": 12.924861,
-        "pb": 2.4766333,
+        "pe": 16.69753,
+        "forward_pe": 12.99935,
+        "pb": 2.4909067,
         "roe": 0.15528,
         "margin": 0.10463,
         "revenue_growth": 0.326,
         "earnings_growth": 1.114,
-        "dividend_yield": 0.026522897688541863,
+        "dividend_yield": 0.026370918052988294,
         "payout": 0.4239,
-        "market_cap": 658264096768.0
+        "market_cap": 662057844736.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 50,
+        "score": 49,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "0.1% below one-year closing high",
+          "RSI(14): 53",
+          "0.7% below one-year closing high",
           "Forward/trailing P/E: 28.8",
           "Above 50-day average"
         ],
-        "rsi": 55.2,
-        "drawdown_pct": -0.07
+        "rsi": 53.4,
+        "drawdown_pct": -0.69
       },
       "ticker": "MA",
       "name": "Mastercard Incorporated",
       "sector": "Financial Services",
-      "price": 672.1900024414062,
-      "as_of": "2026-12-02",
+      "price": 668.0599975585938,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 47,
         "growth": 63,
@@ -578,16 +578,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 35.022583,
-        "forward_pe": 28.755735,
-        "pb": 86.12037,
+        "pe": 34.95866,
+        "forward_pe": 28.84424,
+        "pb": 86.27922,
         "roe": 2.31366,
         "margin": 0.46732,
         "revenue_growth": 0.14,
         "earnings_growth": 0.217,
-        "dividend_yield": 0.005998530360061784,
+        "dividend_yield": 0.0059874861539382694,
         "payout": 0.17629999,
-        "market_cap": 580926373888.0
+        "market_cap": 581997953024.0
       },
       "status": "Delayed public feed"
     },
@@ -596,19 +596,19 @@
         "score": 37,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 62",
-          "0.7% below one-year closing high",
-          "Forward/trailing P/E: 43.7",
+          "RSI(14): 61",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 44.1",
           "Above 50-day average"
         ],
-        "rsi": 62.4,
-        "drawdown_pct": -0.69
+        "rsi": 61.4,
+        "drawdown_pct": 0.0
       },
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
       "sector": "Consumer Defensive",
-      "price": 1090.2900390625,
-      "as_of": "2026-12-02",
+      "price": 1105.0400390625,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 30,
         "growth": 44,
@@ -620,41 +620,41 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 52.229855,
-        "forward_pe": 43.70551,
-        "pb": 13.560064,
+        "pe": 53.357803,
+        "forward_pe": 44.09577,
+        "pb": 13.681148,
         "roe": 0.28402,
         "margin": 0.03043,
         "revenue_growth": 0.111,
         "earnings_growth": 0.15,
-        "dividend_yield": 0.005368588280408305,
+        "dividend_yield": 0.005321074350249764,
         "payout": 0.2669,
-        "market_cap": 485341855744.0
+        "market_cap": 489675653120.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 50,
+        "score": 52,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "6.9% below one-year closing high",
-          "Forward/trailing P/E: 22.6",
+          "RSI(14): 61",
+          "6.2% below one-year closing high",
+          "Forward/trailing P/E: 22.8",
           "Above 50-day average"
         ],
-        "rsi": 55.1,
-        "drawdown_pct": -6.9
+        "rsi": 60.8,
+        "drawdown_pct": -6.17
       },
       "ticker": "HD",
       "name": "Home Depot, Inc. (The)",
       "sector": "Consumer Cyclical",
-      "price": 356.3299865722656,
-      "as_of": "2026-12-02",
+      "price": 356.7900085449219,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 44,
         "growth": 34,
-        "income": 51,
+        "income": 50,
         "speculative": 27
       },
       "risk_score": 52,
@@ -662,16 +662,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 24.643751,
-        "forward_pe": 22.635435,
-        "pb": 19.530544,
+        "pe": 24.70845,
+        "forward_pe": 22.757904,
+        "pb": 19.636213,
         "roe": 0.94803,
         "margin": 0.08375,
         "revenue_growth": 0.049,
         "earnings_growth": 0.028,
-        "dividend_yield": 0.02626313861414039,
+        "dividend_yield": 0.026121808346646486,
         "payout": 0.6451,
-        "market_cap": 354107817984.0
+        "market_cap": 356023697408.0
       },
       "status": "Delayed public feed"
     },
@@ -680,19 +680,19 @@
         "score": 59,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 67",
+          "RSI(14): 66",
           "-0.0% below one-year closing high",
           "Forward/trailing P/E: 23.6",
           "Above 50-day average"
         ],
-        "rsi": 67.0,
+        "rsi": 66.0,
         "drawdown_pct": 0.0
       },
       "ticker": "PG",
       "name": "Procter & Gamble Company (The)",
       "sector": "Consumer Defensive",
-      "price": 174.32000732421875,
-      "as_of": "2026-12-02",
+      "price": 175.8800048828125,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 64,
         "growth": 37,
@@ -704,37 +704,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 26.378012,
-        "forward_pe": 23.571701,
-        "pb": 7.469402,
+        "pe": 26.487953,
+        "forward_pe": 23.647255,
+        "pb": 7.5005336,
         "roe": 0.29609,
         "margin": 0.18229,
         "revenue_growth": 0.04,
         "earnings_growth": 0.008,
-        "dividend_yield": 0.024835854981444472,
+        "dividend_yield": 0.02473277234478053,
         "payout": 0.6462,
-        "market_cap": 405959671808.0
+        "market_cap": 407651680256.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 49,
+        "score": 47,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 39",
-          "5.9% below one-year closing high",
-          "Forward/trailing P/E: 22.9",
+          "RSI(14): 35",
+          "5.6% below one-year closing high",
+          "Forward/trailing P/E: 23.2",
           "Above 50-day average"
         ],
-        "rsi": 38.7,
-        "drawdown_pct": -5.91
+        "rsi": 34.7,
+        "drawdown_pct": -5.64
       },
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
       "sector": "Healthcare",
-      "price": 267.5299987792969,
-      "as_of": "2026-12-02",
+      "price": 268.2900085449219,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 57,
         "growth": 28,
@@ -746,16 +746,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 40.118362,
-        "forward_pe": 22.866365,
-        "pb": 7.805728,
+        "pe": 40.711685,
+        "forward_pe": 23.204544,
+        "pb": 7.9211698,
         "roe": 0.20018,
         "margin": 0.16203,
         "revenue_growth": 0.059,
         "earnings_growth": -0.959,
-        "dividend_yield": 0.020273848248732886,
+        "dividend_yield": 0.019978381601997837,
         "payout": 0.80120003,
-        "market_cap": 636444737536.0
+        "market_cap": 645857280000.0
       },
       "status": "Delayed public feed"
     },
@@ -764,23 +764,23 @@
         "score": 57,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 40",
-          "4.7% below one-year closing high",
-          "Forward/trailing P/E: 17.6",
+          "RSI(14): 44",
+          "3.6% below one-year closing high",
+          "Forward/trailing P/E: 17.9",
           "Above 50-day average"
         ],
-        "rsi": 40.5,
-        "drawdown_pct": -4.69
+        "rsi": 44.5,
+        "drawdown_pct": -3.57
       },
       "ticker": "ABBV",
       "name": "AbbVie Inc.",
       "sector": "Healthcare",
-      "price": 286.20001220703125,
-      "as_of": "2026-12-02",
+      "price": 289.54998779296875,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 69,
         "growth": 66,
-        "income": 37,
+        "income": 36,
         "speculative": 49
       },
       "risk_score": 35,
@@ -788,39 +788,39 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 49.072166,
-        "forward_pe": 17.610334,
-        "pb": -110.1427,
+        "pe": 49.750854,
+        "forward_pe": 17.853893,
+        "pb": -111.66602,
         "roe": null,
         "margin": 0.15666,
         "revenue_growth": 0.103,
         "earnings_growth": 22.821,
-        "dividend_yield": 0.024229691876750697,
+        "dividend_yield": 0.023899153859437056,
         "payout": 1.1735,
-        "market_cap": 504831213568.0
+        "market_cap": 511813255168.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 31,
+        "score": 28,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 52",
-          "5.4% below one-year closing high",
-          "Forward/trailing P/E: 39.1",
+          "RSI(14): 46",
+          "5.3% below one-year closing high",
+          "Forward/trailing P/E: 39.3",
           "Above 50-day average"
         ],
-        "rsi": 52.5,
-        "drawdown_pct": -5.41
+        "rsi": 46.4,
+        "drawdown_pct": -5.32
       },
       "ticker": "WMT",
       "name": "Walmart Inc.",
       "sector": "Consumer Defensive",
-      "price": 126.63999938964844,
-      "as_of": "2026-12-02",
+      "price": 126.76000213623047,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 27,
+        "value": 26,
         "growth": 21,
         "income": 30,
         "speculative": 20
@@ -830,39 +830,39 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 47.742424,
-        "forward_pe": 39.06182,
-        "pb": 9.9738865,
+        "pe": 45.927536,
+        "forward_pe": 39.265247,
+        "pb": 10.248201,
         "roe": 0.20552999,
         "margin": 0.02802,
         "revenue_growth": 0.052,
         "earnings_growth": -0.195,
-        "dividend_yield": 0.007854649317676928,
+        "dividend_yield": 0.007810034711265383,
         "payout": 0.3731,
-        "market_cap": 998044008448.0
+        "market_cap": 1003745312768.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 69,
+        "score": 70,
         "label": "Worth Watching",
         "reasons": [
           "RSI(14): 35",
-          "44.2% below one-year closing high",
-          "Forward/trailing P/E: 15.9",
+          "46.2% below one-year closing high",
+          "Forward/trailing P/E: 15.4",
           "Below 50-day average"
         ],
-        "rsi": 34.8,
-        "drawdown_pct": -44.15
+        "rsi": 35.3,
+        "drawdown_pct": -46.21
       },
       "ticker": "NFLX",
       "name": "Netflix, Inc.",
       "sector": "Communication Services",
-      "price": 60.20000076293945,
-      "as_of": "2026-12-02",
+      "price": 57.97999954223633,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 75,
+        "value": 77,
         "growth": 75,
         "income": 0,
         "speculative": 44
@@ -872,39 +872,39 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 17.277456,
-        "forward_pe": 15.861686,
-        "pb": 8.381941,
+        "pe": 16.757225,
+        "forward_pe": 15.384085,
+        "pb": 8.129557,
         "roe": 0.53463,
         "margin": 0.29691,
         "revenue_growth": 0.118,
         "earnings_growth": 0.475,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 245476163584.0
+        "market_cap": 238084784128.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 77,
+        "score": 76,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 32",
-          "56.5% below one-year closing high",
-          "Forward/trailing P/E: 9.7",
+          "RSI(14): 29",
+          "60.4% below one-year closing high",
+          "Forward/trailing P/E: 8.8",
           "Below 50-day average"
         ],
-        "rsi": 32.1,
-        "drawdown_pct": -56.49
+        "rsi": 29.2,
+        "drawdown_pct": -60.42
       },
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
-      "price": 107.19000244140625,
-      "as_of": "2026-12-02",
+      "price": 97.5199966430664,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 80,
+        "value": 82,
         "growth": 94,
         "income": 42,
         "speculative": 55
@@ -914,16 +914,16 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 16.87931,
-        "forward_pe": 9.737938,
-        "pb": 5.26756,
+        "pe": 15.285266,
+        "forward_pe": 8.818308,
+        "pb": 4.7701035,
         "roe": 0.41192,
         "margin": 0.2636,
         "revenue_growth": 0.296,
         "earnings_growth": 0.545,
-        "dividend_yield": 0.018571826539140125,
+        "dividend_yield": 0.020508613617719443,
         "payout": 0.31350002,
-        "market_cap": 335745974272.0
+        "market_cap": 304038871040.0
       },
       "status": "Delayed public feed"
     },
@@ -932,63 +932,63 @@
         "score": 71,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 30",
-          "27.2% below one-year closing high",
-          "Forward/trailing P/E: 11.4",
+          "RSI(14): 25",
+          "31.8% below one-year closing high",
+          "Forward/trailing P/E: 11.2",
           "Below 50-day average"
         ],
-        "rsi": 29.7,
-        "drawdown_pct": -27.25
+        "rsi": 24.8,
+        "drawdown_pct": -31.84
       },
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
       "sector": "Technology",
-      "price": 192.3699951171875,
-      "as_of": "2026-12-02",
+      "price": 180.22999572753906,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 78,
         "growth": 71,
         "income": 30,
         "speculative": 51
       },
-      "risk_score": 21,
+      "risk_score": 22,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 16.640583,
-        "forward_pe": 11.40592,
-        "pb": 3.9217706,
+        "pe": 16.489477,
+        "forward_pe": 11.241533,
+        "pb": 3.8649426,
         "roe": 0.19381,
         "margin": 0.2199,
         "revenue_growth": 0.108,
         "earnings_growth": 1.189,
-        "dividend_yield": 0.00962379702537183,
+        "dividend_yield": 0.00976529989457915,
         "payout": 0.1566,
-        "market_cap": 150510239744.0
+        "market_cap": 143463071744.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 64,
+        "score": 67,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 38",
-          "29.5% below one-year closing high",
-          "Forward/trailing P/E: 27.9",
+          "RSI(14): 39",
+          "30.5% below one-year closing high",
+          "Forward/trailing P/E: 25.6",
           "Below 50-day average"
         ],
-        "rsi": 37.7,
-        "drawdown_pct": -29.51
+        "rsi": 39.0,
+        "drawdown_pct": -30.53
       },
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
-      "price": 457.75,
-      "as_of": "2026-12-02",
+      "price": 451.1400146484375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 41,
+        "value": 46,
         "growth": 90,
         "income": 0,
         "speculative": 68
@@ -998,37 +998,37 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 104.79274,
-        "forward_pe": 27.854324,
-        "pb": 11.760629,
+        "pe": 96.397446,
+        "forward_pe": 25.577368,
+        "pb": 10.818446,
         "roe": 0.1196,
         "margin": 0.16769,
         "revenue_growth": 0.447,
         "earnings_growth": 0.938,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 811693834240.0
+        "market_cap": 746666328064.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 78,
+        "score": 74,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 39",
-          "37.7% below one-year closing high",
-          "Forward/trailing P/E: 7.9",
+          "RSI(14): 31",
+          "38.9% below one-year closing high",
+          "Forward/trailing P/E: 8.0",
           "Below 50-day average"
         ],
-        "rsi": 38.8,
-        "drawdown_pct": -37.68
+        "rsi": 31.5,
+        "drawdown_pct": -38.86
       },
       "ticker": "ADBE",
       "name": "Adobe Inc.",
       "sector": "Technology",
-      "price": 222.80999755859375,
-      "as_of": "2026-12-02",
+      "price": 218.60000610351562,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 86,
         "growth": 55,
@@ -1040,39 +1040,39 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 12.161363,
-        "forward_pe": 7.9471874,
-        "pb": 7.2393394,
+        "pe": 12.205472,
+        "forward_pe": 7.953881,
+        "pb": 7.265597,
         "roe": 0.61902,
         "margin": 0.28048,
         "revenue_growth": 0.129,
         "earnings_growth": 0.105,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 84771651584.0
+        "market_cap": 85079121920.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 74,
+        "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 35",
-          "24.8% below one-year closing high",
-          "Forward/trailing P/E: 9.2",
+          "RSI(14): 25",
+          "27.4% below one-year closing high",
+          "Forward/trailing P/E: 9.0",
           "Below 50-day average"
         ],
-        "rsi": 35.4,
-        "drawdown_pct": -24.78
+        "rsi": 25.0,
+        "drawdown_pct": -27.42
       },
       "ticker": "BAC",
       "name": "Bank of America Corporation",
       "sector": "Financial Services",
-      "price": 48.5,
-      "as_of": "2026-12-02",
+      "price": 46.79999923706055,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 80,
+        "value": 81,
         "growth": 27,
         "income": 60,
         "speculative": 26
@@ -1082,39 +1082,39 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 11.334129,
-        "forward_pe": 9.171849,
-        "pb": 1.2097822,
+        "pe": 11.414634,
+        "forward_pe": 9.048706,
+        "pb": 1.1922047,
         "roe": 0.1073,
         "margin": 0.28064,
         "revenue_growth": 0.034,
         "earnings_growth": -0.125,
-        "dividend_yield": 0.02695304274584123,
+        "dividend_yield": 0.027350427350427354,
         "payout": 0.2762,
-        "market_cap": 327690944512.0
+        "market_cap": 322929786880.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 45,
+        "score": 42,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 41",
-          "4.4% below one-year closing high",
-          "Forward/trailing P/E: 26.8",
+          "RSI(14): 38",
+          "3.2% below one-year closing high",
+          "Forward/trailing P/E: 27.1",
           "Above 50-day average"
         ],
-        "rsi": 40.5,
-        "drawdown_pct": -4.4
+        "rsi": 37.7,
+        "drawdown_pct": -3.25
       },
       "ticker": "KO",
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Defensive",
-      "price": 94.58000183105469,
-      "as_of": "2026-12-02",
+      "price": 95.72000122070312,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 57,
+        "value": 56,
         "growth": 48,
         "income": 46,
         "speculative": 33
@@ -1124,79 +1124,79 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 27.97935,
-        "forward_pe": 26.84201,
-        "pb": 10.918613,
+        "pe": 28.235989,
+        "forward_pe": 27.088217,
+        "pb": 11.018764,
         "roe": 0.40592998,
         "margin": 0.28654,
         "revenue_growth": 0.074,
         "earnings_growth": 0.083,
-        "dividend_yield": 0.02235108065366368,
+        "dividend_yield": 0.022147931466778105,
         "payout": 0.6195,
-        "market_cap": 408035426304.0
+        "market_cap": 411778088960.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 64,
+        "score": 61,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 44",
-          "14.6% below one-year closing high",
-          "Forward/trailing P/E: 16.2",
+          "RSI(14): 33",
+          "16.5% below one-year closing high",
+          "Forward/trailing P/E: 16.1",
           "Above 50-day average"
         ],
-        "rsi": 44.4,
-        "drawdown_pct": -14.56
+        "rsi": 32.9,
+        "drawdown_pct": -16.49
       },
       "ticker": "PEP",
       "name": "Pepsico, Inc.",
       "sector": "Consumer Defensive",
-      "price": 141.3699951171875,
-      "as_of": "2026-12-02",
+      "price": 138.1699981689453,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 60,
         "growth": 45,
         "income": 57,
         "speculative": 31
       },
-      "risk_score": 43,
+      "risk_score": 44,
       "risk": "Moderate",
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 17.548428,
-        "forward_pe": 16.233683,
-        "pb": 8.536376,
+        "pe": 17.379875,
+        "forward_pe": 16.08238,
+        "pb": 8.454384,
         "roe": 0.52187,
         "margin": 0.11091,
         "revenue_growth": 0.056,
         "earnings_growth": 0.174,
-        "dividend_yield": 0.042434234105082076,
+        "dividend_yield": 0.042845769703987846,
         "payout": 0.7302,
-        "market_cap": 190116003840.0
+        "market_cap": 188289941504.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 77,
-        "label": "Potential Buying Opportunity",
+        "score": 65,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 56",
-          "7.7% below one-year closing high",
-          "Forward/trailing P/E: 12.9",
-          "Above 50-day average"
+          "RSI(14): 41",
+          "9.1% below one-year closing high",
+          "Forward/trailing P/E: 12.8",
+          "Below 50-day average"
         ],
-        "rsi": 56.1,
-        "drawdown_pct": -7.67
+        "rsi": 40.6,
+        "drawdown_pct": -9.11
       },
       "ticker": "CVX",
       "name": "Chevron Corporation",
       "sector": "Energy",
-      "price": 215.6699981689453,
-      "as_of": "2026-12-02",
+      "price": 212.30999755859375,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 73,
         "growth": 88,
@@ -1205,82 +1205,82 @@
       },
       "risk_score": 11,
       "risk": "Lower",
-      "entry_score": 80,
+      "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 15.475947,
-        "forward_pe": 12.882781,
-        "pb": 2.13202,
+        "pe": 15.832214,
+        "forward_pe": 12.822348,
+        "pb": 2.131819,
         "roe": 0.13853,
         "margin": 0.11923,
         "revenue_growth": 0.348,
         "earnings_growth": 1.78,
-        "dividend_yield": 0.03353270851975698,
+        "dividend_yield": 0.03353586736376054,
         "payout": 0.5176,
-        "market_cap": 414309679104.0
+        "market_cap": 414270652416.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 49,
+        "score": 55,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 43",
-          "8.2% below one-year closing high",
-          "Forward/trailing P/E: 15.9",
-          "Below 50-day average"
+          "RSI(14): 45",
+          "7.1% below one-year closing high",
+          "Forward/trailing P/E: 16.1",
+          "Above 50-day average"
         ],
-        "rsi": 42.7,
-        "drawdown_pct": -8.24
+        "rsi": 44.9,
+        "drawdown_pct": -7.05
       },
       "ticker": "MRK",
       "name": "Merck & Company, Inc.",
       "sector": "Healthcare",
-      "price": 142.72000122070312,
-      "as_of": "2026-12-02",
+      "price": 144.55999755859375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 45,
+        "value": 44,
         "growth": 16,
         "income": 36,
         "speculative": 22
       },
       "risk_score": 41,
       "risk": "Moderate",
-      "entry_score": 50,
+      "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 142.75,
-        "forward_pe": 15.939141,
-        "pb": 7.8438377,
+        "pe": 146.0202,
+        "forward_pe": 16.124985,
+        "pb": 7.9432936,
         "roe": 0.05057,
         "margin": 0.03641,
         "revenue_growth": 0.047,
         "earnings_growth": -0.12,
-        "dividend_yield": 0.024658493870402802,
+        "dividend_yield": 0.024349750968456003,
         "payout": 3.4343,
-        "market_cap": 351913836544.0
+        "market_cap": 356375920640.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 77,
-        "label": "Worth Watching",
+        "score": 84,
+        "label": "Potential Buying Opportunity",
         "reasons": [
-          "RSI(14): 51",
-          "21.4% below one-year closing high",
-          "Forward/trailing P/E: 18.0",
-          "Below 50-day average"
+          "RSI(14): 70",
+          "15.2% below one-year closing high",
+          "Forward/trailing P/E: 18.1",
+          "Above 50-day average"
         ],
-        "rsi": 51.0,
-        "drawdown_pct": -21.37
+        "rsi": 69.6,
+        "drawdown_pct": -15.16
       },
       "ticker": "CSCO",
       "name": "Cisco Systems, Inc.",
       "sector": "Technology",
-      "price": 101.44000244140625,
-      "as_of": "2026-12-02",
+      "price": 109.45999908447266,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 72,
         "growth": 88,
@@ -1289,19 +1289,19 @@
       },
       "risk_score": 11,
       "risk": "Lower",
-      "entry_score": 25,
+      "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 29.005318,
-        "forward_pe": 18.028383,
-        "pb": 8.315669,
+        "pe": 29.111702,
+        "forward_pe": 18.0721,
+        "pb": 8.3461685,
         "roe": 0.3038,
         "margin": 0.22341,
         "revenue_growth": 0.244,
         "earnings_growth": 0.583,
-        "dividend_yield": 0.015404364569961488,
+        "dividend_yield": 0.015348072355198247,
         "payout": 0.4441,
-        "market_cap": 429963378688.0
+        "market_cap": 431540371456.0
       },
       "status": "Delayed public feed"
     },
@@ -1310,19 +1310,19 @@
         "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 53",
-          "22.2% below one-year closing high",
-          "Forward/trailing P/E: 20.7",
+          "RSI(14): 64",
+          "16.6% below one-year closing high",
+          "Forward/trailing P/E: 20.4",
           "Above 50-day average"
         ],
-        "rsi": 53.5,
-        "drawdown_pct": -22.17
+        "rsi": 64.0,
+        "drawdown_pct": -16.64
       },
       "ticker": "IBM",
       "name": "International Business Machines",
       "sector": "Technology",
-      "price": 252.66000366210938,
-      "as_of": "2026-12-02",
+      "price": 270.6099853515625,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 62,
         "growth": 50,
@@ -1334,37 +1334,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 23.436007,
-        "forward_pe": 20.741272,
-        "pb": 7.3050537,
+        "pe": 21.240973,
+        "forward_pe": 20.434685,
+        "pb": 7.1970744,
         "roe": 0.34769002,
         "margin": 0.15989,
         "revenue_growth": 0.047,
         "earnings_growth": 0.25,
-        "dividend_yield": 0.02461135180398296,
+        "dividend_yield": 0.024980599386571076,
         "payout": 0.5751,
-        "market_cap": 259596353536.0
+        "market_cap": 255759138816.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 41,
+        "score": 45,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 47",
-          "11.2% below one-year closing high",
-          "Forward/trailing P/E: 36.5",
+          "RSI(14): 54",
+          "11.5% below one-year closing high",
+          "Forward/trailing P/E: 36.2",
           "Above 50-day average"
         ],
-        "rsi": 47.1,
-        "drawdown_pct": -11.16
+        "rsi": 53.6,
+        "drawdown_pct": -11.51
       },
       "ticker": "GE",
       "name": "GE Aerospace",
       "sector": "Industrials",
-      "price": 338.1600036621094,
-      "as_of": "2026-12-02",
+      "price": 336.82000732421875,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 40,
         "growth": 53,
@@ -1376,16 +1376,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 38.804573,
-        "forward_pe": 36.500496,
-        "pb": 20.02477,
+        "pe": 38.493713,
+        "forward_pe": 36.208096,
+        "pb": 19.864355,
         "roe": 0.50165004,
         "margin": 0.17313999,
         "revenue_growth": 0.159,
         "earnings_growth": 0.089,
-        "dividend_yield": 0.005536902868586911,
+        "dividend_yield": 0.005581616293569265,
         "payout": 0.2023,
-        "market_cap": 350864310272.0
+        "market_cap": 348053602304.0
       },
       "status": "Delayed public feed"
     },
@@ -1394,21 +1394,21 @@
         "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 46",
+          "RSI(14): 47",
           "44.7% below one-year closing high",
-          "Forward/trailing P/E: 18.5",
+          "Forward/trailing P/E: 18.2",
           "Below 50-day average"
         ],
-        "rsi": 46.0,
-        "drawdown_pct": -44.72
+        "rsi": 46.7,
+        "drawdown_pct": -44.7
       },
       "ticker": "CAT",
       "name": "Caterpillar, Inc.",
       "sector": "Industrials",
-      "price": 586.1599731445312,
-      "as_of": "2026-12-02",
+      "price": 586.4400024414062,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 54,
+        "value": 55,
         "growth": 75,
         "income": 45,
         "speculative": 45
@@ -1418,37 +1418,37 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 23.395212,
-        "forward_pe": 18.53543,
-        "pb": 12.697239,
+        "pe": 23.0157,
+        "forward_pe": 18.234753,
+        "pb": 12.491266,
         "roe": 0.56135,
         "margin": 0.15212,
         "revenue_growth": 0.173,
         "earnings_growth": 0.461,
-        "dividend_yield": 0.01093757863481572,
+        "dividend_yield": 0.011117931928245003,
         "payout": 0.24180001,
-        "market_cap": 272776462336.0
+        "market_cap": 268351537152.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 71,
+        "score": 72,
         "label": "Potential Buying Opportunity",
         "reasons": [
-          "RSI(14): 58",
-          "16.1% below one-year closing high",
-          "Forward/trailing P/E: 20.6",
+          "RSI(14): 68",
+          "14.3% below one-year closing high",
+          "Forward/trailing P/E: 20.9",
           "Above 50-day average"
         ],
-        "rsi": 57.6,
-        "drawdown_pct": -16.13
+        "rsi": 67.8,
+        "drawdown_pct": -14.31
       },
       "ticker": "MCD",
       "name": "McDonald's Corporation",
       "sector": "Consumer Cyclical",
-      "price": 278.6000061035156,
-      "as_of": "2026-12-02",
+      "price": 284.6400146484375,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 71,
         "growth": 38,
@@ -1460,16 +1460,16 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 22.231012,
-        "forward_pe": 20.600101,
-        "pb": -578.1893,
+        "pe": 22.518988,
+        "forward_pe": 20.866951,
+        "pb": -585.679,
         "roe": null,
         "margin": 0.32377,
         "revenue_growth": 0.011,
         "earnings_growth": 0.104,
-        "dividend_yield": 0.027473309608540924,
+        "dividend_yield": 0.027121978639685216,
         "payout": 0.5886,
-        "market_cap": 198325518336.0
+        "market_cap": 200894578688.0
       },
       "status": "Delayed public feed"
     },
@@ -1479,18 +1479,18 @@
         "label": "Worth Watching",
         "reasons": [
           "RSI(14): 71",
-          "-0.0% below one-year closing high",
+          "1.0% below one-year closing high",
           "Forward/trailing P/E: 15.2",
           "Above 50-day average"
         ],
-        "rsi": 71.4,
-        "drawdown_pct": 0.0
+        "rsi": 70.7,
+        "drawdown_pct": -1.0
       },
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
-      "price": 131.35000610351562,
-      "as_of": "2026-12-02",
+      "price": 130.02999877929688,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 66,
         "growth": 66,
@@ -1502,39 +1502,39 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 23.081705,
-        "forward_pe": 15.177013,
-        "pb": 2.0202727,
+        "pe": 23.095915,
+        "forward_pe": 15.1863575,
+        "pb": 2.0215166,
         "roe": 0.09127,
         "margin": 0.09672,
         "revenue_growth": 0.155,
         "earnings_growth": 1.073,
-        "dividend_yield": 0.015390534821085034,
+        "dividend_yield": 0.015381065907867414,
         "payout": 0.26639998,
-        "market_cap": 221958455296.0
+        "market_cap": 222095097856.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 46,
+        "score": 49,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 45",
-          "2.7% below one-year closing high",
-          "Forward/trailing P/E: 25.0",
+          "RSI(14): 52",
+          "2.2% below one-year closing high",
+          "Forward/trailing P/E: 25.4",
           "Above 50-day average"
         ],
-        "rsi": 44.6,
-        "drawdown_pct": -2.65
+        "rsi": 52.0,
+        "drawdown_pct": -2.18
       },
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific Inc",
       "sector": "Healthcare",
-      "price": 702.5,
-      "as_of": "2026-12-02",
+      "price": 705.9199829101562,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 55,
+        "value": 54,
         "growth": 39,
         "income": 30,
         "speculative": 32
@@ -1544,83 +1544,83 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 36.630276,
-        "forward_pe": 24.997526,
-        "pb": 4.6990805,
+        "pe": 37.232067,
+        "forward_pe": 25.40516,
+        "pb": 4.776281,
         "roe": 0.13379,
         "margin": 0.14935,
         "revenue_growth": 0.091,
         "earnings_growth": 0.087,
-        "dividend_yield": 0.0027069444644425567,
+        "dividend_yield": 0.002663191296464189,
         "payout": 0.096999995,
-        "market_cap": 257326989312.0
+        "market_cap": 261554552832.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 66,
-        "label": "Worth Watching",
+        "score": 59,
+        "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 41",
-          "15.4% below one-year closing high",
-          "Forward/trailing P/E: 17.2",
-          "Above 50-day average"
+          "RSI(14): 39",
+          "17.2% below one-year closing high",
+          "Forward/trailing P/E: 17.5",
+          "Below 50-day average"
         ],
-        "rsi": 41.3,
-        "drawdown_pct": -15.38
+        "rsi": 38.6,
+        "drawdown_pct": -17.19
       },
       "ticker": "ABT",
       "name": "Abbott Laboratories",
       "sector": "Healthcare",
-      "price": 106.08000183105469,
-      "as_of": "2026-12-02",
+      "price": 103.80999755859375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 60,
+        "value": 59,
         "growth": 30,
         "income": 42,
         "speculative": 25
       },
       "risk_score": 25,
       "risk": "Lower",
-      "entry_score": 80,
+      "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 38.100746,
-        "forward_pe": 17.218353,
-        "pb": 3.4658203,
+        "pe": 38.735073,
+        "forward_pe": 17.505016,
+        "pb": 3.5235217,
         "roe": 0.09137999,
         "margin": 0.09747,
         "revenue_growth": 0.145,
         "earnings_growth": -0.436,
-        "dividend_yield": 0.02467926745666438,
+        "dividend_yield": 0.024275118004045852,
         "payout": 0.9254,
-        "market_cap": 176848568320.0
+        "market_cap": 179792855040.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 60,
+        "score": 63,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 42",
-          "13.4% below one-year closing high",
-          "Forward/trailing P/E: 25.1",
+          "RSI(14): 44",
+          "14.2% below one-year closing high",
+          "Forward/trailing P/E: 24.0",
           "Below 50-day average"
         ],
-        "rsi": 42.3,
-        "drawdown_pct": -13.41
+        "rsi": 43.8,
+        "drawdown_pct": -14.22
       },
       "ticker": "TXN",
       "name": "Texas Instruments Incorporated",
       "sector": "Technology",
-      "price": 284.8500061035156,
-      "as_of": "2026-12-02",
+      "price": 282.19000244140625,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 59,
+        "value": 60,
         "growth": 93,
-        "income": 43,
+        "income": 44,
         "speculative": 59
       },
       "risk_score": 15,
@@ -1628,58 +1628,58 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 38.21401,
-        "forward_pe": 25.051634,
-        "pb": 14.036685,
+        "pe": 36.600517,
+        "forward_pe": 23.993893,
+        "pb": 13.444021,
         "roe": 0.39723998,
         "margin": 0.34252998,
         "revenue_growth": 0.277,
         "earnings_growth": 0.77,
-        "dividend_yield": 0.020636051997420492,
+        "dividend_yield": 0.02154576703639392,
         "payout": 0.7367,
-        "market_cap": 269224148992.0
+        "market_cap": 257856847872.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 77,
+        "score": 78,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 43",
-          "33.0% below one-year closing high",
-          "Forward/trailing P/E: 13.9",
+          "RSI(14): 44",
+          "34.5% below one-year closing high",
+          "Forward/trailing P/E: 13.3",
           "Below 50-day average"
         ],
-        "rsi": 43.4,
-        "drawdown_pct": -33.02
+        "rsi": 44.0,
+        "drawdown_pct": -34.52
       },
       "ticker": "QCOM",
       "name": "QUALCOMM Incorporated",
       "sector": "Technology",
-      "price": 166.60000610351562,
-      "as_of": "2026-12-02",
+      "price": 161.97000122070312,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 83,
         "growth": 42,
         "income": 66,
         "speculative": 32
       },
-      "risk_score": 9,
+      "risk_score": 10,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 13.309449,
-        "forward_pe": 13.875731,
-        "pb": 5.9603653,
+        "pe": 12.565555,
+        "forward_pe": 13.296174,
+        "pb": 5.7114143,
         "roe": 0.52814996,
         "margin": 0.31605,
         "revenue_growth": -0.084,
         "earnings_growth": null,
-        "dividend_yield": 0.02177128320416494,
+        "dividend_yield": 0.02272025683768599,
         "payout": 0.285,
-        "market_cap": 180862091264.0
+        "market_cap": 173307904000.0
       },
       "status": "Delayed public feed"
     },
@@ -1688,21 +1688,21 @@
         "score": 58,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 58",
+          "RSI(14): 60",
           "-0.0% below one-year closing high",
-          "Forward/trailing P/E: 19.0",
+          "Forward/trailing P/E: 19.3",
           "Above 50-day average"
         ],
-        "rsi": 58.4,
+        "rsi": 60.0,
         "drawdown_pct": 0.0
       },
       "ticker": "AMGN",
       "name": "Amgen Inc.",
       "sector": "Healthcare",
-      "price": 482.3999938964844,
-      "as_of": "2026-12-02",
+      "price": 485.3500061035156,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 58,
+        "value": 57,
         "growth": 55,
         "income": 45,
         "speculative": 36
@@ -1712,16 +1712,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 27.682318,
-        "forward_pe": 18.969305,
-        "pb": 17.996532,
+        "pe": 28.136232,
+        "forward_pe": 19.28035,
+        "pb": 18.291626,
         "roe": 0.78353,
         "margin": 0.24139999,
         "revenue_growth": 0.085,
         "earnings_growth": 0.194,
-        "dividend_yield": 0.021109063494722736,
+        "dividend_yield": 0.02076851756464407,
         "payout": 0.5762,
-        "market_cap": 258296053760.0
+        "market_cap": 262531399680.0
       },
       "status": "Delayed public feed"
     },
@@ -1730,19 +1730,19 @@
         "score": 74,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 19",
-          "58.6% below one-year closing high",
-          "Forward/trailing P/E: 10.5",
+          "RSI(14): 21",
+          "58.5% below one-year closing high",
+          "Forward/trailing P/E: 10.7",
           "Below 50-day average"
         ],
-        "rsi": 19.2,
-        "drawdown_pct": -58.55
+        "rsi": 20.8,
+        "drawdown_pct": -58.53
       },
       "ticker": "INTU",
       "name": "Intuit Inc.",
       "sector": "Technology",
-      "price": 276.5299987792969,
-      "as_of": "2026-12-02",
+      "price": 276.6499938964844,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 85,
         "growth": 74,
@@ -1754,79 +1754,79 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 15.509961,
-        "forward_pe": 10.543808,
-        "pb": 3.9535458,
+        "pe": 15.745589,
+        "forward_pe": 10.680906,
+        "pb": 4.0136085,
         "roe": 0.25641,
         "margin": 0.21969,
         "revenue_growth": 0.121,
         "earnings_growth": 0.629,
-        "dividend_yield": 0.0202561373894536,
+        "dividend_yield": 0.019953009217422737,
         "payout": 0.2834,
-        "market_cap": 71798038528.0
+        "market_cap": 72888795136.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 59,
-        "label": "Wait / Higher Risk",
+        "score": 60,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 26",
-          "48.1% below one-year closing high",
-          "Forward/trailing P/E: 18.3",
+          "RSI(14): 18",
+          "51.3% below one-year closing high",
+          "Forward/trailing P/E: 17.6",
           "Below 50-day average"
         ],
-        "rsi": 25.8,
-        "drawdown_pct": -48.1
+        "rsi": 18.4,
+        "drawdown_pct": -51.32
       },
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
       "sector": "Technology",
-      "price": 90.04000091552734,
-      "as_of": "2026-12-02",
+      "price": 84.45999908447266,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 54,
+        "value": 55,
         "growth": 37,
         "income": 0,
         "speculative": 28
       },
-      "risk_score": 26,
+      "risk_score": 27,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 63.129498,
-        "forward_pe": 18.261505,
-        "pb": 6.954351,
+        "pe": 60.76259,
+        "forward_pe": 17.576828,
+        "pb": 6.693612,
         "roe": 0.11846,
         "margin": 0.09364,
         "revenue_growth": 0.205,
         "earnings_growth": -0.442,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 91077214208.0
+        "market_cap": 87662469120.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 65,
+        "score": 64,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 33",
-          "28.6% below one-year closing high",
-          "Forward/trailing P/E: 14.8",
+          "RSI(14): 30",
+          "30.3% below one-year closing high",
+          "Forward/trailing P/E: 14.7",
           "Below 50-day average"
         ],
-        "rsi": 32.8,
-        "drawdown_pct": -28.56
+        "rsi": 29.7,
+        "drawdown_pct": -30.26
       },
       "ticker": "UBER",
       "name": "Uber Technologies, Inc.",
       "sector": "Technology",
-      "price": 66.12999725341797,
-      "as_of": "2026-12-02",
+      "price": 64.55999755859375,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 60,
         "growth": 24,
@@ -1838,37 +1838,37 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 38.43529,
-        "forward_pe": 14.823687,
-        "pb": 4.817518,
+        "pe": 37.976467,
+        "forward_pe": 14.6606655,
+        "pb": 4.760009,
         "roe": 0.123339996,
         "margin": 0.061300002,
         "revenue_growth": 0.096,
         "earnings_growth": -0.92,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 133417615360.0
+        "market_cap": 131824934912.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 61,
-        "label": "Worth Watching",
+        "score": 57,
+        "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 57",
-          "12.1% below one-year closing high",
-          "Forward/trailing P/E: 70.8",
-          "Above 50-day average"
+          "RSI(14): 56",
+          "14.9% below one-year closing high",
+          "Forward/trailing P/E: 69.9",
+          "Below 50-day average"
         ],
-        "rsi": 57.4,
-        "drawdown_pct": -12.06
+        "rsi": 56.3,
+        "drawdown_pct": -14.89
       },
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc.",
       "sector": "Technology",
-      "price": 183.83999633789062,
-      "as_of": "2026-12-02",
+      "price": 177.9199981689453,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 45,
         "growth": 100,
@@ -1877,19 +1877,19 @@
       },
       "risk_score": 0,
       "risk": "Lower",
-      "entry_score": 80,
+      "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 119.58553,
-        "forward_pe": 70.83374,
-        "pb": 38.998074,
+        "pe": 119.40939,
+        "forward_pe": 69.91238,
+        "pb": 38.172066,
         "roe": 0.40907001,
         "margin": 0.50343,
         "revenue_growth": 0.959,
         "earnings_growth": 1.444,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 437974401024.0
+        "market_cap": 428697812992.0
       },
       "status": "Delayed public feed"
     },
@@ -1898,19 +1898,19 @@
         "score": 44,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 71",
-          "3.7% below one-year closing high",
-          "Forward/trailing P/E: 93.8",
+          "RSI(14): 83",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 94.8",
           "Above 50-day average"
         ],
-        "rsi": 70.5,
-        "drawdown_pct": -3.65
+        "rsi": 82.7,
+        "drawdown_pct": 0.0
       },
       "ticker": "PANW",
       "name": "Palo Alto Networks, Inc.",
       "sector": "Technology",
-      "price": 404.5799865722656,
-      "as_of": "2026-12-02",
+      "price": 466.6099853515625,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 13,
         "growth": 63,
@@ -1922,37 +1922,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 810.3684,
-        "forward_pe": 93.844475,
-        "pb": 13.197429,
+        "pe": 818.614,
+        "forward_pe": 94.79935,
+        "pb": 13.331714,
         "roe": 0.02438,
         "margin": 0.03654,
         "revenue_growth": 0.392,
         "earnings_growth": 0.213,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 379228127232.0
+        "market_cap": 383086788608.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 42,
+        "score": 43,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "14.2% below one-year closing high",
-          "Forward/trailing P/E: 163.9",
-          "Below 50-day average"
+          "RSI(14): 65",
+          "4.1% below one-year closing high",
+          "Forward/trailing P/E: 161.3",
+          "Above 50-day average"
         ],
-        "rsi": 54.7,
-        "drawdown_pct": -14.2
+        "rsi": 64.5,
+        "drawdown_pct": -4.14
       },
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings, Inc.",
       "sector": "Technology",
-      "price": 239.25,
-      "as_of": "2026-12-02",
+      "price": 267.30999755859375,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 12,
         "growth": 55,
@@ -1961,42 +1961,42 @@
       },
       "risk_score": 12,
       "risk": "Lower",
-      "entry_score": 50,
+      "entry_score": 80,
       "coverage": 11,
       "metrics": {
-        "pe": 2263.5,
-        "forward_pe": 163.88516,
-        "pb": 47.345303,
+        "pe": 2227.5833,
+        "forward_pe": 161.28468,
+        "pb": 46.59404,
         "roe": 0.02327,
         "margin": 0.01682,
         "revenue_growth": 0.283,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 279930634240.0
+        "market_cap": 275488768000.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 83,
+        "score": 85,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 42",
-          "40.7% below one-year closing high",
-          "Forward/trailing P/E: 3.7",
+          "RSI(14): 46",
+          "40.1% below one-year closing high",
+          "Forward/trailing P/E: 3.6",
           "Below 50-day average"
         ],
-        "rsi": 42.1,
-        "drawdown_pct": -40.69
+        "rsi": 45.9,
+        "drawdown_pct": -40.07
       },
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
-      "price": 719.510009765625,
-      "as_of": "2026-12-02",
+      "price": 727.0800170898438,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 90,
+        "value": 91,
         "growth": 100,
         "income": 30,
         "speculative": 80
@@ -2006,39 +2006,39 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 10.239472,
-        "forward_pe": 3.7329512,
-        "pb": 6.2206783,
+        "pe": 9.781784,
+        "forward_pe": 3.5660942,
+        "pb": 5.9426236,
         "roe": 0.8826,
         "margin": 0.63796,
         "revenue_growth": 3.793,
         "earnings_growth": 10.595,
-        "dividend_yield": 0.0007883326763894363,
+        "dividend_yield": 0.000825218682950982,
         "payout": 0.0070999996,
-        "market_cap": 863798427648.0
+        "market_cap": 825188024320.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 76,
+        "score": 79,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 37",
-          "53.9% below one-year closing high",
-          "Forward/trailing P/E: 17.2",
+          "RSI(14): 40",
+          "54.5% below one-year closing high",
+          "Forward/trailing P/E: 16.0",
           "Below 50-day average"
         ],
-        "rsi": 36.6,
-        "drawdown_pct": -53.93
+        "rsi": 40.4,
+        "drawdown_pct": -54.53
       },
       "ticker": "LRCX",
       "name": "Lam Research Corporation",
       "sector": "Technology",
-      "price": 199.11000061035156,
-      "as_of": "2026-12-02",
+      "price": 196.5,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 69,
+        "value": 70,
         "growth": 100,
         "income": 30,
         "speculative": 74
@@ -2048,39 +2048,39 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 31.436663,
-        "forward_pe": 17.188162,
-        "pb": 18.945572,
+        "pe": 29.284649,
+        "forward_pe": 16.011538,
+        "pb": 17.648643,
         "roe": 0.7012,
         "margin": 0.3234,
         "revenue_growth": 0.544,
         "earnings_growth": 0.766,
-        "dividend_yield": 0.006257703612401631,
+        "dividend_yield": 0.006717557251908398,
         "payout": 0.16540001,
-        "market_cap": 263500120064.0
+        "market_cap": 245462089728.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 78,
+        "score": 80,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 36",
-          "54.1% below one-year closing high",
-          "Forward/trailing P/E: 13.9",
+          "RSI(14): 40",
+          "55.4% below one-year closing high",
+          "Forward/trailing P/E: 13.0",
           "Below 50-day average"
         ],
-        "rsi": 36.0,
-        "drawdown_pct": -54.07
+        "rsi": 39.8,
+        "drawdown_pct": -55.4
       },
       "ticker": "AMAT",
       "name": "Applied Materials, Inc.",
       "sector": "Technology",
-      "price": 331.2300109863281,
-      "as_of": "2026-12-02",
+      "price": 321.6000061035156,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 76,
+        "value": 77,
         "growth": 96,
         "income": 30,
         "speculative": 65
@@ -2090,79 +2090,79 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 27.264658,
-        "forward_pe": 13.893992,
-        "pb": 10.451687,
+        "pe": 25.48336,
+        "forward_pe": 12.986248,
+        "pb": 9.768841,
         "roe": 0.4337,
         "margin": 0.29286,
         "revenue_growth": 0.531,
         "earnings_growth": 0.431,
-        "dividend_yield": 0.0061613578237619164,
+        "dividend_yield": 0.006592039800995025,
         "payout": 0.16479999,
-        "market_cap": 273061003264.0
+        "market_cap": 255220940800.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 71,
+        "score": 74,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 42",
-          "51.2% below one-year closing high",
-          "Forward/trailing P/E: 21.8",
+          "RSI(14): 47",
+          "51.6% below one-year closing high",
+          "Forward/trailing P/E: 20.5",
           "Below 50-day average"
         ],
-        "rsi": 42.5,
-        "drawdown_pct": -51.16
+        "rsi": 46.7,
+        "drawdown_pct": -51.6
       },
       "ticker": "KLAC",
       "name": "KLA Corporation",
       "sector": "Technology",
-      "price": 146.9600067138672,
-      "as_of": "2026-12-02",
+      "price": 145.64999389648438,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 61,
+        "value": 63,
         "growth": 87,
         "income": 30,
         "speculative": 51
       },
-      "risk_score": 12,
+      "risk_score": 13,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 38.66917,
-        "forward_pe": 21.763845,
-        "pb": 30.827171,
+        "pe": 31.732023,
+        "forward_pe": 20.545103,
+        "pb": 29.100897,
         "roe": 0.91382,
         "margin": 0.3625,
         "revenue_growth": 0.289,
         "earnings_growth": 0.388,
-        "dividend_yield": 0.005962797329703805,
+        "dividend_yield": 0.006316512186749056,
         "payout": 0.21030001,
-        "market_cap": 201034072064.0
+        "market_cap": 189776478208.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 55,
+        "score": 54,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 61",
-          "0.7% below one-year closing high",
-          "Forward/trailing P/E: 23.3",
+          "RSI(14): 60",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 23.7",
           "Above 50-day average"
         ],
-        "rsi": 61.0,
-        "drawdown_pct": -0.71
+        "rsi": 59.6,
+        "drawdown_pct": 0.0
       },
       "ticker": "ADP",
       "name": "Automatic Data Processing, Inc.",
       "sector": "Technology",
-      "price": 317.1600036621094,
-      "as_of": "2026-12-02",
+      "price": 320.05999755859375,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 56,
         "growth": 48,
@@ -2174,37 +2174,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 27.944149,
-        "forward_pe": 23.309988,
-        "pb": 24.488035,
+        "pe": 28.374113,
+        "forward_pe": 23.668648,
+        "pb": 24.864822,
         "roe": 0.78942,
         "margin": 0.20327999,
         "revenue_growth": 0.061,
         "earnings_growth": 0.137,
-        "dividend_yield": 0.024110910186859555,
+        "dividend_yield": 0.023745547709804412,
         "payout": 0.6028,
-        "market_cap": 124432113664.0
+        "market_cap": 126346698752.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 44,
+        "score": 47,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 52",
-          "-0.0% below one-year closing high",
-          "Forward/trailing P/E: 29.4",
+          "RSI(14): 58",
+          "0.6% below one-year closing high",
+          "Forward/trailing P/E: 29.3",
           "Above 50-day average"
         ],
-        "rsi": 51.8,
-        "drawdown_pct": 0.0
+        "rsi": 57.9,
+        "drawdown_pct": -0.58
       },
       "ticker": "SBUX",
       "name": "Starbucks Corporation",
       "sector": "Consumer Cyclical",
-      "price": 110.01000213623047,
-      "as_of": "2026-12-02",
+      "price": 109.37000274658203,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 51,
         "growth": 46,
@@ -2216,16 +2216,16 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 49.502262,
-        "forward_pe": 29.353367,
-        "pb": -16.262821,
+        "pe": 49.48869,
+        "forward_pe": 29.345318,
+        "pb": -16.258362,
         "roe": null,
         "margin": 0.06665,
         "revenue_growth": -0.045,
         "earnings_growth": 4.053,
-        "dividend_yield": 0.02303473491773309,
+        "dividend_yield": 0.023041053305293956,
         "payout": 1.1222,
-        "market_cap": 124726935552.0
+        "market_cap": 124692733952.0
       },
       "status": "Delayed public feed"
     },
@@ -2234,23 +2234,23 @@
         "score": 57,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 41",
-          "45.7% below one-year closing high",
-          "Forward/trailing P/E: 26.3",
+          "RSI(14): 40",
+          "46.8% below one-year closing high",
+          "Forward/trailing P/E: 25.4",
           "Below 50-day average"
         ],
-        "rsi": 40.8,
-        "drawdown_pct": -45.69
+        "rsi": 40.2,
+        "drawdown_pct": -46.79
       },
       "ticker": "NKE",
       "name": "Nike, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 35.459999084472656,
-      "as_of": "2026-12-02",
+      "price": 34.7400016784668,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 56,
+        "value": 57,
         "growth": 18,
-        "income": 53,
+        "income": 54,
         "speculative": 22
       },
       "risk_score": 39,
@@ -2258,39 +2258,39 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 17.341347,
-        "forward_pe": 26.326353,
-        "pb": 3.5145671,
+        "pe": 16.701925,
+        "forward_pe": 25.355629,
+        "pb": 3.3849754,
         "roe": 0.21563,
         "margin": 0.0674,
         "revenue_growth": -0.043,
         "earnings_growth": -0.021,
-        "dividend_yield": 0.04546714721375104,
+        "dividend_yield": 0.04720782959124927,
         "payout": 0.7885,
-        "market_cap": 53575086080.0
+        "market_cap": 51599630336.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 70,
+        "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 57",
-          "16.3% below one-year closing high",
-          "Forward/trailing P/E: 18.7",
+          "RSI(14): 67",
+          "15.2% below one-year closing high",
+          "Forward/trailing P/E: 18.8",
           "Above 50-day average"
         ],
-        "rsi": 56.9,
-        "drawdown_pct": -16.29
+        "rsi": 67.3,
+        "drawdown_pct": -15.2
       },
       "ticker": "LOW",
       "name": "Lowe's Companies, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 236.47000122070312,
-      "as_of": "2026-12-02",
+      "price": 239.52999877929688,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 63,
+        "value": 62,
         "growth": 33,
         "income": 55,
         "speculative": 29
@@ -2300,79 +2300,79 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 19.973154,
-        "forward_pe": 18.698973,
-        "pb": -20.843987,
+        "pe": 19.960833,
+        "forward_pe": 18.812857,
+        "pb": -20.970934,
         "roe": null,
         "margin": 0.072519995,
         "revenue_growth": 0.093,
         "earnings_growth": 0.034,
-        "dividend_yield": 0.021001344086021504,
+        "dividend_yield": 0.020874211998497056,
         "payout": 0.4111,
-        "market_cap": 133574295552.0
+        "market_cap": 134387810304.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 39,
+        "score": 42,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 37",
-          "8.8% below one-year closing high",
-          "Forward/trailing P/E: 25.1",
-          "Below 50-day average"
+          "RSI(14): 49",
+          "5.3% below one-year closing high",
+          "Forward/trailing P/E: 29.3",
+          "Above 50-day average"
         ],
-        "rsi": 37.4,
-        "drawdown_pct": -8.8
+        "rsi": 49.1,
+        "drawdown_pct": -5.32
       },
       "ticker": "DE",
       "name": "Deere & Company",
       "sector": "Industrials",
-      "price": 645.510009765625,
-      "as_of": "2026-12-02",
+      "price": 670.1599731445312,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 46,
+        "value": 41,
         "growth": 22,
-        "income": 42,
+        "income": 41,
         "speculative": 24
       },
       "risk_score": 38,
       "risk": "Moderate",
-      "entry_score": 50,
+      "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 36.342247,
-        "forward_pe": 25.08533,
-        "pb": 6.3543525,
+        "pe": 37.251804,
+        "forward_pe": 29.250948,
+        "pb": 6.455578,
         "roe": 0.17886999,
         "margin": 0.10188,
         "revenue_growth": -0.018,
         "earnings_growth": -0.01,
-        "dividend_yield": 0.010213430661319635,
+        "dividend_yield": 0.010146830607616092,
         "payout": 0.36020002,
-        "market_cap": 179513901056.0
+        "market_cap": 180692156416.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 74,
+        "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 35",
-          "25.7% below one-year closing high",
-          "Forward/trailing P/E: 11.3",
+          "RSI(14): 32",
+          "28.1% below one-year closing high",
+          "Forward/trailing P/E: 11.0",
           "Below 50-day average"
         ],
-        "rsi": 34.9,
-        "drawdown_pct": -25.69
+        "rsi": 32.3,
+        "drawdown_pct": -28.1
       },
       "ticker": "GS",
       "name": "Goldman Sachs Group, Inc. (The)",
       "sector": "Financial Services",
-      "price": 846.9500122070312,
-      "as_of": "2026-12-02",
+      "price": 819.5,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 76,
         "growth": 78,
@@ -2384,37 +2384,37 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 11.9378,
-        "forward_pe": 11.332602,
-        "pb": 2.2962878,
+        "pe": 11.782889,
+        "forward_pe": 11.022309,
+        "pb": 2.2334142,
         "roe": 0.17712,
         "margin": 0.31208,
         "revenue_growth": 0.233,
         "earnings_growth": 0.388,
-        "dividend_yield": 0.023736900198203115,
+        "dividend_yield": 0.024405125076266018,
         "payout": 0.2588,
-        "market_cap": 243026329600.0
+        "market_cap": 236372148224.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 71,
+        "score": 70,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 33",
-          "22.6% below one-year closing high",
-          "Forward/trailing P/E: 12.7",
+          "RSI(14): 29",
+          "24.8% below one-year closing high",
+          "Forward/trailing P/E: 12.5",
           "Below 50-day average"
         ],
-        "rsi": 33.2,
-        "drawdown_pct": -22.63
+        "rsi": 28.9,
+        "drawdown_pct": -24.8
       },
       "ticker": "MS",
       "name": "Morgan Stanley",
       "sector": "Financial Services",
-      "price": 174.7899932861328,
-      "as_of": "2026-12-02",
+      "price": 169.89999389648438,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 74,
         "growth": 48,
@@ -2426,37 +2426,37 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 13.777161,
-        "forward_pe": 12.738559,
-        "pb": 2.5328393,
+        "pe": 13.4734335,
+        "forward_pe": 12.457728,
+        "pb": 2.4770012,
         "roe": 0.18035,
         "margin": 0.25634,
         "revenue_growth": 0.108,
         "earnings_growth": 0.082,
-        "dividend_yield": 0.026477867956023714,
+        "dividend_yield": 0.02707474985285462,
         "payout": 0.3291,
-        "market_cap": 271547596800.0
+        "market_cap": 265561145344.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 77,
+        "score": 74,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 50",
-          "18.4% below one-year closing high",
-          "Forward/trailing P/E: 11.6",
+          "RSI(14): 38",
+          "20.6% below one-year closing high",
+          "Forward/trailing P/E: 11.5",
           "Below 50-day average"
         ],
-        "rsi": 49.6,
-        "drawdown_pct": -18.45
+        "rsi": 38.3,
+        "drawdown_pct": -20.63
       },
       "ticker": "SCHW",
       "name": "Charles Schwab Corporation (The",
       "sector": "Financial Services",
-      "price": 92.36000061035156,
-      "as_of": "2026-12-02",
+      "price": 89.88999938964844,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 80,
         "growth": 66,
@@ -2468,16 +2468,16 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 15.475214,
-        "forward_pe": 11.611635,
-        "pb": 3.4533663,
+        "pe": 15.365812,
+        "forward_pe": 11.529547,
+        "pb": 3.428953,
         "roe": 0.21113001,
         "margin": 0.39333,
         "revenue_growth": 0.169,
         "earnings_growth": 0.286,
-        "dividend_yield": 0.01413895946095217,
+        "dividend_yield": 0.014239626209811992,
         "payout": 0.21030001,
-        "market_cap": 156255469568.0
+        "market_cap": 155150827520.0
       },
       "status": "Delayed public feed"
     },
@@ -2486,19 +2486,19 @@
         "score": 56,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 37",
-          "4.8% below one-year closing high",
-          "Forward/trailing P/E: 17.8",
+          "RSI(14): 33",
+          "6.7% below one-year closing high",
+          "Forward/trailing P/E: 17.6",
           "Above 50-day average"
         ],
-        "rsi": 36.5,
-        "drawdown_pct": -4.79
+        "rsi": 32.6,
+        "drawdown_pct": -6.65
       },
       "ticker": "BLK",
       "name": "BlackRock, Inc.",
       "sector": "Financial Services",
-      "price": 1167.6099853515625,
-      "as_of": "2026-12-02",
+      "price": 1144.699951171875,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 72,
         "growth": 63,
@@ -2510,16 +2510,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 26.374317,
-        "forward_pe": 17.83469,
-        "pb": 3.0807939,
+        "pe": 26.063297,
+        "forward_pe": 17.624374,
+        "pb": 3.0444634,
         "roe": 0.11607,
         "margin": 0.24216999,
         "revenue_growth": 0.191,
         "earnings_growth": 0.254,
-        "dividend_yield": 0.01978659484098208,
+        "dividend_yield": 0.020022713374683324,
         "payout": 0.51,
-        "market_cap": 178877923328.0
+        "market_cap": 176768483328.0
       },
       "status": "Delayed public feed"
     },
@@ -2528,21 +2528,21 @@
         "score": 57,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 46",
-          "8.6% below one-year closing high",
-          "Forward/trailing P/E: 22.9",
+          "RSI(14): 48",
+          "8.4% below one-year closing high",
+          "Forward/trailing P/E: 23.3",
           "Above 50-day average"
         ],
-        "rsi": 46.1,
-        "drawdown_pct": -8.64
+        "rsi": 47.9,
+        "drawdown_pct": -8.41
       },
       "ticker": "SPGI",
       "name": "S&P Global Inc.",
       "sector": "Financial Services",
-      "price": 468.0,
-      "as_of": "2026-12-02",
+      "price": 469.1600036621094,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 63,
+        "value": 62,
         "growth": 45,
         "income": 30,
         "speculative": 32
@@ -2552,37 +2552,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 27.54301,
-        "forward_pe": 22.853735,
-        "pb": 6.7815385,
+        "pe": 28.026285,
+        "forward_pe": 23.25473,
+        "pb": 6.9005284,
         "roe": 0.17875999,
         "margin": 0.30602,
         "revenue_growth": 0.068,
         "earnings_growth": 0.101,
-        "dividend_yield": 0.0084152081028911,
+        "dividend_yield": 0.008270099752749595,
         "payout": 0.2206,
-        "market_cap": 133664194560.0
+        "market_cap": 136009482240.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 56,
+        "score": 55,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 48",
-          "0.4% below one-year closing high",
-          "Forward/trailing P/E: 19.8",
+          "RSI(14): 45",
+          "2.3% below one-year closing high",
+          "Forward/trailing P/E: 19.7",
           "Above 50-day average"
         ],
-        "rsi": 48.4,
-        "drawdown_pct": -0.4
+        "rsi": 45.5,
+        "drawdown_pct": -2.27
       },
       "ticker": "ICE",
       "name": "Intercontinental Exchange Inc.",
       "sector": "Financial Services",
-      "price": 179.86000061035156,
-      "as_of": "2026-12-02",
+      "price": 176.49000549316406,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 69,
         "growth": 56,
@@ -2594,37 +2594,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 24.06812,
-        "forward_pe": 19.753025,
-        "pb": 3.2970028,
+        "pe": 24.04496,
+        "forward_pe": 19.734459,
+        "pb": 3.2938302,
         "roe": 0.14399,
         "margin": 0.38141,
         "revenue_growth": 0.147,
         "earnings_growth": 0.176,
-        "dividend_yield": 0.011774029208649384,
+        "dividend_yield": 0.011785370275936314,
         "payout": 0.2779,
-        "market_cap": 98727936000.0
+        "market_cap": 98632925184.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 57,
+        "score": 54,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 59",
-          "-0.0% below one-year closing high",
-          "Forward/trailing P/E: 23.9",
+          "RSI(14): 52",
+          "1.3% below one-year closing high",
+          "Forward/trailing P/E: 24.1",
           "Above 50-day average"
         ],
-        "rsi": 59.5,
-        "drawdown_pct": 0.0
+        "rsi": 51.6,
+        "drawdown_pct": -1.3
       },
       "ticker": "CME",
       "name": "CME Group Inc.",
       "sector": "Financial Services",
-      "price": 323.6300048828125,
-      "as_of": "2026-12-02",
+      "price": 319.42999267578125,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 67,
         "growth": 54,
@@ -2636,37 +2636,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 25.990164,
-        "forward_pe": 23.924515,
-        "pb": 4.2669897,
+        "pe": 26.182787,
+        "forward_pe": 24.10183,
+        "pb": 4.298614,
         "roe": 0.16131,
         "margin": 0.63482,
         "revenue_growth": 0.13,
         "earnings_growth": 0.161,
-        "dividend_yield": 0.016399646776838653,
+        "dividend_yield": 0.016278996963340953,
         "payout": 0.92620003,
-        "market_cap": 113493671936.0
+        "market_cap": 114334818304.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 64,
+        "score": 63,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 39",
-          "9.8% below one-year closing high",
+          "RSI(14): 31",
+          "12.5% below one-year closing high",
           "Forward/trailing P/E: 9.7",
           "Below 50-day average"
         ],
-        "rsi": 39.3,
-        "drawdown_pct": -9.75
+        "rsi": 31.2,
+        "drawdown_pct": -12.49
       },
       "ticker": "USB",
       "name": "U.S. Bancorp",
       "sector": "Financial Services",
-      "price": 58.4900016784668,
-      "as_of": "2026-12-02",
+      "price": 56.720001220703125,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 81,
         "growth": 45,
@@ -2675,82 +2675,82 @@
       },
       "risk_score": 33,
       "risk": "Lower",
-      "entry_score": 50,
+      "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 11.077821,
-        "forward_pe": 9.715828,
-        "pb": 1.4881994,
+        "pe": 11.03502,
+        "forward_pe": 9.675185,
+        "pb": 1.4824494,
         "roe": 0.12843001,
         "margin": 0.30010998,
         "revenue_growth": 0.084,
         "earnings_growth": 0.102,
-        "dividend_yield": 0.037934668071654375,
+        "dividend_yield": 0.0380818053596615,
         "payout": 0.4086,
-        "market_cap": 88724406272.0
+        "market_cap": 88381603840.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 55,
-        "label": "Wait / Higher Risk",
+        "score": 65,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 40",
-          "5.7% below one-year closing high",
-          "Forward/trailing P/E: 9.6",
-          "Below 50-day average"
+          "RSI(14): 50",
+          "4.9% below one-year closing high",
+          "Forward/trailing P/E: 9.8",
+          "Above 50-day average"
         ],
-        "rsi": 39.6,
-        "drawdown_pct": -5.72
+        "rsi": 49.6,
+        "drawdown_pct": -4.9
       },
       "ticker": "PFE",
       "name": "Pfizer, Inc.",
       "sector": "Healthcare",
-      "price": 28.610000610351562,
-      "as_of": "2026-12-02",
+      "price": 28.860000610351562,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 66,
+        "value": 65,
         "growth": 12,
-        "income": 61,
+        "income": 60,
         "speculative": 20
       },
       "risk_score": 37,
       "risk": "Moderate",
-      "entry_score": 50,
+      "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 40.45714,
-        "forward_pe": 9.589436,
-        "pb": 1.8137568,
+        "pe": 41.826088,
+        "forward_pe": 9.775695,
+        "pb": 1.8483412,
         "roe": 0.04468,
         "margin": 0.06339,
         "revenue_growth": -0.004,
         "earnings_growth": -0.097,
-        "dividend_yield": 0.060734463276836154,
+        "dividend_yield": 0.0595980595980596,
         "payout": 2.4571002,
-        "market_cap": 161419853824.0
+        "market_cap": 164497784832.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 51,
+        "score": 52,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 59",
-          "2.3% below one-year closing high",
-          "Forward/trailing P/E: 17.0",
+          "RSI(14): 62",
+          "1.9% below one-year closing high",
+          "Forward/trailing P/E: 17.2",
           "Above 50-day average"
         ],
-        "rsi": 58.8,
-        "drawdown_pct": -2.29
+        "rsi": 61.8,
+        "drawdown_pct": -1.89
       },
       "ticker": "GILD",
       "name": "Gilead Sciences, Inc.",
       "sector": "Healthcare",
-      "price": 174.2100067138672,
-      "as_of": "2026-12-02",
+      "price": 174.9199981689453,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 27,
         "growth": 12,
@@ -2763,40 +2763,40 @@
       "coverage": 11,
       "metrics": {
         "pe": null,
-        "forward_pe": 16.971739,
-        "pb": 16.349447,
+        "forward_pe": 17.235025,
+        "pb": 16.646364,
         "roe": -0.22445999,
         "margin": -0.124630004,
         "revenue_growth": 0.068,
         "earnings_growth": -0.202,
-        "dividend_yield": 0.019091967403958087,
+        "dividend_yield": 0.018751429224788476,
         "payout": 0.4346,
-        "market_cap": 213090172928.0
+        "market_cap": 216960024576.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 71,
+        "score": 70,
         "label": "Potential Buying Opportunity",
         "reasons": [
-          "RSI(14): 51",
-          "6.4% below one-year closing high",
-          "Forward/trailing P/E: 9.4",
+          "RSI(14): 55",
+          "3.7% below one-year closing high",
+          "Forward/trailing P/E: 9.7",
           "Above 50-day average"
         ],
-        "rsi": 50.6,
-        "drawdown_pct": -6.4
+        "rsi": 55.0,
+        "drawdown_pct": -3.73
       },
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
-      "price": 63.08000183105469,
-      "as_of": "2026-12-02",
+      "price": 64.87999725341797,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 79,
+        "value": 78,
         "growth": 38,
-        "income": 59,
+        "income": 58,
         "speculative": 30
       },
       "risk_score": 39,
@@ -2804,16 +2804,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 13.997783,
-        "forward_pe": 9.438519,
-        "pb": 5.5135374,
+        "pe": 14.385808,
+        "forward_pe": 9.700159,
+        "pb": 5.6663756,
         "roe": 0.44005,
         "margin": 0.18474,
         "revenue_growth": 0.069,
         "earnings_growth": -0.028,
-        "dividend_yield": 0.039917630286709964,
+        "dividend_yield": 0.03884093711467325,
         "payout": 0.5588,
-        "market_cap": 129043144704.0
+        "market_cap": 132620288000.0
       },
       "status": "Delayed public feed"
     },
@@ -2822,61 +2822,61 @@
         "score": 55,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 27",
-          "9.9% below one-year closing high",
-          "Forward/trailing P/E: 14.5",
+          "RSI(14): 22",
+          "10.4% below one-year closing high",
+          "Forward/trailing P/E: 14.9",
           "Below 50-day average"
         ],
-        "rsi": 26.9,
-        "drawdown_pct": -9.91
+        "rsi": 21.6,
+        "drawdown_pct": -10.38
       },
       "ticker": "MDT",
       "name": "Medtronic plc.",
       "sector": "Healthcare",
-      "price": 94.55999755859375,
-      "as_of": "2026-12-02",
+      "price": 94.05999755859375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 74,
-        "growth": 61,
-        "income": 57,
+        "value": 72,
+        "growth": 60,
+        "income": 59,
         "speculative": 47
       },
-      "risk_score": 22,
+      "risk_score": 23,
       "risk": "Lower",
       "entry_score": 50,
-      "coverage": 10,
+      "coverage": 12,
       "metrics": {
-        "pe": 22.84275,
-        "forward_pe": 14.513093,
-        "pb": 2.3691454,
-        "roe": null,
+        "pe": 18.228682,
+        "forward_pe": 14.91529,
+        "pb": 2.3969216,
+        "roe": 0.13909,
         "margin": 0.17548999,
         "revenue_growth": 0.045,
         "earnings_growth": 1.056,
-        "dividend_yield": 0.030977734753146174,
+        "dividend_yield": 0.030618753986816922,
         "payout": 0.55,
-        "market_cap": 118921453568.0
+        "market_cap": 115354746880.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 60,
+        "score": 63,
         "label": "Worth Watching",
         "reasons": [
           "RSI(14): 60",
-          "8.1% below one-year closing high",
-          "Forward/trailing P/E: 24.0",
+          "9.5% below one-year closing high",
+          "Forward/trailing P/E: 23.6",
           "Above 50-day average"
         ],
-        "rsi": 59.7,
-        "drawdown_pct": -8.11
+        "rsi": 60.5,
+        "drawdown_pct": -9.49
       },
       "ticker": "HON",
       "name": "Honeywell International Inc.",
       "sector": "Industrials",
-      "price": 236.27999877929688,
-      "as_of": "2026-12-02",
+      "price": 232.74000549316406,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 72,
         "growth": 28,
@@ -2888,16 +2888,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 11.593553,
-        "forward_pe": 24.030775,
-        "pb": 3.3597598,
+        "pe": 11.538919,
+        "forward_pe": 23.567009,
+        "pb": 3.2949204,
         "roe": 0.44387,
         "margin": 0.18684,
         "revenue_growth": 0.013,
         "earnings_growth": -0.636,
-        "dividend_yield": 0.011798415641328164,
+        "dividend_yield": 0.012030592076995788,
         "payout": 0.38869998,
-        "market_cap": 75315527680.0
+        "market_cap": 73862029312.0
       },
       "status": "Delayed public feed"
     },
@@ -2906,19 +2906,19 @@
         "score": 66,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 65",
-          "-0.0% below one-year closing high",
+          "RSI(14): 70",
+          "0.0% below one-year closing high",
           "Forward/trailing P/E: 14.7",
           "Above 50-day average"
         ],
-        "rsi": 64.7,
-        "drawdown_pct": 0.0
+        "rsi": 69.8,
+        "drawdown_pct": -0.03
       },
       "ticker": "UPS",
       "name": "United Parcel Service, Inc.",
       "sector": "Industrials",
-      "price": 117.76000213623047,
-      "as_of": "2026-12-02",
+      "price": 119.0999984741211,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 61,
         "growth": 26,
@@ -2930,37 +2930,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 22.953756,
-        "forward_pe": 14.726296,
-        "pb": 6.761451,
+        "pe": 22.685715,
+        "forward_pe": 14.722589,
+        "pb": 6.759748,
         "roe": 0.28645,
         "margin": 0.0484,
         "revenue_growth": 0.067,
         "earnings_growth": -0.116,
-        "dividend_yield": 0.055065894401074456,
+        "dividend_yield": 0.055079764903442484,
         "payout": 1.264,
-        "market_cap": 101435547648.0
+        "market_cap": 101410004992.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 53,
+        "score": 55,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "9.3% below one-year closing high",
-          "Forward/trailing P/E: 25.4",
+          "RSI(14): 64",
+          "8.2% below one-year closing high",
+          "Forward/trailing P/E: 25.5",
           "Above 50-day average"
         ],
-        "rsi": 55.3,
-        "drawdown_pct": -9.29
+        "rsi": 64.1,
+        "drawdown_pct": -8.18
       },
       "ticker": "RTX",
       "name": "RTX Corporation",
       "sector": "Industrials",
-      "price": 203.75999450683594,
-      "as_of": "2026-12-02",
+      "price": 206.25999450683594,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 52,
         "growth": 53,
@@ -2972,37 +2972,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 33.41301,
-        "forward_pe": 25.395378,
-        "pb": 4.004248,
+        "pe": 32.73968,
+        "forward_pe": 25.490538,
+        "pb": 4.0192523,
         "roe": 0.1285,
         "margin": 0.08754,
         "revenue_growth": 0.111,
         "earnings_growth": 0.34,
-        "dividend_yield": 0.01420993722322254,
+        "dividend_yield": 0.014156889362939979,
         "payout": 0.4585,
-        "market_cap": 277296545792.0
+        "market_cap": 278335586304.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 59,
+        "score": 62,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 50",
-          "8.7% below one-year closing high",
-          "Forward/trailing P/E: 18.5",
+          "RSI(14): 64",
+          "5.6% below one-year closing high",
+          "Forward/trailing P/E: 18.8",
           "Above 50-day average"
         ],
-        "rsi": 50.1,
-        "drawdown_pct": -8.67
+        "rsi": 64.3,
+        "drawdown_pct": -5.59
       },
       "ticker": "LMT",
       "name": "Lockheed Martin Corporation",
       "sector": "Industrials",
-      "price": 606.6500244140625,
-      "as_of": "2026-12-02",
+      "price": 627.1099853515625,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 50,
         "growth": 47,
@@ -3014,37 +3014,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 21.955967,
-        "forward_pe": 18.548075,
-        "pb": 14.13147,
+        "pe": 22.269531,
+        "forward_pe": 18.81297,
+        "pb": 14.333287,
         "roe": 0.8019,
         "margin": 0.082320005,
         "revenue_growth": 0.113,
         "earnings_growth": 0.147,
-        "dividend_yield": 0.02329041858057838,
+        "dividend_yield": 0.022962478672003316,
         "payout": 0.4901,
-        "market_cap": 142825553920.0
+        "market_cap": 144865312768.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 78,
+        "score": 80,
         "label": "Potential Buying Opportunity",
         "reasons": [
-          "RSI(14): 61",
-          "25.4% below one-year closing high",
+          "RSI(14): 71",
+          "22.6% below one-year closing high",
           "Forward/trailing P/E: 19.6",
           "Above 50-day average"
         ],
-        "rsi": 61.2,
-        "drawdown_pct": -25.37
+        "rsi": 70.6,
+        "drawdown_pct": -22.57
       },
       "ticker": "NOC",
       "name": "Northrop Grumman Corporation",
       "sector": "Industrials",
-      "price": 565.6099853515625,
-      "as_of": "2026-12-02",
+      "price": 586.7999877929688,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 66,
         "growth": 36,
@@ -3053,19 +3053,19 @@
       },
       "risk_score": 31,
       "risk": "Lower",
-      "entry_score": 55,
+      "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 18.485796,
-        "forward_pe": 19.565676,
-        "pb": 4.4530873,
+        "pe": 18.522726,
+        "forward_pe": 19.598694,
+        "pb": 4.461984,
         "roe": 0.26073998,
         "margin": 0.103690006,
         "revenue_growth": 0.067,
         "earnings_growth": 0.029,
-        "dividend_yield": 0.016870720420743474,
+        "dividend_yield": 0.016837082481254262,
         "payout": 0.3018,
-        "market_cap": 83197231104.0
+        "market_cap": 83363446784.0
       },
       "status": "Delayed public feed"
     },
@@ -3074,19 +3074,19 @@
         "score": 42,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 48",
-          "31.4% below one-year closing high",
-          "Forward/trailing P/E: 83.9",
+          "RSI(14): 47",
+          "32.8% below one-year closing high",
+          "Forward/trailing P/E: 81.9",
           "Below 50-day average"
         ],
-        "rsi": 47.8,
-        "drawdown_pct": -31.43
+        "rsi": 47.4,
+        "drawdown_pct": -32.78
       },
       "ticker": "BA",
       "name": "Boeing Company (The)",
       "sector": "Industrials",
-      "price": 172.89999389648438,
-      "as_of": "2026-12-02",
+      "price": 169.49000549316406,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 15,
         "growth": 38,
@@ -3098,121 +3098,121 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 17.912283,
-        "forward_pe": 83.86565,
-        "pb": 21.013317,
+        "pe": 17.49123,
+        "forward_pe": 81.894264,
+        "pb": 20.519371,
         "roe": null,
         "margin": 0.08066,
         "revenue_growth": 0.039,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 137545531392.0
+        "market_cap": 134312337408.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 78,
-        "label": "Potential Buying Opportunity",
+        "score": 66,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 57",
-          "8.1% below one-year closing high",
-          "Forward/trailing P/E: 12.0",
-          "Above 50-day average"
+          "RSI(14): 42",
+          "10.3% below one-year closing high",
+          "Forward/trailing P/E: 11.9",
+          "Below 50-day average"
         ],
-        "rsi": 57.3,
-        "drawdown_pct": -8.07
+        "rsi": 41.8,
+        "drawdown_pct": -10.26
       },
       "ticker": "COP",
       "name": "ConocoPhillips",
       "sector": "Energy",
-      "price": 140.67999267578125,
-      "as_of": "2026-12-02",
+      "price": 137.3300018310547,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 78,
+        "value": 79,
         "growth": 86,
         "income": 69,
         "speculative": 60
       },
       "risk_score": 13,
       "risk": "Lower",
-      "entry_score": 80,
+      "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 14.489989,
-        "forward_pe": 12.042168,
-        "pb": 2.4637187,
+        "pe": 14.471023,
+        "forward_pe": 11.948597,
+        "pb": 2.4604938,
         "roe": 0.17656,
         "margin": 0.16758,
         "revenue_growth": 0.293,
         "earnings_growth": 1.419,
-        "dividend_yield": 0.027052577994327687,
+        "dividend_yield": 0.02708803611738149,
         "payout": 0.3541,
-        "market_cap": 162582888448.0
+        "market_cap": 162370076672.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 68,
+        "score": 64,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 47",
-          "16.0% below one-year closing high",
-          "Forward/trailing P/E: 16.0",
-          "Above 50-day average"
+          "RSI(14): 38",
+          "18.5% below one-year closing high",
+          "Forward/trailing P/E: 15.7",
+          "Below 50-day average"
         ],
-        "rsi": 46.7,
-        "drawdown_pct": -16.02
+        "rsi": 37.7,
+        "drawdown_pct": -18.51
       },
       "ticker": "SLB",
       "name": "SLB Limited",
       "sector": "Energy",
-      "price": 49.90999984741211,
-      "as_of": "2026-12-02",
+      "price": 48.43000030517578,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 64,
         "growth": 26,
-        "income": 49,
+        "income": 50,
         "speculative": 26
       },
       "risk_score": 30,
       "risk": "Lower",
-      "entry_score": 55,
+      "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 23.859224,
-        "forward_pe": 15.967331,
-        "pb": 2.7848604,
+        "pe": 23.50971,
+        "forward_pe": 15.733425,
+        "pb": 2.7440648,
         "roe": 0.1166,
         "margin": 0.08396,
         "revenue_growth": 0.058,
         "earnings_growth": -0.02,
-        "dividend_yield": 0.02400813835198372,
+        "dividend_yield": 0.024365062977493288,
         "payout": 0.568,
-        "market_cap": 72546852864.0
+        "market_cap": 71484112896.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 78,
-        "label": "Potential Buying Opportunity",
+        "score": 66,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 49",
-          "7.3% below one-year closing high",
+          "RSI(14): 33",
+          "9.4% below one-year closing high",
           "Forward/trailing P/E: 8.8",
-          "Above 50-day average"
+          "Below 50-day average"
         ],
-        "rsi": 49.3,
-        "drawdown_pct": -7.32
+        "rsi": 33.1,
+        "drawdown_pct": -9.44
       },
       "ticker": "EOG",
       "name": "EOG Resources, Inc.",
       "sector": "Energy",
-      "price": 153.4199981689453,
-      "as_of": "2026-12-02",
+      "price": 149.91000366210938,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 93,
         "growth": 99,
@@ -3221,40 +3221,40 @@
       },
       "risk_score": 15,
       "risk": "Lower",
-      "entry_score": 80,
+      "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 9.667527,
-        "forward_pe": 8.803231,
-        "pb": 2.3521926,
+        "pe": 9.677857,
+        "forward_pe": 8.812637,
+        "pb": 2.354706,
         "roe": 0.25829,
         "margin": 0.28059,
         "revenue_growth": 0.427,
         "earnings_growth": 0.974,
-        "dividend_yield": 0.02938230383973289,
+        "dividend_yield": 0.02935094389967314,
         "payout": 0.2634,
-        "market_cap": 77643014144.0
+        "market_cap": 77725974528.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 72,
+        "score": 68,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 45",
-          "14.6% below one-year closing high",
-          "Forward/trailing P/E: 10.5",
+          "RSI(14): 31",
+          "16.9% below one-year closing high",
+          "Forward/trailing P/E: 10.4",
           "Below 50-day average"
         ],
-        "rsi": 44.8,
-        "drawdown_pct": -14.56
+        "rsi": 31.3,
+        "drawdown_pct": -16.87
       },
       "ticker": "OXY",
       "name": "Occidental Petroleum Corporatio",
       "sector": "Energy",
-      "price": 56.08000183105469,
-      "as_of": "2026-12-02",
+      "price": 54.560001373291016,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 84,
         "growth": 78,
@@ -3266,37 +3266,37 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 12.249444,
-        "forward_pe": 10.529238,
-        "pb": 1.5765184,
+        "pe": 12.4,
+        "forward_pe": 10.445004,
+        "pb": 1.5639063,
         "roe": 0.13181,
         "margin": 0.32953998,
         "revenue_growth": 0.19,
         "earnings_growth": 1.494,
-        "dividend_yield": 0.020363636363636365,
+        "dividend_yield": 0.02052785923753666,
         "payout": 0.2316,
-        "market_cap": 54994210816.0
+        "market_cap": 54554255360.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 56,
+        "score": 58,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 62",
-          "0.8% below one-year closing high",
-          "Forward/trailing P/E: 19.5",
+          "RSI(14): 65",
+          "0.9% below one-year closing high",
+          "Forward/trailing P/E: 19.4",
           "Above 50-day average"
         ],
-        "rsi": 61.6,
-        "drawdown_pct": -0.84
+        "rsi": 64.6,
+        "drawdown_pct": -0.91
       },
       "ticker": "SO",
       "name": "Southern Company (The)",
       "sector": "Utilities",
-      "price": 95.88999938964844,
-      "as_of": "2026-12-02",
+      "price": 95.81999969482422,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 60,
         "growth": 46,
@@ -3308,37 +3308,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 21.952055,
-        "forward_pe": 19.46849,
-        "pb": 2.6618128,
+        "pe": 21.87671,
+        "forward_pe": 19.414171,
+        "pb": 2.6526768,
         "roe": 0.11897001,
         "margin": 0.16003999,
         "revenue_growth": 0.13,
         "earnings_growth": 0.143,
-        "dividend_yield": 0.03161726469058762,
+        "dividend_yield": 0.031726153203924023,
         "payout": 0.6849,
-        "market_cap": 111943696384.0
+        "market_cap": 111559491584.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 59,
-        "label": "Wait / Higher Risk",
+        "score": 63,
+        "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 66",
-          "0.5% below one-year closing high",
-          "Forward/trailing P/E: 18.3",
+          "RSI(14): 64",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 18.4",
           "Above 50-day average"
         ],
-        "rsi": 65.9,
-        "drawdown_pct": -0.45
+        "rsi": 64.4,
+        "drawdown_pct": 0.0
       },
       "ticker": "DUK",
       "name": "Duke Energy Corporation (Holdin",
       "sector": "Utilities",
-      "price": 131.30999755859375,
-      "as_of": "2026-12-02",
+      "price": 132.1699981689453,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 62,
         "growth": 37,
@@ -3350,16 +3350,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 19.203217,
-        "forward_pe": 18.323477,
-        "pb": 1.8831812,
+        "pe": 19.3231,
+        "forward_pe": 18.437866,
+        "pb": 1.8949375,
         "roe": 0.10099,
         "margin": 0.16158001,
         "revenue_growth": 0.066,
         "earnings_growth": 0.1,
-        "dividend_yield": 0.03304149219642177,
+        "dividend_yield": 0.032836498448967244,
         "payout": 0.62759995,
-        "market_cap": 102414688256.0
+        "market_cap": 103054041088.0
       },
       "status": "Delayed public feed"
     },
@@ -3368,21 +3368,21 @@
         "score": 65,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 63",
-          "8.6% below one-year closing high",
+          "RSI(14): 70",
+          "8.7% below one-year closing high",
           "Forward/trailing P/E: 20.0",
           "Above 50-day average"
         ],
-        "rsi": 62.7,
-        "drawdown_pct": -8.64
+        "rsi": 69.7,
+        "drawdown_pct": -8.67
       },
       "ticker": "NEE",
       "name": "NextEra Energy, Inc.",
       "sector": "Utilities",
-      "price": 87.47000122070312,
-      "as_of": "2026-12-02",
+      "price": 87.44000244140625,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 67,
+        "value": 66,
         "growth": 62,
         "income": 48,
         "speculative": 46
@@ -3393,7 +3393,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 15.754955,
-        "forward_pe": 19.977108,
+        "forward_pe": 20.010895,
         "pb": 2.9820614,
         "roe": 0.14064,
         "margin": 0.40370998,
@@ -3410,19 +3410,19 @@
         "score": 55,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 54",
-          "4.6% below one-year closing high",
-          "Forward/trailing P/E: 18.9",
+          "RSI(14): 52",
+          "5.1% below one-year closing high",
+          "Forward/trailing P/E: 18.8",
           "Above 50-day average"
         ],
-        "rsi": 54.2,
-        "drawdown_pct": -4.62
+        "rsi": 51.9,
+        "drawdown_pct": -5.07
       },
       "ticker": "AEP",
       "name": "American Electric Power Company",
       "sector": "Utilities",
-      "price": 130.2899932861328,
-      "as_of": "2026-12-02",
+      "price": 129.67999267578125,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 60,
         "growth": 49,
@@ -3434,16 +3434,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 21.29085,
-        "forward_pe": 18.88926,
-        "pb": 2.1647396,
+        "pe": 21.017826,
+        "forward_pe": 18.783585,
+        "pb": 2.154439,
         "roe": 0.10601,
         "margin": 0.14213,
         "revenue_growth": 0.137,
         "earnings_growth": 0.193,
-        "dividend_yield": 0.029777436684574058,
+        "dividend_yield": 0.02991980259099321,
         "payout": 0.6209,
-        "market_cap": 70951780352.0
+        "market_cap": 70614171648.0
       },
       "status": "Delayed public feed"
     },
@@ -3452,61 +3452,61 @@
         "score": 58,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 54",
-          "1.3% below one-year closing high",
-          "Forward/trailing P/E: 18.5",
+          "RSI(14): 56",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 18.7",
           "Above 50-day average"
         ],
-        "rsi": 54.1,
-        "drawdown_pct": -1.32
+        "rsi": 55.8,
+        "drawdown_pct": 0.0
       },
       "ticker": "ED",
       "name": "Consolidated Edison, Inc.",
       "sector": "Utilities",
-      "price": 119.37999725341797,
-      "as_of": "2026-12-02",
+      "price": 121.69000244140625,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 62,
+        "value": 61,
         "growth": 36,
         "income": 46,
-        "speculative": 34
+        "speculative": 33
       },
       "risk_score": 38,
       "risk": "Moderate",
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 19.324238,
-        "forward_pe": 18.512224,
-        "pb": 1.6986004,
+        "pe": 19.56431,
+        "forward_pe": 18.712124,
+        "pb": 1.7169423,
         "roe": 0.090959996,
         "margin": 0.12699,
         "revenue_growth": 0.085,
         "earnings_growth": 0.084,
-        "dividend_yield": 0.02948749896170778,
+        "dividend_yield": 0.02917248746815679,
         "payout": 0.56380004,
-        "market_cap": 44686839808.0
+        "market_cap": 45169381376.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 51,
+        "score": 47,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 58",
-          "1.1% below one-year closing high",
-          "Forward/trailing P/E: 27.1",
+          "RSI(14): 51",
+          "1.2% below one-year closing high",
+          "Forward/trailing P/E: 27.3",
           "Above 50-day average"
         ],
-        "rsi": 57.9,
-        "drawdown_pct": -1.15
+        "rsi": 51.1,
+        "drawdown_pct": -1.16
       },
       "ticker": "WM",
       "name": "Waste Management, Inc.",
       "sector": "Industrials",
-      "price": 244.4499969482422,
-      "as_of": "2026-12-02",
+      "price": 244.4199981689453,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 46,
         "growth": 57,
@@ -3518,39 +3518,39 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 31.774279,
-        "forward_pe": 27.076414,
-        "pb": 9.759361,
+        "pe": 32.076115,
+        "forward_pe": 27.333626,
+        "pb": 9.85207,
         "roe": 0.31679,
         "margin": 0.11776,
         "revenue_growth": 0.063,
         "earnings_growth": 0.376,
-        "dividend_yield": 0.015612093176937054,
+        "dividend_yield": 0.015465182881924557,
         "payout": 0.48029998,
-        "market_cap": 96275365888.0
+        "market_cap": 97189920768.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 40,
+        "score": 39,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 49",
-          "2.7% below one-year closing high",
-          "Forward/trailing P/E: 30.8",
+          "RSI(14): 47",
+          "1.7% below one-year closing high",
+          "Forward/trailing P/E: 31.4",
           "Above 50-day average"
         ],
-        "rsi": 49.1,
-        "drawdown_pct": -2.65
+        "rsi": 47.5,
+        "drawdown_pct": -1.67
       },
       "ticker": "RSG",
       "name": "Republic Services, Inc.",
       "sector": "Industrials",
-      "price": 248.77999877929688,
-      "as_of": "2026-12-02",
+      "price": 251.3000030517578,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 46,
+        "value": 45,
         "growth": 40,
         "income": 43,
         "speculative": 32
@@ -3560,37 +3560,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 34.238228,
-        "forward_pe": 30.84344,
-        "pb": 6.1607475,
+        "pe": 34.95132,
+        "forward_pe": 31.355001,
+        "pb": 6.2629285,
         "roe": 0.1848,
         "margin": 0.12919,
         "revenue_growth": 0.082,
         "earnings_growth": 0.097,
-        "dividend_yield": 0.010841423948220066,
+        "dividend_yield": 0.010664544369279745,
         "payout": 0.3525,
-        "market_cap": 75306917888.0
+        "market_cap": 76555943936.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 47,
+        "score": 48,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 48",
-          "4.0% below one-year closing high",
+          "RSI(14): 53",
+          "2.6% below one-year closing high",
           "Forward/trailing P/E: 27.0",
           "Above 50-day average"
         ],
-        "rsi": 47.6,
-        "drawdown_pct": -3.98
+        "rsi": 53.2,
+        "drawdown_pct": -2.63
       },
       "ticker": "LIN",
       "name": "Linde plc",
       "sector": "Basic Materials",
-      "price": 523.1599731445312,
-      "as_of": "2026-12-02",
+      "price": 528.9199829101562,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 56,
         "growth": 32,
@@ -3602,37 +3602,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 35.069057,
-        "forward_pe": 26.9888,
-        "pb": 6.1503882,
+        "pe": 35.12085,
+        "forward_pe": 27.028658,
+        "pb": 6.1594715,
         "roe": 0.17723,
         "margin": 0.19336,
         "revenue_growth": 0.092,
         "earnings_growth": -0.105,
-        "dividend_yield": 0.012117999015412582,
+        "dividend_yield": 0.012100128563865992,
         "payout": 0.41830003,
-        "market_cap": 242460508160.0
+        "market_cap": 242818580480.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 55,
+        "score": 54,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "-0.0% below one-year closing high",
-          "Forward/trailing P/E: 20.8",
+          "RSI(14): 52",
+          "1.6% below one-year closing high",
+          "Forward/trailing P/E: 20.5",
           "Above 50-day average"
         ],
-        "rsi": 55.2,
-        "drawdown_pct": 0.0
+        "rsi": 51.6,
+        "drawdown_pct": -1.59
       },
       "ticker": "APD",
       "name": "Air Products and Chemicals, Inc",
       "sector": "Basic Materials",
-      "price": 320.989990234375,
-      "as_of": "2026-12-02",
+      "price": 318.4800109863281,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 44,
         "growth": 58,
@@ -3644,37 +3644,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 135.41003,
-        "forward_pe": 20.826723,
-        "pb": 5.046547,
+        "pe": 133.25523,
+        "forward_pe": 20.495304,
+        "pb": 4.9662404,
         "roe": 0.03191,
         "margin": 0.040960003,
         "revenue_growth": 0.123,
         "earnings_growth": 130.054,
-        "dividend_yield": 0.022371226400519112,
+        "dividend_yield": 0.02273298166289877,
         "payout": 3.0209,
-        "market_cap": 72070266880.0
+        "market_cap": 70923395072.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 43,
+        "score": 47,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 53",
-          "2.9% below one-year closing high",
-          "Forward/trailing P/E: 27.4",
+          "RSI(14): 62",
+          "1.8% below one-year closing high",
+          "Forward/trailing P/E: 27.5",
           "Above 50-day average"
         ],
-        "rsi": 53.2,
-        "drawdown_pct": -2.9
+        "rsi": 61.7,
+        "drawdown_pct": -1.79
       },
       "ticker": "SHW",
       "name": "Sherwin-Williams Company (The)",
       "sector": "Basic Materials",
-      "price": 358.42999267578125,
-      "as_of": "2026-12-02",
+      "price": 362.5,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 40,
         "growth": 37,
@@ -3686,16 +3686,16 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 33.16651,
-        "forward_pe": 27.37317,
-        "pb": 21.773159,
+        "pe": 33.1656,
+        "forward_pe": 27.523508,
+        "pb": 21.89274,
         "roe": 0.63701,
         "margin": 0.10742,
         "revenue_growth": 0.079,
         "earnings_growth": 0.009,
-        "dividend_yield": 0.00887606790191945,
+        "dividend_yield": 0.008827586206896552,
         "payout": 0.2935,
-        "market_cap": 87097327616.0
+        "market_cap": 87575674880.0
       },
       "status": "Delayed public feed"
     },
@@ -3704,21 +3704,21 @@
         "score": 38,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 53",
-          "1.5% below one-year closing high",
-          "Forward/trailing P/E: 33.1",
+          "RSI(14): 55",
+          "0.5% below one-year closing high",
+          "Forward/trailing P/E: 33.2",
           "Above 50-day average"
         ],
-        "rsi": 52.8,
-        "drawdown_pct": -1.45
+        "rsi": 54.9,
+        "drawdown_pct": -0.53
       },
       "ticker": "ECL",
       "name": "Ecolab Inc.",
       "sector": "Basic Materials",
-      "price": 310.42999267578125,
-      "as_of": "2026-12-02",
+      "price": 313.3299865722656,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 40,
+        "value": 39,
         "growth": 36,
         "income": 30,
         "speculative": 31
@@ -3728,37 +3728,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 42.78082,
-        "forward_pe": 33.054615,
-        "pb": 8.402841,
+        "pe": 42.629932,
+        "forward_pe": 33.16363,
+        "pb": 8.430554,
         "roe": 0.20767,
         "margin": 0.119890004,
         "revenue_growth": 0.127,
         "earnings_growth": -0.049,
-        "dividend_yield": 0.009349983989753442,
+        "dividend_yield": 0.009319248077107203,
         "payout": 0.3973,
-        "market_cap": 87590084608.0
+        "market_cap": 87878967296.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 65,
+        "score": 64,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 70",
+          "RSI(14): 73",
           "-0.0% below one-year closing high",
-          "Forward/trailing P/E: 18.0",
+          "Forward/trailing P/E: 18.1",
           "Above 50-day average"
         ],
-        "rsi": 69.7,
+        "rsi": 73.1,
         "drawdown_pct": 0.0
       },
       "ticker": "TGT",
       "name": "Target Corporation",
       "sector": "Consumer Defensive",
-      "price": 176.25999450683594,
-      "as_of": "2026-12-02",
+      "price": 176.83999633789062,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 66,
         "growth": 62,
@@ -3770,37 +3770,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 16.35223,
-        "forward_pe": 18.01028,
-        "pb": 4.337055,
+        "pe": 16.434944,
+        "forward_pe": 18.101381,
+        "pb": 4.358993,
         "roe": 0.29018998,
         "margin": 0.04488,
         "revenue_growth": 0.071,
         "earnings_growth": 0.755,
-        "dividend_yield": 0.02637112816140949,
+        "dividend_yield": 0.026238407600090476,
         "payout": 0.4257,
-        "market_cap": 79659982848.0
+        "market_cap": 80062922752.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 72,
+        "score": 73,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 37",
-          "22.8% below one-year closing high",
-          "Forward/trailing P/E: 9.8",
+          "RSI(14): 42",
+          "21.2% below one-year closing high",
+          "Forward/trailing P/E: 9.9",
           "Below 50-day average"
         ],
-        "rsi": 36.6,
-        "drawdown_pct": -22.85
+        "rsi": 42.1,
+        "drawdown_pct": -21.15
       },
       "ticker": "CVS",
       "name": "CVS Health Corporation",
       "sector": "Healthcare",
-      "price": 84.19999694824219,
-      "as_of": "2026-12-02",
+      "price": 86.05000305175781,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 70,
         "growth": 36,
@@ -3812,16 +3812,16 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 9.908246,
-        "forward_pe": 9.800261,
-        "pb": 1.3565385,
+        "pe": 9.994193,
+        "forward_pe": 9.885271,
+        "pb": 1.3683056,
         "roe": 0.14364,
         "margin": 0.02639,
         "revenue_growth": 0.054,
         "earnings_growth": null,
-        "dividend_yield": 0.031180400890868598,
+        "dividend_yield": 0.030912260313771065,
         "payout": 0.3089,
-        "market_cap": 109151936512.0
+        "market_cap": 110098759680.0
       },
       "status": "Delayed public feed"
     },
@@ -3830,63 +3830,63 @@
         "score": 71,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 40",
-          "17.3% below one-year closing high",
+          "RSI(14): 36",
+          "19.1% below one-year closing high",
           "Forward/trailing P/E: 8.9",
           "Below 50-day average"
         ],
-        "rsi": 39.6,
-        "drawdown_pct": -17.32
+        "rsi": 36.0,
+        "drawdown_pct": -19.11
       },
       "ticker": "C",
       "name": "Citigroup, Inc.",
       "sector": "Financial Services",
-      "price": 119.16999816894531,
-      "as_of": "2026-12-02",
+      "price": 116.58999633789062,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 79,
         "growth": 65,
         "income": 57,
         "speculative": 43
       },
-      "risk_score": 21,
+      "risk_score": 22,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 11.463938,
-        "forward_pe": 8.940795,
-        "pb": 1.0173861,
+        "pe": 11.5093775,
+        "forward_pe": 8.8625,
+        "pb": 1.0084767,
         "roe": 0.09353,
         "margin": 0.23208,
         "revenue_growth": 0.08,
         "earnings_growth": 0.534,
-        "dividend_yield": 0.02278524060533923,
+        "dividend_yield": 0.022986534008062443,
         "payout": 0.24069999,
-        "market_cap": 194685157376.0
+        "market_cap": 192980287488.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 69,
+        "score": 68,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 36",
-          "61.5% below one-year closing high",
-          "Forward/trailing P/E: -0.4",
+          "RSI(14): 35",
+          "66.2% below one-year closing high",
+          "Forward/trailing P/E: -0.3",
           "Below 50-day average",
           "Elevated model risk",
           "Valuation evidence incomplete"
         ],
-        "rsi": 35.9,
-        "drawdown_pct": -61.53
+        "rsi": 34.5,
+        "drawdown_pct": -66.21
       },
       "ticker": "VS",
       "name": "Versus Systems Inc.",
       "sector": "Technology",
-      "price": 0.6500999927520752,
-      "as_of": "2026-12-02",
+      "price": 0.5710999965667725,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 60,
         "growth": 38,
@@ -3899,38 +3899,38 @@
       "coverage": 8,
       "metrics": {
         "pe": null,
-        "forward_pe": -0.35738373,
-        "pb": 0.3375618,
+        "forward_pe": -0.3320349,
+        "pb": 0.3136189,
         "roe": -0.69192004,
         "margin": -1.12771,
         "revenue_growth": null,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 3818913.0
+        "market_cap": 3548042.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 69,
-        "label": "Worth Watching",
+        "score": 70,
+        "label": "Potential Buying Opportunity",
         "reasons": [
-          "RSI(14): 48",
-          "5.1% below one-year closing high",
-          "Forward/trailing P/E: 9.8",
+          "RSI(14): 44",
+          "7.5% below one-year closing high",
+          "Forward/trailing P/E: 9.7",
           "Above 50-day average"
         ],
-        "rsi": 48.4,
-        "drawdown_pct": -5.08
+        "rsi": 43.9,
+        "drawdown_pct": -7.46
       },
       "ticker": "PYPL",
       "name": "PayPal Holdings, Inc.",
       "sector": "Financial Services",
-      "price": 58.9900016784668,
-      "as_of": "2026-12-02",
+      "price": 57.5099983215332,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 81,
+        "value": 82,
         "growth": 28,
         "income": 30,
         "speculative": 26
@@ -3940,39 +3940,39 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 11.074428,
-        "forward_pe": 9.829628,
-        "pb": 2.4930189,
+        "pe": 10.975191,
+        "forward_pe": 9.741546,
+        "pb": 2.470679,
         "roe": 0.23825,
         "margin": 0.13783,
         "revenue_growth": 0.02,
         "earnings_growth": -0.038,
-        "dividend_yield": 0.009650180940892643,
+        "dividend_yield": 0.009737436967483916,
         "payout": 0.1069,
-        "market_cap": 48203100160.0
+        "market_cap": 47771156480.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 35,
+        "score": 37,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 27",
-          "61.0% below one-year closing high",
-          "Forward/trailing P/E: 38.2",
+          "RSI(14): 24",
+          "67.1% below one-year closing high",
+          "Forward/trailing P/E: 36.1",
           "Below 50-day average"
         ],
-        "rsi": 27.5,
-        "drawdown_pct": -61.03
+        "rsi": 24.3,
+        "drawdown_pct": -67.08
       },
       "ticker": "COIN",
       "name": "Coinbase Global, Inc.",
       "sector": "Financial Services",
-      "price": 108.0999984741211,
-      "as_of": "2026-12-02",
+      "price": 91.31999969482422,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 28,
+        "value": 31,
         "growth": 35,
         "income": 0,
         "speculative": 43
@@ -3983,57 +3983,57 @@
       "coverage": 11,
       "metrics": {
         "pe": null,
-        "forward_pe": 38.23186,
-        "pb": 1.8494673,
+        "forward_pe": 36.07148,
+        "pb": 1.7343742,
         "roe": -0.046830002,
         "margin": -0.12894,
         "revenue_growth": -0.342,
         "earnings_growth": 0.674,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 25782661120.0
+        "market_cap": 24178196480.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 61,
+        "score": 63,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 38",
-          "45.0% below one-year closing high",
-          "Forward/trailing P/E: 21.4",
+          "RSI(14): 39",
+          "49.4% below one-year closing high",
+          "Forward/trailing P/E: 20.2",
           "Below 50-day average"
         ],
-        "rsi": 38.3,
-        "drawdown_pct": -44.98
+        "rsi": 38.6,
+        "drawdown_pct": -49.38
       },
       "ticker": "HOOD",
       "name": "Robinhood Markets, Inc.",
       "sector": "Financial Services",
-      "price": 75.41999816894531,
-      "as_of": "2026-12-02",
+      "price": 69.05999755859375,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 60,
+        "value": 63,
         "growth": 39,
         "income": 0,
         "speculative": 29
       },
-      "risk_score": 43,
+      "risk_score": 44,
       "risk": "Moderate",
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 33.732716,
-        "forward_pe": 21.427254,
-        "pb": 6.594594,
+        "pe": 31.824883,
+        "forward_pe": 20.215385,
+        "pb": 6.221621,
         "roe": 0.21452999,
         "margin": 0.39040002,
         "revenue_growth": 0.118,
         "earnings_growth": -0.164,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 65915957248.0
+        "market_cap": 62187925504.0
       },
       "status": "Delayed public feed"
     },
@@ -4049,7 +4049,7 @@
       "name": "Roku, Inc.",
       "sector": "Communication Services",
       "price": 160.52000427246094,
-      "as_of": "2026-11-06",
+      "as_of": "2026-11-09",
       "scores": {
         "value": 35,
         "growth": 78,
@@ -4058,7 +4058,7 @@
       },
       "risk_score": 26,
       "risk": "Lower",
-      "entry_score": 55,
+      "entry_score": 25,
       "coverage": 12,
       "metrics": {
         "pe": 46.259365,
@@ -4079,19 +4079,19 @@
         "score": 54,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 44",
-          "20.5% below one-year closing high",
-          "Forward/trailing P/E: 57.3",
+          "RSI(14): 45",
+          "21.0% below one-year closing high",
+          "Forward/trailing P/E: 57.6",
           "Below 50-day average"
         ],
-        "rsi": 44.4,
-        "drawdown_pct": -20.46
+        "rsi": 45.5,
+        "drawdown_pct": -20.95
       },
       "ticker": "SHOP",
       "name": "Shopify Inc.",
       "sector": "Technology",
-      "price": 142.55999755859375,
-      "as_of": "2026-12-02",
+      "price": 141.6699981689453,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 30,
         "growth": 87,
@@ -4103,58 +4103,59 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 86.45399,
-        "forward_pe": 57.26663,
-        "pb": 14.218545,
+        "pe": 86.91411,
+        "forward_pe": 57.55387,
+        "pb": 14.294218,
         "roe": 0.16833,
         "margin": 0.15007,
         "revenue_growth": 0.316,
         "earnings_growth": 0.795,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 181296676864.0
+        "market_cap": 182261563392.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 45,
+        "score": 48,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 49",
-          "19.0% below one-year closing high",
-          "Forward/trailing P/E: 90.4",
-          "Below 50-day average"
+          "RSI(14): 51",
+          "20.5% below one-year closing high",
+          "Forward/trailing P/E: 93.4",
+          "Below 50-day average",
+          "Elevated model risk"
         ],
-        "rsi": 48.9,
-        "drawdown_pct": -19.01
+        "rsi": 50.9,
+        "drawdown_pct": -20.52
       },
       "ticker": "SNOW",
       "name": "Snowflake Inc.",
       "sector": "Technology",
-      "price": 298.75,
-      "as_of": "2026-12-02",
+      "price": 293.19000244140625,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 5,
+        "value": 0,
         "growth": 58,
         "income": 0,
-        "speculative": 40
+        "speculative": 45
       },
-      "risk_score": 55,
-      "risk": "Moderate",
+      "risk_score": 76,
+      "risk": "High",
       "entry_score": 50,
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": 90.37317,
-        "pb": 50.6899,
-        "roe": -0.48063,
-        "margin": -0.20071,
-        "revenue_growth": 0.351,
+        "forward_pe": 93.42587,
+        "pb": 74.56511,
+        "roe": -0.58230996,
+        "margin": -0.17216998,
+        "revenue_growth": 0.431,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": null,
-        "market_cap": 100057604096.0
+        "market_cap": 103437434880.0
       },
       "status": "Delayed public feed"
     },
@@ -4163,19 +4164,19 @@
         "score": 57,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 52",
-          "35.9% below one-year closing high",
-          "Forward/trailing P/E: 59.8",
+          "RSI(14): 51",
+          "36.4% below one-year closing high",
+          "Forward/trailing P/E: 58.6",
           "Below 50-day average"
         ],
-        "rsi": 52.2,
-        "drawdown_pct": -35.89
+        "rsi": 51.3,
+        "drawdown_pct": -36.39
       },
       "ticker": "DDOG",
       "name": "Datadog, Inc.",
       "sector": "Technology",
-      "price": 188.0,
-      "as_of": "2026-12-02",
+      "price": 186.5399932861328,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 17,
         "growth": 83,
@@ -4187,38 +4188,38 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 264.625,
-        "forward_pe": 59.752,
-        "pb": 14.586587,
+        "pe": 259.0833,
+        "forward_pe": 58.60693,
+        "pb": 14.28112,
         "roe": 0.06426,
         "margin": 0.061240003,
         "revenue_growth": 0.352,
         "earnings_growth": 2.316,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 68789436416.0
+        "market_cap": 67348877312.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 44,
+        "score": 42,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 55",
-          "8.6% below one-year closing high",
-          "Forward/trailing P/E: 199.9",
+          "RSI(14): 70",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 206.1",
           "Above 50-day average",
           "Elevated model risk"
         ],
-        "rsi": 54.7,
-        "drawdown_pct": -8.58
+        "rsi": 69.7,
+        "drawdown_pct": 0.0
       },
       "ticker": "NET",
       "name": "Cloudflare, Inc.",
       "sector": "Technology",
-      "price": 329.9800109863281,
-      "as_of": "2026-12-02",
+      "price": 384.010009765625,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 0,
         "growth": 58,
@@ -4231,15 +4232,15 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": 199.91331,
-        "pb": 91.3793,
+        "forward_pe": 206.09135,
+        "pb": 93.91293,
         "roe": -0.17003,
         "margin": -0.087469995,
         "revenue_growth": 0.392,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": null,
-        "market_cap": 133913264128.0
+        "market_cap": 137626206208.0
       },
       "status": "Delayed public feed"
     },
@@ -4248,19 +4249,19 @@
         "score": 47,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 33",
-          "42.6% below one-year closing high",
+          "RSI(14): 31",
+          "44.9% below one-year closing high",
           "Forward/trailing P/E: 31.8",
           "Below 50-day average"
         ],
-        "rsi": 32.8,
-        "drawdown_pct": -42.65
+        "rsi": 31.4,
+        "drawdown_pct": -44.93
       },
       "ticker": "MDB",
       "name": "MongoDB, Inc.",
       "sector": "Technology",
-      "price": 270.8800048828125,
-      "as_of": "2026-12-02",
+      "price": 260.0899963378906,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 33,
         "growth": 53,
@@ -4272,16 +4273,16 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 174.51006,
-        "forward_pe": 31.830673,
-        "pb": 7.050433,
+        "pe": 174.55704,
+        "forward_pe": 31.789352,
+        "pb": 7.0523314,
         "roe": 0.04158,
         "margin": 0.04151,
         "revenue_growth": 0.244,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 20933937152.0
+        "market_cap": 20939573248.0
       },
       "status": "Delayed public feed"
     },
@@ -4291,66 +4292,66 @@
         "label": "Worth Watching",
         "reasons": [
           "RSI(14): 28",
-          "53.4% below one-year closing high",
-          "Forward/trailing P/E: 15.0",
+          "55.8% below one-year closing high",
+          "Forward/trailing P/E: 14.5",
           "Below 50-day average"
         ],
-        "rsi": 28.1,
-        "drawdown_pct": -53.45
+        "rsi": 28.2,
+        "drawdown_pct": -55.81
       },
       "ticker": "SOFI",
       "name": "SoFi Technologies, Inc.",
       "sector": "Financial Services",
-      "price": 13.779999732971191,
-      "as_of": "2026-12-02",
+      "price": 12.9399995803833,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 69,
+        "value": 70,
         "growth": 88,
         "income": 0,
-        "speculative": 77
+        "speculative": 78
       },
       "risk_score": 27,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 24.50909,
-        "forward_pe": 14.984271,
-        "pb": 1.5474685,
+        "pe": 23.527271,
+        "forward_pe": 14.451963,
+        "pb": 1.485478,
         "roe": 0.07351,
         "margin": 0.15745,
         "revenue_growth": 0.439,
         "earnings_growth": 0.644,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 17494888448.0
+        "market_cap": 16794053632.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 69,
+        "score": 75,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 39",
-          "45.3% below one-year closing high",
+          "RSI(14): 52",
+          "45.2% below one-year closing high",
           "Forward/trailing P/E: -7.0",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
-        "rsi": 38.6,
-        "drawdown_pct": -45.3
+        "rsi": 51.5,
+        "drawdown_pct": -45.17
       },
       "ticker": "RIVN",
       "name": "Rivian Automotive, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 12.279999732971191,
-      "as_of": "2026-12-02",
+      "price": 12.3100004196167,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 57,
         "growth": 58,
         "income": 0,
-        "speculative": 48
+        "speculative": 47
       },
       "risk_score": 64,
       "risk": "Moderate",
@@ -4358,38 +4359,38 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": -6.965759,
-        "pb": 3.1323755,
+        "forward_pe": -7.0328393,
+        "pb": 3.1580298,
         "roe": -0.54879004,
         "margin": -0.45880002,
         "revenue_growth": 0.383,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": null,
-        "market_cap": 17825214464.0
+        "market_cap": 17971204096.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 64,
+        "score": 70,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 28",
-          "80.3% below one-year closing high",
+          "RSI(14): 43",
+          "79.5% below one-year closing high",
           "Forward/trailing P/E: -0.4",
           "Below 50-day average",
           "Elevated model risk",
           "Valuation evidence incomplete"
         ],
-        "rsi": 27.9,
-        "drawdown_pct": -80.28
+        "rsi": 42.5,
+        "drawdown_pct": -79.51
       },
       "ticker": "LCID",
       "name": "Lucid Group, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 2.7899999618530273,
-      "as_of": "2026-12-02",
+      "price": 2.75,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 55,
         "growth": 27,
@@ -4402,127 +4403,127 @@
       "coverage": 10,
       "metrics": {
         "pe": null,
-        "forward_pe": -0.4252111,
-        "pb": -0.5332829,
+        "forward_pe": -0.4164143,
+        "pb": -0.5200454,
         "roe": -1.55076,
         "margin": -2.37566,
         "revenue_growth": 0.041,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 1117432960.0
+        "market_cap": 1089695232.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 76,
+        "score": 83,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 39",
-          "60.1% below one-year closing high",
-          "Forward/trailing P/E: -24.4",
+          "RSI(14): 54",
+          "57.0% below one-year closing high",
+          "Forward/trailing P/E: -21.8",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
-        "rsi": 38.7,
-        "drawdown_pct": -60.05
+        "rsi": 53.8,
+        "drawdown_pct": -57.0
       },
       "ticker": "IONQ",
       "name": "IonQ, Inc.",
       "sector": "Technology",
-      "price": 28.790000915527344,
-      "as_of": "2026-12-02",
+      "price": 30.989999771118164,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 81,
+        "value": 82,
         "growth": 75,
         "income": 0,
-        "speculative": 81
+        "speculative": 82
       },
       "risk_score": 19,
       "risk": "Lower",
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 20.02312,
-        "forward_pe": -24.38063,
-        "pb": 2.8386462,
+        "pe": 17.913294,
+        "forward_pe": -21.811655,
+        "pb": 2.5395393,
         "roe": 0.06903,
         "margin": 0.67091006,
         "revenue_growth": 3.36,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 16034228224.0
+        "market_cap": 14344709120.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 45,
+        "score": 46,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 41",
-          "61.0% below one-year closing high",
-          "Forward/trailing P/E: 840.0",
+          "RSI(14): 43",
+          "62.8% below one-year closing high",
+          "Forward/trailing P/E: 781.4",
           "Below 50-day average"
         ],
-        "rsi": 40.8,
-        "drawdown_pct": -61.02
+        "rsi": 43.4,
+        "drawdown_pct": -62.77
       },
       "ticker": "RKLB",
       "name": "Rocket Lab Corporation",
       "sector": "Industrials",
-      "price": 58.560001373291016,
-      "as_of": "2026-12-02",
+      "price": 55.93000030517578,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 20,
         "growth": 58,
         "income": 0,
-        "speculative": 58
+        "speculative": 60
       },
-      "risk_score": 39,
+      "risk_score": 40,
       "risk": "Moderate",
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
         "pe": null,
-        "forward_pe": 840.0391,
-        "pb": 6.623706,
+        "forward_pe": 781.3635,
+        "pb": 6.161049,
         "roe": -0.06406,
         "margin": -0.25726,
         "revenue_growth": 0.727,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 40465817600.0
+        "market_cap": 37639331840.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 69,
+        "score": 70,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 37",
-          "77.4% below one-year closing high",
-          "Forward/trailing P/E: -18.8",
+          "RSI(14): 40",
+          "79.0% below one-year closing high",
+          "Forward/trailing P/E: -20.5",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
-        "rsi": 36.7,
-        "drawdown_pct": -77.36
+        "rsi": 39.9,
+        "drawdown_pct": -79.01
       },
       "ticker": "ASTS",
       "name": "AST SpaceMobile, Inc.",
       "sector": "Technology",
-      "price": 30.1299991607666,
-      "as_of": "2026-12-02",
+      "price": 27.940000534057617,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 50,
         "growth": 60,
         "income": 0,
-        "speculative": 77
+        "speculative": 78
       },
       "risk_score": 63,
       "risk": "Moderate",
@@ -4530,37 +4531,37 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": -18.827013,
-        "pb": 5.290738,
+        "forward_pe": -20.48132,
+        "pb": 4.8642063,
         "roe": -0.43232,
         "margin": 0.0,
         "revenue_growth": 1.871,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": null,
-        "market_cap": 12178123776.0
+        "market_cap": 11196340224.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 71,
+        "score": 70,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 38",
-          "79.7% below one-year closing high",
-          "Forward/trailing P/E: -20.0",
+          "RSI(14): 35",
+          "81.2% below one-year closing high",
+          "Forward/trailing P/E: -17.0",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
-        "rsi": 37.5,
-        "drawdown_pct": -79.69
+        "rsi": 34.9,
+        "drawdown_pct": -81.24
       },
       "ticker": "OKLO",
       "name": "Oklo Inc.",
       "sector": "Utilities",
-      "price": 22.68000030517578,
-      "as_of": "2026-12-02",
+      "price": 19.760000228881836,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 65,
         "growth": 40,
@@ -4573,15 +4574,15 @@
       "coverage": 8,
       "metrics": {
         "pe": null,
-        "forward_pe": -19.991905,
-        "pb": 1.2153631,
+        "forward_pe": -16.984846,
+        "pb": 1.0570236,
         "roe": -0.0679,
         "margin": 0.0,
         "revenue_growth": null,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": null,
-        "market_cap": 4436979712.0
+        "market_cap": 3858922496.0
       },
       "status": "Delayed public feed"
     },
@@ -4590,20 +4591,20 @@
         "score": 68,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 26",
-          "83.2% below one-year closing high",
-          "Forward/trailing P/E: -6.6",
+          "RSI(14): 30",
+          "83.5% below one-year closing high",
+          "Forward/trailing P/E: -6.0",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
-        "rsi": 26.3,
-        "drawdown_pct": -83.19
+        "rsi": 30.2,
+        "drawdown_pct": -83.49
       },
       "ticker": "SMR",
       "name": "NuScale Power Corporation",
       "sector": "Industrials",
-      "price": 3.8399999141693115,
-      "as_of": "2026-12-02",
+      "price": 3.559999942779541,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 65,
         "growth": 20,
@@ -4616,15 +4617,15 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": -6.632965,
-        "pb": 0.7931035,
+        "forward_pe": -6.0392213,
+        "pb": 0.72210956,
         "roe": -0.17122999,
         "margin": 0.0,
         "revenue_growth": -0.966,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": null,
-        "market_cap": 1605321728.0
+        "market_cap": 1461622912.0
       },
       "status": "Delayed public feed"
     },
@@ -4633,22 +4634,22 @@
         "score": 40,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 16",
-          "62.1% below one-year closing high",
-          "Forward/trailing P/E: 51.3",
+          "RSI(14): 19",
+          "62.7% below one-year closing high",
+          "Forward/trailing P/E: 49.6",
           "Below 50-day average",
           "Elevated model risk"
         ],
-        "rsi": 15.9,
-        "drawdown_pct": -62.12
+        "rsi": 19.5,
+        "drawdown_pct": -62.66
       },
       "ticker": "HIMS",
       "name": "Hims & Hers Health, Inc.",
       "sector": "Healthcare",
-      "price": 15.15999984741211,
-      "as_of": "2026-12-02",
+      "price": 14.869999885559082,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 3,
+        "value": 4,
         "growth": 58,
         "income": 0,
         "speculative": 70
@@ -4659,78 +4660,78 @@
       "coverage": 10,
       "metrics": {
         "pe": null,
-        "forward_pe": 51.3,
-        "pb": 10.151715,
+        "forward_pe": 49.566666,
+        "pb": 9.808707,
         "roe": -0.40765998,
         "margin": -0.06651,
         "revenue_growth": 0.486,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 3607607040.0
+        "market_cap": 3485712640.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 66,
+        "score": 71,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 43",
-          "45.4% below one-year closing high",
-          "Forward/trailing P/E: 20.1",
+          "RSI(14): 54",
+          "40.3% below one-year closing high",
+          "Forward/trailing P/E: 20.2",
           "Above 50-day average"
         ],
-        "rsi": 43.0,
-        "drawdown_pct": -45.44
+        "rsi": 54.3,
+        "drawdown_pct": -40.31
       },
       "ticker": "CELH",
       "name": "Celsius Holdings, Inc.",
       "sector": "Consumer Defensive",
-      "price": 30.93000030517578,
-      "as_of": "2026-12-02",
+      "price": 33.84000015258789,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 54,
+        "value": 53,
         "growth": 50,
         "income": 0,
         "speculative": 56
       },
       "risk_score": 29,
       "risk": "Lower",
-      "entry_score": 55,
+      "entry_score": 80,
       "coverage": 11,
       "metrics": {
-        "pe": 37.73034,
-        "forward_pe": 20.085415,
-        "pb": 6.627196,
+        "pe": 34.886597,
+        "forward_pe": 20.240929,
+        "pb": 6.6785083,
         "roe": 0.10572,
         "margin": 0.10005,
         "revenue_growth": 0.168,
         "earnings_growth": null,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 8413681152.0
+        "market_cap": 8478825472.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 46,
+        "score": 47,
         "label": "Wait / Higher Risk",
         "reasons": [
-          "RSI(14): 50",
-          "38.3% below one-year closing high",
-          "Forward/trailing P/E: 87.0",
+          "RSI(14): 53",
+          "38.5% below one-year closing high",
+          "Forward/trailing P/E: 84.1",
           "Above 50-day average"
         ],
-        "rsi": 50.5,
-        "drawdown_pct": -38.34
+        "rsi": 53.2,
+        "drawdown_pct": -38.5
       },
       "ticker": "CAVA",
       "name": "CAVA Group, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 60.04999923706055,
-      "as_of": "2026-12-02",
+      "price": 59.88999938964844,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 22,
         "growth": 36,
@@ -4742,39 +4743,39 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 112.67273,
-        "forward_pe": 87.03896,
-        "pb": 8.430146,
+        "pe": 108.89091,
+        "forward_pe": 84.11753,
+        "pb": 8.147191,
         "roe": 0.07949,
         "margin": 0.04499,
         "revenue_growth": 0.22,
         "earnings_growth": -0.083,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 7240789504.0
+        "market_cap": 6997754880.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 70,
+        "score": 72,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 41",
-          "27.5% below one-year closing high",
-          "Forward/trailing P/E: 20.2",
+          "RSI(14): 47",
+          "22.9% below one-year closing high",
+          "Forward/trailing P/E: 20.9",
           "Above 50-day average"
         ],
-        "rsi": 41.1,
-        "drawdown_pct": -27.46
+        "rsi": 46.9,
+        "drawdown_pct": -22.85
       },
       "ticker": "DUOL",
       "name": "Duolingo, Inc.",
       "sector": "Technology",
-      "price": 151.66000366210938,
-      "as_of": "2026-12-02",
+      "price": 161.3000030517578,
+      "as_of": "2026-12-04",
       "scores": {
-        "value": 59,
+        "value": 58,
         "growth": 31,
         "income": 0,
         "speculative": 43
@@ -4784,37 +4785,37 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 51.649006,
-        "forward_pe": 20.232836,
-        "pb": 4.959303,
+        "pe": 53.4106,
+        "forward_pe": 20.922918,
+        "pb": 5.12845,
         "roe": 0.104499996,
         "margin": 0.12327,
         "revenue_growth": 0.137,
         "earnings_growth": -0.909,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 7358864896.0
+        "market_cap": 7609853440.0
       },
       "status": "Delayed public feed"
     },
     {
       "opportunity": {
-        "score": 85,
+        "score": 84,
         "label": "Worth Watching",
         "reasons": [
-          "RSI(14): 48",
-          "22.1% below one-year closing high",
-          "Forward/trailing P/E: 13.1",
+          "RSI(14): 46",
+          "26.7% below one-year closing high",
+          "Forward/trailing P/E: 12.9",
           "Below 50-day average"
         ],
-        "rsi": 48.0,
-        "drawdown_pct": -22.13
+        "rsi": 46.0,
+        "drawdown_pct": -26.67
       },
       "ticker": "AFRM",
       "name": "Affirm Holdings, Inc.",
       "sector": "Financial Services",
-      "price": 66.80000305175781,
-      "as_of": "2026-12-02",
+      "price": 62.900001525878906,
+      "as_of": "2026-12-04",
       "scores": {
         "value": 82,
         "growth": 100,
@@ -4823,19 +4824,19 @@
       },
       "risk_score": 42,
       "risk": "Moderate",
-      "entry_score": 50,
+      "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 11.110919,
-        "forward_pe": 13.129386,
-        "pb": 3.778066,
+        "pe": 11.353791,
+        "forward_pe": 12.881584,
+        "pb": 3.7067595,
         "roe": 0.44491002,
         "margin": 0.43862,
         "revenue_growth": 0.352,
         "earnings_growth": 1.014,
         "dividend_yield": 0.0,
         "payout": 0.0,
-        "market_cap": 21734184960.0
+        "market_cap": 21323978752.0
       },
       "status": "Delayed public feed"
     }
@@ -4844,101 +4845,101 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7405.97998046875,
+      "close": 7297.06982421875,
       "peak": 7818.93017578125,
-      "drawdown_pct": -5.28,
+      "drawdown_pct": -6.67,
       "levels": {
         "5": 7427.98,
         "10": 7037.04,
         "15": 6646.09,
         "20": 6255.14
       },
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "basis": "Highest daily close within past 1 year"
     },
     {
       "name": "Nasdaq Composite",
       "ticker": "^IXIC",
-      "close": 24773.01953125,
+      "close": 24186.779296875,
       "peak": 27599.7890625,
-      "drawdown_pct": -10.24,
+      "drawdown_pct": -12.37,
       "levels": {
         "5": 26219.8,
         "10": 24839.81,
         "15": 23459.82,
         "20": 22079.83
       },
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "basis": "Highest daily close within past 1 year"
     },
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
-      "close": 51156.87109375,
+      "close": 50760.7890625,
       "peak": 54349.12109375,
-      "drawdown_pct": -5.87,
+      "drawdown_pct": -6.6,
       "levels": {
         "5": 51631.67,
         "10": 48914.21,
         "15": 46196.75,
         "20": 43479.3
       },
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "basis": "Highest daily close within past 1 year"
     },
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "close": 2778.696533203125,
+      "close": 2772.90478515625,
       "peak": 3068.419921875,
-      "drawdown_pct": -9.44,
+      "drawdown_pct": -9.63,
       "levels": {
         "5": 2915.0,
         "10": 2761.58,
         "15": 2608.16,
         "20": 2454.74
       },
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "basis": "Highest daily close within past 1 year"
     },
     {
       "name": "RSP (Equal Weight S&P 500)",
       "ticker": "RSP",
-      "close": 219.6199951171875,
+      "close": 219.77999877929688,
       "peak": 223.3300018310547,
-      "drawdown_pct": -1.66,
+      "drawdown_pct": -1.59,
       "levels": {
         "5": 212.16,
         "10": 201.0,
         "15": 189.83,
         "20": 178.66
       },
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-04",
       "basis": "Highest daily close within past 1 year"
     },
     {
       "name": "VTI (Total US Market)",
       "ticker": "VTI",
-      "close": 364.510009765625,
+      "close": 359.8999938964844,
       "peak": 383.33258056640625,
-      "drawdown_pct": -4.91,
+      "drawdown_pct": -6.11,
       "levels": {
         "5": 364.17,
         "10": 345.0,
         "15": 325.83,
         "20": 306.67
       },
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-04",
       "basis": "Highest daily close within past 1 year"
     }
   ],
   "market": {
     "vix": {
-      "value": 18.46,
-      "as_of": "2026-12-03",
+      "value": 21.67,
+      "as_of": "2026-12-04",
       "interpretation": "Moderate volatility expectations"
     },
-    "trend": "S&P 500 -5.28% from 1y peak",
+    "trend": "S&P 500 -6.67% from 1y peak",
     "entry": "Model-specific scores; not a trade signal"
   }
 }
