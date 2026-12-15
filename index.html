@@ -21,7 +21,7 @@ function showStock(ticker){const t=(data.stocks||[]).find(s=>s.ticker===ticker);
  try{
   const [daily,live]=await Promise.allSettled([
    fetch("./data/latest.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Daily snapshot unavailable");return r.json()}),
-   fetch("./data/index_live.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Intraday feed unavailable");return r.json()})
+   fetch("https://raw.githubusercontent.com/pickmaster2000/Stockmaster2000/main/data/index_live.json?t="+Date.now(),{cache:"no-store"}).catch(()=>fetch("./data/index_live.json?t="+Date.now(),{cache:"no-store"})).then(r=>{if(!r.ok)throw Error("Intraday feed unavailable");return r.json()})
   ]);
   if(daily.status==="fulfilled"&&Array.isArray(daily.value.indices)){data=daily.value;render();}
   if(live.status==="fulfilled"&&Array.isArray(live.value.indices)){const merged=new Map((indexLive?.indices||[]).map(q=>[q.ticker,q]));for(const q of live.value.indices){if(!merged.has(q.ticker)||Date.parse(q.as_of)>=Date.parse(merged.get(q.ticker).as_of))merged.set(q.ticker,q);}indexLive={indices:[...merged.values()]};}
@@ -31,36 +31,11 @@ function showStock(ticker){const t=(data.stocks||[]).find(s=>s.ticker===ticker);
    const times=indexLive.indices.map(i=>Date.parse(i.as_of)).filter(Number.isFinite);
    const latest=times.length?Math.max(...times):NaN;
    const label=Number.isFinite(latest)?new Date(latest).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York",timeZoneName:"short"}):"unknown";
-   message.textContent="Latest available quote: "+label+". Updated approximately every 15 minutes during US market hours, subject to feed delays and GitHub scheduling.";
+   const age=(Date.now()-latest)/60000; const ny=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()); const part=t=>ny.find(p=>p.type===t)?.value; const minute=Number(part("hour"))*60+Number(part("minute")); const marketHours=!["Sat","Sun"].includes(part("weekday"))&&minute>=570&&minute<960; message.textContent="Latest available quote: "+label+". "+(marketHours&&age>30?"Warning: quotes are over 30 minutes old. ":"")+"Scheduled updates are best effort; refresh checks the latest published data. ";
   }else message.textContent="Showing latest published closing prices. Intraday feed not yet available; check after its first successful scheduled run.";
  }catch(error){message.textContent="Index refresh unavailable: "+error.message;}
  finally{button.disabled=false;button.textContent="Refresh index data";}
 }
-async function refreshOnDemand(){
- await refreshPublishedIndices();
- const button=el("refreshIndices"), message=el("indexRefreshStatus");
- if(!data.indices?.length)return;
- button.disabled=true;button.textContent="Fetching quotes…";
- message.textContent="Requesting fresh quotes from the market data provider…";
- try{
-  const results=await Promise.allSettled(data.indices.map(async i=>{
-   const response=await fetch("https://query1.finance.yahoo.com/v8/finance/chart/"+encodeURIComponent(i.ticker)+"?interval=5m&range=1d",{cache:"no-store",signal:AbortSignal.timeout(10000)});
-   if(!response.ok)throw Error("Quote unavailable");
-   const meta=(await response.json()).chart?.result?.[0]?.meta;
-   if(!Number.isFinite(meta?.regularMarketPrice)||meta.regularMarketPrice<=0||!Number.isFinite(meta.regularMarketTime))throw Error("Invalid quote");
-   return {ticker:i.ticker,price:meta.regularMarketPrice,as_of:new Date(meta.regularMarketTime*1000).toISOString()};
-  }));
-  const quotes=new Map((indexLive?.indices||[]).map(q=>[q.ticker,q]));
-  let count=0;
-  for(const result of results)if(result.status==="fulfilled"){
-   const q=result.value, previous=quotes.get(q.ticker);
-   if(Date.parse(q.as_of)>=Math.max(Date.parse(previous?.as_of)||0,Date.parse(data.indices.find(i=>i.ticker===q.ticker)?.as_of)||0)){quotes.set(q.ticker,q);count++;}
-  }
-  indexLive={indices:[...quotes.values()]};renderIndices();
-  message.textContent=count?"Provider returned usable quotes for "+count+" of "+data.indices.length+" indices. Quote timestamps are shown in the table; prices may be delayed.":"Direct quote request unavailable or older than published data. Showing the latest published snapshot. The scheduled refresh remains active.";
- }catch(error){message.textContent="Direct quote refresh unavailable. Showing the latest published snapshot.";}
- finally{button.disabled=false;button.textContent="Refresh index data";}
-}
-el("refreshIndices").onclick=refreshOnDemand;
+el("refreshIndices").onclick=refreshPublishedIndices;
 refreshPublishedIndices();
 </script></body></html>
