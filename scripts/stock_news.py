@@ -7,11 +7,18 @@ RISK = re.compile(
     r"\b(?:cuts? (?:its )?(?:full.year |annual |revenue |earnings )?(?:guidance|outlook|forecast)"
     r"|lowers? (?:its )?(?:full.year |annual |revenue |earnings )?(?:guidance|outlook|forecast)"
     r"|(?:withdraws?|suspends?) (?:its )?(?:guidance|outlook|forecast)"
+    r"|(?:cuts?|suspends?|eliminates?) (?:its )?(?:quarterly )?dividend"
+    r"|(?:reports?|discloses?) (?:a )?material weakness"
+    r"|(?:defaults? on|misses?) (?:its )?(?:debt|interest payment)"
     r"|files? for (?:chapter 11|bankruptcy)|receives? (?:a )?delisting notice"
     r"|(?:to |will )?restate(?:s)? (?:its )?(?:financial statements|earnings|results)"
     r"|(?:sec|doj) (?:opens?|launches?) (?:a |an )?(?:probe|investigation) into)\b",
     re.IGNORECASE,
 )
+
+
+POSITIVE = re.compile(r"\b(?:raises? (?:its )?(?:full.year |annual |earnings |revenue )?(?:guidance|outlook|forecast)|beats? (?:earnings|revenue) (?:estimates|expectations)|wins? (?:a )?major contract)\b", re.I)
+CAUTION = re.compile(r"\b(?:misses? (?:earnings|revenue) (?:estimates|expectations)|announces? layoffs|faces? (?:a )?lawsuit|reports? (?:a )?data breach)\b", re.I)
 
 
 def review_headlines(entries, ticker, name, now):
@@ -30,7 +37,7 @@ def review_headlines(entries, ticker, name, now):
         try:
             published = (datetime.fromisoformat(content["pubDate"].replace("Z", "+00:00"))
                          if "pubDate" in content else datetime.fromtimestamp(content["providerPublishTime"], timezone.utc))
-            if published.tzinfo is None or not now - timedelta(days=7) <= published <= now:
+            if published.tzinfo is None or not now - timedelta(days=30) <= published <= now:
                 continue
         except (KeyError, TypeError, ValueError, OverflowError, OSError):
             continue
@@ -52,12 +59,20 @@ def review_headlines(entries, ticker, name, now):
                 not re.search(r"\b(?:may|might|could|never|denies|rival)\b",
                               title[match.end():risk.start()], re.I))
         ))
-        headline = dict(title=title[:350], url=url, published_at=published.isoformat(), risk=flagged)
+        def tied(pattern):
+            event = pattern.search(title)
+            return bool(event and match and 0 <= event.start() - match.end() <= 13
+                        and not re.search(r"\b(?:may|might|could|never|denies|rival)\b", title[match.end():event.start()], re.I))
+        fresh = published >= now - timedelta(days=7)
+        if not fresh and not flagged:
+            continue
+        sentiment = "high_risk" if flagged else "caution" if tied(CAUTION) else "positive" if tied(POSITIVE) else "neutral"
+        headline = dict(title=title[:350], url=url, published_at=published.isoformat(), risk=flagged, sentiment=sentiment)
         recent.setdefault(title.casefold().strip(), headline)
-    headlines = sorted(recent.values(), key=lambda h: (h["risk"], h["published_at"]), reverse=True)
+    headlines = sorted(recent.values(), key=lambda h: ({"high_risk":3,"caution":2,"positive":1,"neutral":0}[h["sentiment"]], h["published_at"]), reverse=True)
     status = ("review" if headlines and headlines[0]["risk"] else
               "checked" if headlines else "no_recent_headlines")
-    return dict(status=status, headlines=headlines[:4])
+    return dict(status=status, headlines=headlines[:4], sentiment=headlines[0]["sentiment"] if headlines else "unavailable")
 
 
 def screen_candidates(stocks, fetch, now):
@@ -73,7 +88,7 @@ def screen_candidates(stocks, fetch, now):
             review = review_headlines(fetch(ticker), ticker, stock["name"], now)
         except Exception as exc:
             print("News unavailable", ticker, type(exc).__name__)
-            review = dict(status="unavailable", headlines=[])
+            review = dict(status="unavailable", headlines=[], sentiment="unavailable")
         opportunity["news"] = review
         if review["status"] == "review":
             opportunity["label"] = "Needs News Review"
