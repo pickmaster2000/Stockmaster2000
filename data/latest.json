@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-15T22:57:04.142384+00:00",
+  "updated_at": "2026-12-15T23:23:54.684083+00:00",
   "source": "Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)",
   "stocks": [
     {
@@ -103,30 +103,35 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
-              "url": "https://www.cryptoprowl.com/releases/nvidia-suspends-china-shipments-of-four-chips-still-cleared-for-export-8403",
-              "published_at": "2026-12-15T22:46:00+00:00",
-              "risk": false
-            },
-            {
               "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
               "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-              "published_at": "2026-12-15T22:45:50+00:00",
-              "risk": false
+              "published_at": "2026-12-15T23:20:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
-              "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
-              "published_at": "2026-12-15T22:38:17+00:00",
-              "risk": false
+              "title": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
+              "url": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html",
+              "published_at": "2026-12-15T23:13:57+00:00",
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
-              "title": "BofA Sees Another \u201c10 to 15 Percent Decline\u201d in Chip Stocks. Nvidia Dip Buyers Are Early",
-              "url": "https://www.tikr.com/blog/bofa-sees-another-10-to-15-percent-decline-in-chip-stocks-nvidia-dip-buyers-are-early?ref=yahoofinance&tlnk=yf-261215-9c6xcw2g",
-              "published_at": "2026-12-15T22:25:17+00:00",
-              "risk": false
+              "title": "The Buffett Indicator Is Near Its Highest Level in History. Does That Mean a Stock Market Crash Is Coming in 2027?",
+              "url": "https://www.fool.com/investing/2026/12/15/the-buffett-indicator-is-near-its-highest-level-in-history-does-that-mean-a-stock-market-crash-is-coming-in-2027/",
+              "published_at": "2026-12-15T22:58:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next?",
+              "url": "https://www.fool.com/investing/2026/12/15/vanguard-split-5-of-its-etfs-in-april-will-its-s-and-p-500-fund-be-next/",
+              "published_at": "2026-12-15T22:58:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "NVDA",
@@ -258,30 +263,35 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?",
+              "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+              "published_at": "2026-12-15T22:50:56+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
               "url": "https://stocktwits.com/news-articles/markets/equity/democratic-senators-introduce-bill-to-tax-ai-data-centers-on-power-usage/cN5yLWGRaby",
               "published_at": "2026-12-15T21:59:28+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
               "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
               "published_at": "2026-12-15T21:47:23+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Oracle jumps but US stocks close down as energy shares weigh",
               "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
               "published_at": "2026-12-15T21:31:08+00:00",
-              "risk": false
-            },
-            {
-              "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
-              "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo",
-              "published_at": "2026-12-15T21:16:23+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "META",
@@ -374,27 +384,32 @@
               "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
               "published_at": "2026-12-15T22:38:17+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
               "published_at": "2026-12-15T22:11:35+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery",
               "url": "https://beincrypto.com/bofa-top-chip-stocks-2027-recovery/?utm_source=yahoo&utm_medium=syndication",
               "published_at": "2026-12-15T21:30:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
               "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo",
               "published_at": "2026-12-15T21:16:23+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "AVGO",
@@ -988,30 +1003,35 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Oracle beats revenue expectations, but debt remains a concern",
+              "url": "https://finance.yahoo.com/video/oracle-beats-revenue-expectations-but-debt-remains-a-concern-135923530.html",
+              "published_at": "2026-12-15T13:59:23+00:00",
+              "risk": false,
+              "sentiment": "positive"
+            },
+            {
               "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
               "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-              "published_at": "2026-12-15T22:45:50+00:00",
-              "risk": false
+              "published_at": "2026-12-15T23:20:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
               "published_at": "2026-12-15T22:38:17+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-jumps-on-strong-fiscal-q2-results-and-raised-guidance/",
               "published_at": "2026-12-15T22:16:41+00:00",
-              "risk": false
-            },
-            {
-              "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
-              "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html",
-              "published_at": "2026-12-15T22:12:15+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "positive"
         }
       },
       "ticker": "ORCL",
@@ -1398,27 +1418,32 @@
               "title": "What Is Cisco Systems (CSCO) Signaling With Its $9 Million Agentic AI Push?",
               "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-signaling-9-210956428.html",
               "published_at": "2026-12-15T21:09:56+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Morgan Stanley Spots Major Growth Opportunity Beyond AI",
               "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-spots-major-growth-183019678.html",
               "published_at": "2026-12-15T18:30:19+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html",
               "published_at": "2026-12-15T17:32:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
               "url": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html",
               "published_at": "2026-12-15T17:30:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "CSCO",
@@ -1469,27 +1494,32 @@
               "title": "Rigetti Computing Is Down 53% This Year Despite Today\u2019s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
               "url": "https://247wallst.com/investing/2026/12/15/rigetti-computing-is-down-53-this-year-despite-todays-5-gain-what-will-it-take-to-get-rgti-stock-back-to-22/",
               "published_at": "2026-12-15T19:50:47+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Inside Quantinuum\u2019s $40 Million Bet to Mass-Produce Quantum Computers",
               "url": "https://www.barrons.com/articles/quantinuum-stock-quantum-computers-monarch-2a37cba2?siteid=yhoof2&yptr=yahoo",
               "published_at": "2026-12-15T19:19:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "IBM Stocks Fall 2.9% as U.S. Quantum Export Controls Take Effect",
               "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-stocks-fall-2-9-183357588.html",
               "published_at": "2026-12-15T18:33:57+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Agentic AI Adoption: AvePoint CRO Taylor Davenport and Chief Strategy & Customer Officer Ali Rohani, Live at NYSE",
               "url": "https://finance.yahoo.com/technology/ai/articles/agentic-ai-adoption-avepoint-cro-173403846.html",
               "published_at": "2026-12-15T17:34:03+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "IBM",
@@ -1918,27 +1948,32 @@
               "title": "Tech themes to trade in AI: rotation, bottlenecks and ETF comparisons",
               "url": "https://finance.yahoo.com/technology/ai/articles/tech-themes-trade-ai-rotation-210300790.html",
               "published_at": "2026-12-15T21:03:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Intuit Expands TurboTax Access Through Chime: Will It Unlock Growth?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-expands-turbotax-access-chime-173600242.html",
               "published_at": "2026-12-15T17:36:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Intuit Paid $12 Billion for Mailchimp in 2021. Now It's Dumping It for $3.68 Billion",
               "url": "https://finance.yahoo.com/small-business/articles/intuit-paid-12-billion-mailchimp-170006780.html",
               "published_at": "2026-12-15T17:00:06+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Can U.S. software stocks shake off AI volatility for a steadier 2027?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/u-software-stocks-shake-off-130253751.html",
               "published_at": "2026-12-15T13:02:53+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "INTU",
@@ -2199,27 +2234,32 @@
               "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
               "published_at": "2026-12-15T22:38:17+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "This Value ETF Owns About 50 Stocks in Roughly Equal Slices. None Is More Than 2.5% of the Fund",
               "url": "https://247wallst.com/investing/etf/2026/12/15/this-value-etf-owns-about-50-stocks-in-roughly-equal-slices-none-is-more-than-2-5-of-the-fund/",
               "published_at": "2026-12-15T22:33:45+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today\u2019s Market",
               "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
               "published_at": "2026-12-15T21:27:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Micron earnings outlook holds despite weaker memory price forecasts",
               "url": "https://www.proactiveinvestors.com/companies/news/1103617/micron-earnings-outlook-holds-despite-weaker-memory-price-forecasts-1103617.html",
               "published_at": "2026-12-15T19:16:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "MU",
@@ -2270,27 +2310,32 @@
               "title": "KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock",
               "url": "https://finance.yahoo.com/markets/stocks/articles/kla-stock-rises-16-why-173300534.html",
               "published_at": "2026-12-15T17:33:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "David Tepper Buys Lam Research as Druckenmiller Exits\u2014One Billionaire Sees a Chip Trap",
               "url": "https://247wallst.com/investing/2026/12/15/david-tepper-buys-lam-research-as-druckenmiller-exits-one-billionaire-sees-a-chip-trap/",
               "published_at": "2026-12-15T15:45:04+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Applied Materials Is Up 16% in 2026 but 60% Off Its June High. Is It Time to Load Up?",
               "url": "https://www.tikr.com/blog/applied-materials-is-up-16-in-2026-but-60-off-its-june-high-is-it-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-qr4mhv3v",
               "published_at": "2026-12-15T14:31:06+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
               "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
               "published_at": "2026-12-15T13:07:59+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "LRCX",
@@ -2341,27 +2386,32 @@
               "title": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
               "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-morgan-214000257.html",
               "published_at": "2026-12-15T21:40:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Applied Materials (AMAT): Extended Customer Visibility Anchors Long-Term Equipment Moat",
               "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-extended-customer-164210994.html",
               "published_at": "2026-12-15T16:42:10+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Applied Materials Is Up 16% in 2026 but 60% Off Its June High. Is It Time to Load Up?",
               "url": "https://www.tikr.com/blog/applied-materials-is-up-16-in-2026-but-60-off-its-june-high-is-it-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-qr4mhv3v",
               "published_at": "2026-12-15T14:31:06+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
               "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
               "published_at": "2026-12-15T13:07:59+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "AMAT",
@@ -3336,27 +3386,32 @@
               "title": "He Took Early Retirement From Northrop Grumman and His Wife Was Laid Off a Month Later. After They Filed for Bankruptcy, the Supreme Court Ruled 9-0 Their IRAs Could Be Shielded From Creditors",
               "url": "https://247wallst.com/personal-finance/2026/12/15/he-took-early-retirement-from-northrop-grumman-and-his-wife-was-laid-off-a-month-later-after-they-filed-for-bankruptcy-the-supreme-court-ruled-9-0-their-iras-could-be-shielded-from-creditors/",
               "published_at": "2026-12-15T16:44:10+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Can AVAV's Record Backlog Drive Growth Amid Rising Defense Spending?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-record-backlog-drive-growth-135700304.html",
               "published_at": "2026-12-15T13:57:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Can FLY Turn Its Lunar South-Pole Milestone Into Profitable Growth?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/fly-turn-lunar-south-pole-135100665.html",
               "published_at": "2026-12-15T13:51:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Should Investors Buy FLY as Engine Licensing Meets Heavy Cash Burn?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-fly-engine-licensing-135000147.html",
               "published_at": "2026-12-15T13:50:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "NOC",
@@ -4621,30 +4676,35 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Does XRP Have a Real Use Case? ChatGPT Responds to the Fed\u2019s Neel Kashkari",
+              "url": "https://247wallst.com/investing/cryptocurrency/2026/12/15/does-xrp-have-a-real-use-case-chatgpt-responds-to-the-feds-neel-kashkari/",
+              "published_at": "2026-12-15T22:59:34+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know",
               "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html",
               "published_at": "2026-12-15T21:45:05+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
               "url": "https://247wallst.com/investing/cryptocurrency/2026/12/15/why-is-bitcoin-falling-again-this-time-the-dollar-may-be-the-problem/",
               "published_at": "2026-12-15T21:15:18+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Coinbase\u2019s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today\u2019s Price",
               "url": "https://247wallst.com/investing/2026/12/15/coinbases-25-collapse-over-1-month-goldman-sachs-expects-65-returns-for-buyers-at-todays-price/",
               "published_at": "2026-12-15T17:45:44+00:00",
-              "risk": false
-            },
-            {
-              "title": "What Changed BofA\u2019s Mind on SoFi (SOFI)?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/changed-bofa-mind-sofi-sofi-172055900.html",
-              "published_at": "2026-12-15T17:20:55+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "SOFI",
@@ -4783,27 +4843,32 @@
               "title": "Rigetti Computing Is Down 53% This Year Despite Today\u2019s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
               "url": "https://247wallst.com/investing/2026/12/15/rigetti-computing-is-down-53-this-year-despite-todays-5-gain-what-will-it-take-to-get-rgti-stock-back-to-22/",
               "published_at": "2026-12-15T19:50:47+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Inside Quantinuum\u2019s $40 Million Bet to Mass-Produce Quantum Computers",
               "url": "https://www.barrons.com/articles/quantinuum-stock-quantum-computers-monarch-2a37cba2?siteid=yhoof2&yptr=yahoo",
               "published_at": "2026-12-15T19:19:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "3 Quantum Computing Stocks for 2027: Can Revenues Catch Up With Hype?",
               "url": "https://finance.yahoo.com/technology/articles/3-quantum-computing-stocks-2027-190000870.html",
               "published_at": "2026-12-15T19:00:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Quantinuum Soars 9% as BofA Stays Bullish: Analyst Calls It \u201cThe Current Performance Leader\u201d",
               "url": "https://www.tikr.com/blog/quantinuum-soars-9-as-bofa-stays-bullish-analyst-calls-it-the-current-performance-leader?ref=yahoofinance&tlnk=yf-261215-p76jh4q8",
               "published_at": "2026-12-15T18:59:42+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "IONQ",
@@ -5194,27 +5259,32 @@
               "title": "AI Phase 2: Why the Smart Money Is Moving From Chipmakers to These 5 AI Adopters in 2027",
               "url": "https://finance.yahoo.com/technology/ai/articles/ai-phase-2-why-smart-211059434.html",
               "published_at": "2026-12-15T21:10:59+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "SoFi Could Be Approaching a Profitability Milestone That Changes Its Valuation",
               "url": "https://247wallst.com/investing/2026/12/14/sofi-could-be-approaching-a-profitability-milestone-that-changes-its-valuation/",
               "published_at": "2026-12-14T15:17:58+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Affirm Holdings (AFRM) Moves 7.4% Higher: Will This Strength Last?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/affirm-holdings-afrm-moves-7-133100939.html",
               "published_at": "2026-12-14T13:31:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             },
             {
               "title": "Can Affirm Bank on Cheaper Funding After FDIC Nod? Stock Jumps 7.4%",
               "url": "https://finance.yahoo.com/markets/stocks/articles/affirm-bank-cheaper-funding-fdic-123400728.html",
               "published_at": "2026-12-14T12:34:00+00:00",
-              "risk": false
+              "risk": false,
+              "sentiment": "neutral"
             }
-          ]
+          ],
+          "sentiment": "neutral"
         }
       },
       "ticker": "AFRM",
@@ -5363,7 +5433,7 @@
       "max_drawdown_pct": -11.61,
       "pullback_pct": 11.61,
       "trend_pct": -7.66,
-      "risk_adjusted": 0.15007186633740335,
+      "risk_adjusted": 0.15007191514299287,
       "score": 58,
       "coverage": 5,
       "entry_score": 48,
@@ -5382,7 +5452,7 @@
       "max_drawdown_pct": -11.3,
       "pullback_pct": 11.46,
       "trend_pct": -7.26,
-      "risk_adjusted": 0.17004568947815152,
+      "risk_adjusted": 0.17004504503244947,
       "score": 72,
       "coverage": 5,
       "entry_score": 54,
@@ -5401,7 +5471,7 @@
       "max_drawdown_pct": -11.62,
       "pullback_pct": 11.62,
       "trend_pct": -7.67,
-      "risk_adjusted": 0.1451104718323903,
+      "risk_adjusted": 0.14511104887233203,
       "score": 30,
       "coverage": 5,
       "entry_score": 34,
@@ -5420,7 +5490,7 @@
       "max_drawdown_pct": -7.85,
       "pullback_pct": 7.12,
       "trend_pct": -4.05,
-      "risk_adjusted": 0.6891510668027474,
+      "risk_adjusted": 0.6891510108292168,
       "score": 80,
       "coverage": 5,
       "entry_score": 52,
@@ -5439,7 +5509,7 @@
       "max_drawdown_pct": -11.76,
       "pullback_pct": 12.0,
       "trend_pct": -7.69,
-      "risk_adjusted": 0.13473144645922736,
+      "risk_adjusted": 0.13473145816714469,
       "score": 24,
       "coverage": 5,
       "entry_score": 31,
@@ -5458,7 +5528,7 @@
       "max_drawdown_pct": -11.39,
       "pullback_pct": 11.93,
       "trend_pct": -7.62,
-      "risk_adjusted": 0.15952476850031855,
+      "risk_adjusted": 0.15952427821291387,
       "score": 62,
       "coverage": 5,
       "entry_score": 50,
@@ -5477,7 +5547,7 @@
       "max_drawdown_pct": -11.96,
       "pullback_pct": 11.96,
       "trend_pct": -8.02,
-      "risk_adjusted": 0.12248421915061769,
+      "risk_adjusted": 0.12248488922617015,
       "score": 23,
       "coverage": 5,
       "entry_score": 31,
@@ -5496,7 +5566,7 @@
       "max_drawdown_pct": -19.67,
       "pullback_pct": 17.52,
       "trend_pct": -8.39,
-      "risk_adjusted": 0.1319313782295296,
+      "risk_adjusted": 0.13193192201200027,
       "score": 66,
       "coverage": 5,
       "entry_score": 58,
@@ -5534,7 +5604,7 @@
       "max_drawdown_pct": -18.3,
       "pullback_pct": 17.64,
       "trend_pct": -9.6,
-      "risk_adjusted": -0.22193768873261963,
+      "risk_adjusted": -0.2219372708833737,
       "score": 55,
       "coverage": 5,
       "entry_score": 52,
@@ -5572,7 +5642,7 @@
       "max_drawdown_pct": -21.26,
       "pullback_pct": 19.31,
       "trend_pct": -9.92,
-      "risk_adjusted": -0.4747504377074991,
+      "risk_adjusted": -0.47475044163446156,
       "score": 8,
       "coverage": 5,
       "entry_score": 29,
@@ -5591,7 +5661,7 @@
       "max_drawdown_pct": -19.25,
       "pullback_pct": 18.21,
       "trend_pct": -9.66,
-      "risk_adjusted": -0.19223637769743243,
+      "risk_adjusted": -0.1922363935524314,
       "score": 52,
       "coverage": 5,
       "entry_score": 51,
@@ -5610,7 +5680,7 @@
       "max_drawdown_pct": -8.01,
       "pullback_pct": 8.01,
       "trend_pct": -4.89,
-      "risk_adjusted": 1.0558600378928906,
+      "risk_adjusted": 1.055859099731051,
       "score": 91,
       "coverage": 5,
       "entry_score": 57,
@@ -5629,7 +5699,7 @@
       "max_drawdown_pct": -8.09,
       "pullback_pct": 9.02,
       "trend_pct": -5.58,
-      "risk_adjusted": 0.810204269379087,
+      "risk_adjusted": 0.8102041015951807,
       "score": 58,
       "coverage": 5,
       "entry_score": 42,
@@ -5648,7 +5718,7 @@
       "max_drawdown_pct": -9.38,
       "pullback_pct": 9.78,
       "trend_pct": -5.4,
-      "risk_adjusted": 0.49848293937253807,
+      "risk_adjusted": 0.49848279035847903,
       "score": 40,
       "coverage": 5,
       "entry_score": 35,
@@ -5667,7 +5737,7 @@
       "max_drawdown_pct": -8.92,
       "pullback_pct": 8.92,
       "trend_pct": -5.73,
-      "risk_adjusted": 1.2721746475879225,
+      "risk_adjusted": 1.2721750869109696,
       "score": 61,
       "coverage": 5,
       "entry_score": 44,
@@ -5686,7 +5756,7 @@
       "max_drawdown_pct": -15.54,
       "pullback_pct": 15.88,
       "trend_pct": -8.54,
-      "risk_adjusted": 0.2567950200311251,
+      "risk_adjusted": 0.2567949851720717,
       "score": 0,
       "coverage": 5,
       "entry_score": 25,
@@ -5705,7 +5775,7 @@
       "max_drawdown_pct": -8.03,
       "pullback_pct": 8.75,
       "trend_pct": -5.2,
-      "risk_adjusted": 1.8442494510822123,
+      "risk_adjusted": 1.844249473681335,
       "score": 60,
       "coverage": 5,
       "entry_score": 43,
@@ -5724,7 +5794,7 @@
       "max_drawdown_pct": -8.14,
       "pullback_pct": 8.65,
       "trend_pct": -4.89,
-      "risk_adjusted": 0.625160033328642,
+      "risk_adjusted": 0.6251599967641068,
       "score": 48,
       "coverage": 5,
       "entry_score": 37,
@@ -5743,7 +5813,7 @@
       "max_drawdown_pct": -8.57,
       "pullback_pct": 8.57,
       "trend_pct": -5.06,
-      "risk_adjusted": 0.8521291419160223,
+      "risk_adjusted": 0.8521288963658263,
       "score": 40,
       "coverage": 5,
       "entry_score": 33,
@@ -5762,7 +5832,7 @@
       "max_drawdown_pct": -7.91,
       "pullback_pct": 7.79,
       "trend_pct": -4.43,
-      "risk_adjusted": 0.580306564877089,
+      "risk_adjusted": 0.5803064901429144,
       "score": 34,
       "coverage": 5,
       "entry_score": 30,
@@ -5781,7 +5851,7 @@
       "max_drawdown_pct": -6.85,
       "pullback_pct": 7.05,
       "trend_pct": -4.22,
-      "risk_adjusted": 1.7381729272401847,
+      "risk_adjusted": 1.738172291437339,
       "score": 68,
       "coverage": 5,
       "entry_score": 46,
@@ -5800,7 +5870,7 @@
       "max_drawdown_pct": -7.67,
       "pullback_pct": 6.23,
       "trend_pct": -2.76,
-      "risk_adjusted": 0.9774467489409618,
+      "risk_adjusted": 0.9774486834304104,
       "score": 50,
       "coverage": 5,
       "entry_score": 39,
@@ -5819,7 +5889,7 @@
       "max_drawdown_pct": -6.93,
       "pullback_pct": 9.77,
       "trend_pct": -4.8,
-      "risk_adjusted": 0.132214472120994,
+      "risk_adjusted": 0.13221518728574852,
       "score": 60,
       "coverage": 5,
       "entry_score": 46,
@@ -5838,7 +5908,7 @@
       "max_drawdown_pct": -16.24,
       "pullback_pct": 15.67,
       "trend_pct": -8.12,
-      "risk_adjusted": 0.04197704672022378,
+      "risk_adjusted": 0.04197667615849422,
       "score": 44,
       "coverage": 5,
       "entry_score": 47,
@@ -5857,7 +5927,7 @@
       "max_drawdown_pct": -9.85,
       "pullback_pct": 11.65,
       "trend_pct": -7.2,
-      "risk_adjusted": 0.21750122129181365,
+      "risk_adjusted": 0.21750196386759527,
       "score": 52,
       "coverage": 5,
       "entry_score": 44,
@@ -5876,7 +5946,7 @@
       "max_drawdown_pct": -13.98,
       "pullback_pct": 11.58,
       "trend_pct": -5.42,
-      "risk_adjusted": 0.4025159263911269,
+      "risk_adjusted": 0.4025149203799326,
       "score": 46,
       "coverage": 5,
       "entry_score": 42,
@@ -5895,7 +5965,7 @@
       "max_drawdown_pct": -9.08,
       "pullback_pct": 9.02,
       "trend_pct": -5.38,
-      "risk_adjusted": 0.4768236445329069,
+      "risk_adjusted": 0.47682406390944665,
       "score": 72,
       "coverage": 5,
       "entry_score": 50,
@@ -5914,7 +5984,7 @@
       "max_drawdown_pct": -10.36,
       "pullback_pct": 11.62,
       "trend_pct": -7.32,
-      "risk_adjusted": 0.02848318338546204,
+      "risk_adjusted": 0.02848398524720669,
       "score": 27,
       "coverage": 5,
       "entry_score": 32,
@@ -5933,7 +6003,7 @@
       "max_drawdown_pct": -26.23,
       "pullback_pct": 24.75,
       "trend_pct": -12.42,
-      "risk_adjusted": 0.2319144947124414,
+      "risk_adjusted": 0.23191484255652697,
       "score": 28,
       "coverage": 5,
       "entry_score": 39,
@@ -5952,7 +6022,7 @@
       "max_drawdown_pct": -18.65,
       "pullback_pct": 18.65,
       "trend_pct": -11.21,
-      "risk_adjusted": 1.2293349762219101,
+      "risk_adjusted": 1.2293349675813277,
       "score": 50,
       "coverage": 5,
       "entry_score": 50,
@@ -5971,7 +6041,7 @@
       "max_drawdown_pct": -14.79,
       "pullback_pct": 10.79,
       "trend_pct": -5.99,
-      "risk_adjusted": -0.15510908888268282,
+      "risk_adjusted": -0.15510952262387473,
       "score": 42,
       "coverage": 5,
       "entry_score": 38,
@@ -6009,7 +6079,7 @@
       "max_drawdown_pct": -15.93,
       "pullback_pct": 14.65,
       "trend_pct": -4.56,
-      "risk_adjusted": 0.1309542958303251,
+      "risk_adjusted": 0.130954842632233,
       "score": 40,
       "coverage": 5,
       "entry_score": 45,
@@ -6028,7 +6098,7 @@
       "max_drawdown_pct": -14.98,
       "pullback_pct": 8.72,
       "trend_pct": -2.44,
-      "risk_adjusted": -0.2852228229225201,
+      "risk_adjusted": -0.2852227877918435,
       "score": 36,
       "coverage": 5,
       "entry_score": 38,
@@ -6047,7 +6117,7 @@
       "max_drawdown_pct": -9.69,
       "pullback_pct": 5.16,
       "trend_pct": -1.49,
-      "risk_adjusted": 0.8356901969645307,
+      "risk_adjusted": 0.8356902267115899,
       "score": 74,
       "coverage": 5,
       "entry_score": 52,
@@ -6066,7 +6136,7 @@
       "max_drawdown_pct": -16.05,
       "pullback_pct": 12.24,
       "trend_pct": -2.47,
-      "risk_adjusted": -0.019672427950173856,
+      "risk_adjusted": -0.01967300856615808,
       "score": 47,
       "coverage": 5,
       "entry_score": 50,
@@ -6085,7 +6155,7 @@
       "max_drawdown_pct": -12.38,
       "pullback_pct": 10.95,
       "trend_pct": -6.16,
-      "risk_adjusted": 0.43123772308970315,
+      "risk_adjusted": 0.43123767958181314,
       "score": 48,
       "coverage": 5,
       "entry_score": 41,
@@ -6104,7 +6174,7 @@
       "max_drawdown_pct": -11.08,
       "pullback_pct": 5.43,
       "trend_pct": 0.79,
-      "risk_adjusted": 0.6775700835053613,
+      "risk_adjusted": 0.6775695108275666,
       "score": 78,
       "coverage": 5,
       "entry_score": 60,
@@ -6123,7 +6193,7 @@
       "max_drawdown_pct": -16.05,
       "pullback_pct": 10.05,
       "trend_pct": 0.54,
-      "risk_adjusted": -0.3387425671080943,
+      "risk_adjusted": -0.33874259747819646,
       "score": 38,
       "coverage": 5,
       "entry_score": 48,
@@ -6161,7 +6231,7 @@
       "max_drawdown_pct": -43.44,
       "pullback_pct": 41.19,
       "trend_pct": -15.72,
-      "risk_adjusted": 0.5417936465776035,
+      "risk_adjusted": 0.5417936552306587,
       "score": 60,
       "coverage": 5,
       "entry_score": 55,
@@ -6180,7 +6250,7 @@
       "max_drawdown_pct": -34.29,
       "pullback_pct": 29.52,
       "trend_pct": -7.76,
-      "risk_adjusted": -0.621111700059615,
+      "risk_adjusted": -0.6211117118191443,
       "score": 48,
       "coverage": 5,
       "entry_score": 49,
@@ -6237,7 +6307,7 @@
       "max_drawdown_pct": -14.58,
       "pullback_pct": 13.37,
       "trend_pct": -6.11,
-      "risk_adjusted": 0.18660346134237715,
+      "risk_adjusted": 0.18660289881109413,
       "score": 72,
       "coverage": 5,
       "entry_score": 58,
@@ -6256,7 +6326,7 @@
       "max_drawdown_pct": -13.57,
       "pullback_pct": 12.67,
       "trend_pct": -5.81,
-      "risk_adjusted": 0.2732114179283636,
+      "risk_adjusted": 0.2732117764619414,
       "score": 92,
       "coverage": 5,
       "entry_score": 66,
@@ -6275,7 +6345,7 @@
       "max_drawdown_pct": -17.45,
       "pullback_pct": 15.58,
       "trend_pct": -7.07,
-      "risk_adjusted": -0.066134164937672,
+      "risk_adjusted": -0.0661341507845263,
       "score": 25,
       "coverage": 5,
       "entry_score": 38,
@@ -6332,7 +6402,7 @@
       "max_drawdown_pct": -24.39,
       "pullback_pct": 23.06,
       "trend_pct": -9.87,
-      "risk_adjusted": 0.11307892417881778,
+      "risk_adjusted": 0.11307866873564902,
       "score": 7,
       "coverage": 5,
       "entry_score": 28,
@@ -6389,7 +6459,7 @@
       "max_drawdown_pct": -0.91,
       "pullback_pct": 2.02,
       "trend_pct": 0.16,
-      "risk_adjusted": 1.2546544586530226,
+      "risk_adjusted": 1.2546587074608502,
       "score": 52,
       "coverage": 5,
       "entry_score": null,
@@ -6408,7 +6478,7 @@
       "max_drawdown_pct": -6.81,
       "pullback_pct": 5.94,
       "trend_pct": 1.45,
-      "risk_adjusted": -0.0692612205577348,
+      "risk_adjusted": -0.06926444167401806,
       "score": 25,
       "coverage": 5,
       "entry_score": null,
@@ -6427,7 +6497,7 @@
       "max_drawdown_pct": -12.47,
       "pullback_pct": 9.35,
       "trend_pct": 2.23,
-      "risk_adjusted": -0.13339044072367442,
+      "risk_adjusted": -0.13338989974080068,
       "score": 27,
       "coverage": 5,
       "entry_score": null,
@@ -6446,7 +6516,7 @@
       "max_drawdown_pct": -4.49,
       "pullback_pct": 4.82,
       "trend_pct": 0.78,
-      "risk_adjusted": 0.13317629596104397,
+      "risk_adjusted": 0.1331771542201335,
       "score": 59,
       "coverage": 5,
       "entry_score": null,
@@ -6465,7 +6535,7 @@
       "max_drawdown_pct": -4.63,
       "pullback_pct": 4.86,
       "trend_pct": 0.83,
-      "risk_adjusted": 0.13383646177903188,
+      "risk_adjusted": 0.13383533378477216,
       "score": 54,
       "coverage": 5,
       "entry_score": null,
@@ -6484,7 +6554,7 @@
       "max_drawdown_pct": -4.56,
       "pullback_pct": 4.78,
       "trend_pct": 0.95,
-      "risk_adjusted": 0.06924908462738681,
+      "risk_adjusted": 0.06924917121273921,
       "score": 52,
       "coverage": 5,
       "entry_score": null,
@@ -6503,7 +6573,7 @@
       "max_drawdown_pct": -3.95,
       "pullback_pct": 6.09,
       "trend_pct": -0.19,
-      "risk_adjusted": -0.049834674120604244,
+      "risk_adjusted": -0.049836617805790254,
       "score": 48,
       "coverage": 5,
       "entry_score": null,
@@ -6522,7 +6592,7 @@
       "max_drawdown_pct": -6.01,
       "pullback_pct": 6.85,
       "trend_pct": 0.56,
-      "risk_adjusted": -0.18991781034121427,
+      "risk_adjusted": -0.1899176968817555,
       "score": 35,
       "coverage": 5,
       "entry_score": null,
@@ -6541,7 +6611,7 @@
       "max_drawdown_pct": -3.04,
       "pullback_pct": 6.29,
       "trend_pct": -1.0,
-      "risk_adjusted": 0.03762688575555509,
+      "risk_adjusted": 0.0376264947876974,
       "score": 56,
       "coverage": 5,
       "entry_score": null,
