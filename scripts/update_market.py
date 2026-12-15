@@ -110,7 +110,9 @@ def etf_rows():
                 trend=float(c.iloc[-1]/c.tail(50).mean()-1)
                 info=safe_info(t)
                 expense=number(info.get("annualReportExpenseRatio"))
-                if expense is None: expense=number(info.get("netExpenseRatio"))
+                # Yahoo annualReportExpenseRatio is expressed in percentage points (0.03 means 0.03%).
+                if expense is not None: expense/=100
+                # Do not guess units for undocumented alternative fields.
                 if expense is not None and not 0<=expense<=.05: expense=None
                 rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(c.iloc[-1]),2),as_of=str(c.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,distribution_yield=number(info.get("yield")),risk_adjusted=ret/max(vol,.005)))
             except Exception as e: print("ETF skipped",ticker,str(e)[:120])
