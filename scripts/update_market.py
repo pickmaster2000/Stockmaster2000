@@ -112,7 +112,7 @@ def etf_rows():
                 expense=number(info.get("annualReportExpenseRatio"))
                 if expense is None: expense=number(info.get("netExpenseRatio"))
                 if expense is not None and not 0<=expense<=.05: expense=None
-                rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(c.iloc[-1]),2),as_of=str(c.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,risk_adjusted=ret/max(vol,.005)))
+                rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(c.iloc[-1]),2),as_of=str(c.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,distribution_yield=number(info.get("yield")),risk_adjusted=ret/max(vol,.005)))
             except Exception as e: print("ETF skipped",ticker,str(e)[:120])
     # Peer-relative ranks; do not compare bonds against equity funds.
     for category in ETF_GROUPS:
@@ -125,11 +125,59 @@ def etf_rows():
             return 100*(sum((x>v if lower else x<v) for x in values)+.5*(values.count(v)-1))/(len(values)-1)
         for r in peers:
             factors=[(rank(r,"risk_adjusted"),35),(rank(r,"expense_ratio",True),20),(rank(r,"trend_pct"),20),(rank(r,"volatility_pct",True),15),(rank(r,"max_drawdown_pct"),10)]
+            if category in ("Dividend","Monthly Income","Fixed Income"):
+                factors=[(rank(r,"risk_adjusted"),25),(rank(r,"expense_ratio",True),15),(rank(r,"distribution_yield"),25),(rank(r,"volatility_pct",True),20),(rank(r,"max_drawdown_pct"),15)]
             valid=[(v,w) for v,w in factors if v is not None]
             r["score"]=clamp(sum(v*w for v,w in valid)/sum(w for v,w in valid))
             r["coverage"]=len(valid)
             r["entry_score"]=None if category=="Fixed Income" else clamp(.5*r["score"]+.25*grade(r["pullback_pct"],2,15)+.25*grade(r["trend_pct"],-5,5))
+            r["qualified"]=r["entry_score"] is not None and r["entry_score"]>=70 and r["score"]>=65 and r["trend_pct"]>=0 and r["coverage"]>=4 and len(peers)>=3
     return rows
+
+
+def selection_performance(out):
+    # Evaluate archived signals using next available session close, never signal-day close.
+    from datetime import date, timedelta
+    archive=Path("data/history")
+    cohorts=[]
+    for path in sorted(archive.glob("*.json")):
+        try:
+            old=json.loads(path.read_text())
+            day=date.fromisoformat(path.stem)
+            if day.weekday()!=4: continue
+            for kind,items in (("Stock",old.get("stocks",[])),("ETF",old.get("etfs",[]))):
+                eligible=[x for x in items if (x.get("opportunity",{}).get("label")=="Potential Buying Opportunity" if kind=="Stock" else x.get("qualified",False))]
+                eligible.sort(key=lambda x: x.get("opportunity",{}).get("score",0) if kind=="Stock" else x.get("entry_score",0),reverse=True)
+                for x in eligible[:10]: cohorts.append((day,kind,x["ticker"]))
+        except Exception as e: print("Archive skipped",path,str(e)[:100])
+    cache={}
+    def series(ticker):
+        if ticker not in cache:
+            h=history(yf.Ticker(ticker),"2y")
+            cache[ticker]=None if h is None else h["Close"].dropna()
+        return cache[ticker]
+    results=[]
+    for kind in ("Stock","ETF"):
+        for horizon in (30,90,180,365):
+            returns=[];bench=[]
+            for day,k,ticker in cohorts:
+                if k!=kind or (datetime.now(timezone.utc).date()-day).days<horizon+1: continue
+                try:
+                    a=series(ticker); b=series("SPY")
+                    if a is None or b is None: continue
+                    common=a.index.intersection(b.index)
+                    starts=[d for d in common if d.date()>day]
+                    if not starts: continue
+                    start=starts[0]; target=start.date()+timedelta(days=horizon)
+                    ends=[d for d in common if d.date()>=target]
+                    if not ends: continue
+                    end=ends[0]
+                    returns.append(100*(float(a.loc[end])/float(a.loc[start])-1))
+                    bench.append(100*(float(b.loc[end])/float(b.loc[start])-1))
+                except Exception as e: print("Performance unavailable",ticker,str(e)[:100])
+            n=len(returns)
+            results.append(dict(kind=kind,days=horizon,count=n,average=round(sum(returns)/n,2) if n else None,benchmark=round(sum(bench)/n,2) if n else None,win_rate=round(100*sum(x>y for x,y in zip(returns,bench))/n,1) if n else None))
+    return results
 
 def main():
     out={"mode":"live","updated_at":datetime.now(timezone.utc).isoformat(),"source":"Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)","stocks":[],"indices":[],"market":{}}
@@ -174,6 +222,7 @@ def main():
         out["etfs"]=etf_rows()
     except Exception as e:
         print("ETF feed unavailable",str(e)[:120])
+    out["performance"]=selection_performance(out)
     Path("data").mkdir(exist_ok=True)
     temp=Path("data/latest.json.tmp");temp.write_text(json.dumps(out,indent=2,allow_nan=False));temp.replace("data/latest.json")
     print("Saved",len(out["stocks"]),"stocks and",len(out["indices"]),"indexes")
