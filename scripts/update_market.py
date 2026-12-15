@@ -2,6 +2,7 @@
 """Daily, best-effort public market snapshot. No paid API keys."""
 import json, math, os, time
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import yfinance as yf
 import pandas as pd
@@ -45,9 +46,9 @@ def score(i):
     risk=clamp(.4*grade(debt,0,300)+.25*inverse(margin,-.3,.25)+.2*inverse(cap,5e8,200e9)+.15*grade(payout,.3,1.5))
     coverage=sum(v is not None for v in (pe,forward,pb,roe,margin,revenue,earnings,yield_,payout,debt,cap,fcf))
     return dict(scores=dict(value=value,growth=growth,income=income,speculative=speculative),risk_score=risk,coverage=coverage,metrics=dict(pe=pe,forward_pe=forward,pb=pb,roe=roe,margin=margin,revenue_growth=revenue,earnings_growth=earnings,dividend_yield=yield_,payout=payout,market_cap=cap))
-def history(t,period="1y"):
+def history(t,period="1y",*,auto_adjust=True):
     try:
-        h=t.history(period=period,auto_adjust=True)
+        h=t.history(period=period,auto_adjust=auto_adjust)
         return h if h is not None and not h.empty else None
     except Exception as e:
         print("History unavailable",t.ticker,str(e)[:120]);return None
@@ -92,35 +93,64 @@ ETF_GROUPS = {
  "International":"VXUS VEA VWO IXUS EFA EEM",
  "Fixed Income":"SGOV BIL SHY IEF TLT BND AGG VGIT TIP LQD HYG"
 }
-def etf_rows():
-    rows=[]
+ETF_FEE_FILE = Path(__file__).resolve().parents[1] / "data" / "etf_fees.json"
+ETF_DATA_VERSION = 2
+
+
+def etf_metrics(ticker, category, name, prices, cash_events, expense, session):
+    """Calculate metrics using split-adjusted prices and per-share cash."""
+    if not prices.index.is_unique or not cash_events.index.is_unique:
+        raise ValueError(f"{ticker}: duplicate dates")
+    prices = prices.sort_index().loc[:session, ["Close", "Adj Close"]].dropna()
+    if prices.empty or prices.index[-1] != session:
+        raise ValueError(f"{ticker}: missing closing price for {session.date()}")
+    cutoff = session - pd.DateOffset(years=1)
+    baseline = prices.loc[:cutoff].tail(1)
+    window = prices.loc[prices.index > cutoff]
+    if baseline.empty or (cutoff - baseline.index[0]).days > 7 or len(window) < 200:
+        raise ValueError(f"{ticker}: incomplete one-year price history")
+    prices = pd.concat([baseline, window])
+    if not prices.map(lambda value: math.isfinite(value) and value > 0).all().all():
+        raise ValueError(f"{ticker}: invalid price history")
+    cash = cash_events.loc[(cash_events.index > cutoff) & (cash_events.index <= session)]
+    if not cash.map(lambda value: math.isfinite(value) and value >= 0).all():
+        raise ValueError(f"{ticker}: invalid cash distribution")
+    close = prices["Close"]
+    adjusted = prices["Adj Close"]
+    volatility = float(adjusted.pct_change().dropna().std() * math.sqrt(252))
+    total_return = float(adjusted.iloc[-1] / adjusted.iloc[0] - 1)
+    return dict(
+        ticker=ticker, category=category, name=name, as_of=str(session.date()),
+        price=round(float(close.iloc[-1]), 2), expense_ratio=expense,
+        distribution_yield=float(cash.sum() / close.iloc[-1]),
+        return_pct=round(100 * total_return, 2),
+        volatility_pct=round(100 * volatility, 2),
+        max_drawdown_pct=round(100 * float((adjusted / adjusted.cummax() - 1).min()), 2),
+        pullback_pct=round(100 * float(1 - close.iloc[-1] / close.max()), 2),
+        trend_pct=round(100 * float(close.iloc[-1] / close.tail(50).mean() - 1), 2),
+        risk_adjusted=total_return / max(volatility, .005),
+    )
+
+
+def etf_rows(session):
+    fees = json.loads(ETF_FEE_FILE.read_text())["funds"]
+    rows = []
     for category, symbols in ETF_GROUPS.items():
         for ticker in symbols.split():
-            try:
-                t=yf.Ticker(ticker)
-                h=t.history(period="1y",auto_adjust=False,actions=True)
-                if h is None or h.empty: continue
-                raw=h["Close"].dropna()
-                c=h["Adj Close"].dropna()
-                if raw.empty or c.empty: continue
-                cash=number(h["Dividends"].sum()) if "Dividends" in h else None
-                distribution=cash/float(raw.iloc[-1]) if cash is not None and cash>=0 and raw.iloc[-1]>0 else None
-                if len(c)<200: continue
-                daily=c.pct_change().dropna()
-                vol=float(daily.std()*math.sqrt(252))
-                ret=float(c.iloc[-1]/c.iloc[0]-1)
-                dd=float((c/c.cummax()-1).min())
-                pull=float(1-raw.iloc[-1]/raw.max())
-                trend=float(raw.iloc[-1]/raw.tail(50).mean()-1)
-                info=safe_info(t)
-                expense=number(info.get("annualReportExpenseRatio"))
-                # Yahoo annualReportExpenseRatio is expressed in percentage points (0.03 means 0.03%).
-                if expense is not None: expense/=100
-                if ticker=="SPYI": expense=.0068  # NEOS issuer total annual operating expenses, verified 2026-12-15
-                # Do not guess units for undocumented alternative fields.
-                if expense is not None and not 0<=expense<=.05: expense=None
-                rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(raw.iloc[-1]),2),as_of=str(raw.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,distribution_yield=distribution,risk_adjusted=ret/max(vol,.005)))
-            except Exception as e: print("ETF skipped",ticker,str(e)[:120])
+            t = yf.Ticker(ticker)
+            prices = t.history(period="2y", auto_adjust=False, actions=True, raise_errors=True)
+            prices.index = prices.index.tz_localize(None).normalize()
+            # Yahoo's dividend events are reported on a split-adjusted share basis.
+            dividends = prices["Dividends"]
+            if "Capital Gains" in prices:
+                dividends = dividends + prices["Capital Gains"]
+            fee = fees[ticker]
+            rows.append(etf_metrics(ticker, category, fee["name"], prices, dividends,
+                                    fee["expense_pct"] / 100, session))
+    return rank_etfs(rows)
+
+
+def rank_etfs(rows):
     # Peer-relative ranks; do not compare bonds against equity funds.
     for category in ETF_GROUPS:
         peers=[r for r in rows if r["category"]==category]
@@ -142,7 +172,7 @@ def etf_rows():
     return rows
 
 
-def selection_performance(out):
+def selection_performance():
     # Evaluate archived signals using next available session close, never signal-day close.
     from datetime import date, timedelta
     archive=Path("data/history")
@@ -152,7 +182,7 @@ def selection_performance(out):
             old=json.loads(path.read_text())
             day=date.fromisoformat(path.stem)
             if day.weekday()!=4: continue
-            for kind,items in (("Stock",old.get("stocks",[])),("ETF",old.get("etfs",[]))):
+            for kind,items in (("Stock",old.get("stocks",[])),("ETF",old.get("etfs",[]) if old.get("etf_data_version")==ETF_DATA_VERSION else [])):
                 eligible=[x for x in items if (x.get("opportunity",{}).get("label")=="Potential Buying Opportunity" if kind=="Stock" else x.get("qualified",False))]
                 eligible.sort(key=lambda x: x.get("opportunity",{}).get("score",0) if kind=="Stock" else x.get("entry_score",0),reverse=True)
                 for x in eligible[:10]: cohorts.append((day,kind,x["ticker"]))
@@ -205,7 +235,7 @@ def main():
         if j%20==0: print("Processed",j+1,"of",len(SYMBOLS))
     for name,sym in INDICES.items():
         try:
-            h=history(yf.Ticker(sym),"1y")
+            h=history(yf.Ticker(sym),"1y",auto_adjust=False)
             if h is None: continue
             c=h["Close"].dropna()
             if c.empty: continue
@@ -225,11 +255,20 @@ def main():
     except Exception as e: print("VIX unavailable",str(e)[:120])
     out["market"]={"vix":vix,"trend":("S&P 500 "+str(sp["drawdown_pct"])+"% from 1y peak") if sp else "Unavailable","entry":"Model-specific scores; not a trade signal"}
     if not out["stocks"] and not out["indices"]: raise RuntimeError("No usable data; refusing to overwrite prior snapshot")
-    try:
-        out["etfs"]=etf_rows()
-    except Exception as e:
-        print("ETF feed unavailable",str(e)[:120])
-    out["performance"]=selection_performance(out)
+    if sp is None:
+        raise RuntimeError("S&P 500 daily close unavailable")
+    session = pd.Timestamp(sp["as_of"])
+    eastern_now = datetime.now(ZoneInfo("America/New_York"))
+    if not 0 <= (eastern_now.date() - session.date()).days <= 4:
+        raise RuntimeError(f"S&P 500 close is stale: {session.date()}")
+    if session.date() == eastern_now.date() and eastern_now.hour < 16:
+        raise RuntimeError("Today's market session is still open")
+    out["indices_final"] = True
+    out["etfs"] = etf_rows(session)
+    out["etf_data_version"] = ETF_DATA_VERSION
+    out["etf_source"] = "Yahoo Finance adjusted and closing prices and cash events; published fund expenses"
+    out["performance"] = selection_performance()
+    out["updated_at"] = datetime.now(timezone.utc).isoformat()
     Path("data").mkdir(exist_ok=True)
     temp=Path("data/latest.json.tmp");temp.write_text(json.dumps(out,indent=2,allow_nan=False));temp.replace("data/latest.json")
     print("Saved",len(out["stocks"]),"stocks and",len(out["indices"]),"indexes")

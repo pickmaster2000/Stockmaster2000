@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Best-effort delayed intraday index quotes, independent of daily stock scores."""
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import yfinance as yf
 
@@ -30,7 +30,20 @@ def main():
             print("Unavailable", ticker, str(exc)[:180])
     if len(rows) < 4 or not any(x["ticker"] == "^GSPC" for x in rows):
         raise RuntimeError("Insufficient intraday data; keeping previous snapshot")
+    now = datetime.now(timezone.utc)
+    if any(not timedelta(minutes=-5) <= now - datetime.fromisoformat(row["as_of"])
+               <= timedelta(days=4) for row in rows):
+        raise RuntimeError("Intraday quotes are stale or future-dated")
     path = Path("data/index_live.json")
+    if path.exists():
+        previous = {row["ticker"]: row for row in json.loads(path.read_text())["indices"]}
+        for row in rows:
+            old = previous.get(row["ticker"])
+            if old and datetime.fromisoformat(row["as_of"]) < datetime.fromisoformat(old["as_of"]):
+                raise RuntimeError(f"Intraday quote would move backward: {row['ticker']}")
+        if rows == list(previous.values()):
+            print("No newer intraday quotes")
+            return
     path.parent.mkdir(exist_ok=True)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(), "source": "Yahoo Finance via yfinance; unofficial, delayed quotes", "indices": rows}, indent=2))

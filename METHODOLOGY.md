@@ -21,3 +21,11 @@ The `Historical technical backtest` GitHub Action runs `scripts/backtest.py` and
 
 ## Forward test of the actual model
 Each successful market-data refresh archives the first score snapshot for that UTC day in `data/history/YYYY-MM-DD.json`. Do not overwrite old observations with revised fundamentals. Once enough forward history has accumulated, subsequent stock returns can be compared to scores and benchmarks without leaking future information. The archive begins when this feature is deployed; it does not reconstruct old scores.
+
+## ETF metrics and rankings
+
+All 63 funds must have usable histories for the same session. The one-year total return is the latest adjusted close divided by the adjusted close on or immediately before the one-year anniversary, minus one. Adjusted prices also drive volatility and maximum drawdown. Displayed prices, pullback and 50-session trend use closing prices on a split-adjusted share basis. Distribution yield divides cash distributions with ex-dates in the trailing year by the latest close. Cash can include income, capital gains and return of capital. SEC yield, forward payout rates and NAV-based issuer results use different definitions.
+
+Expense ratios come from the dated source register in `data/etf_fees.json`. The register stores percentages in percentage points and the published snapshot stores them as decimal fractions. Consult the linked sources for fee changes and update the register when fees change. The December 15, 2026 audited ETF snapshot uses Stock Analysis / S&P Global Market Intelligence data. Scheduled refreshes use Yahoo Finance via yfinance, so vendor revisions, timing and distribution classifications may introduce differences.
+
+Percentile ranks are relative to the nine categories, with ties receiving average ranks. Standard weights for return divided by volatility, expense ratio, 50-day trend, volatility and maximum drawdown are 35%, 20%, 20%, 15% and 10%, respectively. Dividend, Monthly Income and Fixed Income use return divided by volatility (25%), expense ratio (15%), distribution yield (25%), volatility (20%) and maximum drawdown (15%). Lower fees and volatility and shallower drawdowns score higher. Fixed Income has no entry score. The ETF forward tracker begins with archived signals produced by this methodology.

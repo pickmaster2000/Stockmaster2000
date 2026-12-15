@@ -1,0 +1,321 @@
+{
+  "reviewed_on": "2026-12-15",
+  "units": "percentage points",
+  "funds": {
+    "VOO": {
+      "name": "Vanguard S&P 500 ETF",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/voo/"
+    },
+    "VTI": {
+      "name": "Vanguard Morningstar Total Stoc",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/vti/"
+    },
+    "SPY": {
+      "name": "State Street SPDR S&P 500 ETF T",
+      "expense_pct": 0.0945,
+      "source": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy"
+    },
+    "RSP": {
+      "name": "Invesco S&P 500 Equal Weight ET",
+      "expense_pct": 0.2,
+      "source": "https://stockanalysis.com/etf/rsp/"
+    },
+    "ITOT": {
+      "name": "iShares Core S&P Total U.S. Sto",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/itot/"
+    },
+    "SCHB": {
+      "name": "Schwab U.S. Broad Market ETF",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/schb/"
+    },
+    "IVV": {
+      "name": "iShares Core S&P 500 ETF",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/ivv/"
+    },
+    "QQQM": {
+      "name": "Invesco NASDAQ 100 ETF",
+      "expense_pct": 0.15,
+      "source": "https://stockanalysis.com/etf/qqqm/"
+    },
+    "QQQ": {
+      "name": "Invesco QQQ Trust, Series 1",
+      "expense_pct": 0.18,
+      "source": "https://stockanalysis.com/etf/qqq/"
+    },
+    "VUG": {
+      "name": "Vanguard Morningstar Growth ETF",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/vug/"
+    },
+    "SCHG": {
+      "name": "Schwab U.S. Large-Cap Growth ET",
+      "expense_pct": 0.04,
+      "source": "https://stockanalysis.com/etf/schg/"
+    },
+    "IWF": {
+      "name": "iShares Russell 1000 Growth Fun",
+      "expense_pct": 0.18,
+      "source": "https://stockanalysis.com/etf/iwf/"
+    },
+    "MGK": {
+      "name": "Vanguard Morningstar Mega Cap G",
+      "expense_pct": 0.05,
+      "source": "https://stockanalysis.com/etf/mgk/"
+    },
+    "VTV": {
+      "name": "Vanguard Morningstar Value ETF",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/vtv/"
+    },
+    "SCHV": {
+      "name": "Schwab U.S. Large-Cap Value ETF",
+      "expense_pct": 0.04,
+      "source": "https://stockanalysis.com/etf/schv/"
+    },
+    "VBR": {
+      "name": "Vanguard Morningstar Small-Cap ",
+      "expense_pct": 0.05,
+      "source": "https://stockanalysis.com/etf/vbr/"
+    },
+    "IWD": {
+      "name": "iShares Russell 1000 Value Inde",
+      "expense_pct": 0.18,
+      "source": "https://stockanalysis.com/etf/iwd/"
+    },
+    "IWN": {
+      "name": "iShares Russell 2000 Value ETF",
+      "expense_pct": 0.24,
+      "source": "https://stockanalysis.com/etf/iwn/"
+    },
+    "SCHD": {
+      "name": "Schwab US Dividend Equity ETF",
+      "expense_pct": 0.06,
+      "source": "https://stockanalysis.com/etf/schd/"
+    },
+    "VYM": {
+      "name": "Vanguard High Dividend Yield ET",
+      "expense_pct": 0.04,
+      "source": "https://stockanalysis.com/etf/vym/"
+    },
+    "DGRO": {
+      "name": "iShares Core Dividend Growth ET",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/dgro/"
+    },
+    "VIG": {
+      "name": "Vanguard Div Appreciation ETF",
+      "expense_pct": 0.04,
+      "source": "https://stockanalysis.com/etf/vig/"
+    },
+    "HDV": {
+      "name": "iShares Core High Dividend ETF",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/hdv/"
+    },
+    "SDY": {
+      "name": "State Street SPDR S&P Dividend ",
+      "expense_pct": 0.35,
+      "source": "https://stockanalysis.com/etf/sdy/"
+    },
+    "JEPI": {
+      "name": "JPMorgan Equity Premium Income ",
+      "expense_pct": 0.35,
+      "source": "https://stockanalysis.com/etf/jepi/"
+    },
+    "JEPQ": {
+      "name": "JPMorgan Nasdaq Equity Premium ",
+      "expense_pct": 0.35,
+      "source": "https://stockanalysis.com/etf/jepq/"
+    },
+    "SPYI": {
+      "name": "NEOS S&P 500 High Income ETF",
+      "expense_pct": 0.68,
+      "source": "https://stockanalysis.com/etf/spyi/"
+    },
+    "QYLD": {
+      "name": "Global X NASDAQ 100 Covered Cal",
+      "expense_pct": 0.6,
+      "source": "https://stockanalysis.com/etf/qyld/"
+    },
+    "XYLD": {
+      "name": "Global X S&P 500 Covered Call E",
+      "expense_pct": 0.6,
+      "source": "https://stockanalysis.com/etf/xyld/"
+    },
+    "DIVO": {
+      "name": "Amplify CWP Enhanced Dividend I",
+      "expense_pct": 0.56,
+      "source": "https://stockanalysis.com/etf/divo/"
+    },
+    "XLK": {
+      "name": "State Street Technology Select ",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlk/"
+    },
+    "XLE": {
+      "name": "State Street Energy Select Sect",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xle/"
+    },
+    "XLF": {
+      "name": "State Street Financial Select S",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlf/"
+    },
+    "XLV": {
+      "name": "State Street Health Care Select",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlv/"
+    },
+    "XLI": {
+      "name": "State Street Industrial Select ",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xli/"
+    },
+    "XLY": {
+      "name": "State Street Consumer Discretio",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xly/"
+    },
+    "XLP": {
+      "name": "State Street Consumer Staples S",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlp/"
+    },
+    "XLU": {
+      "name": "State Street Utilities Select S",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlu/"
+    },
+    "XLB": {
+      "name": "State Street Materials Select S",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlb/"
+    },
+    "XLRE": {
+      "name": "State Street Real Estate Select",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlre/"
+    },
+    "XLC": {
+      "name": "State Street Communication Serv",
+      "expense_pct": 0.08,
+      "source": "https://stockanalysis.com/etf/xlc/"
+    },
+    "SMH": {
+      "name": "VanEck Semiconductor ETF",
+      "expense_pct": 0.35,
+      "source": "https://stockanalysis.com/etf/smh/"
+    },
+    "SOXX": {
+      "name": "iShares PHLX SOX Semiconductor ",
+      "expense_pct": 0.33,
+      "source": "https://stockanalysis.com/etf/soxx/"
+    },
+    "BOTZ": {
+      "name": "Global X Robotics & Artificial ",
+      "expense_pct": 0.68,
+      "source": "https://stockanalysis.com/etf/botz/"
+    },
+    "ROBO": {
+      "name": "ROBO Global Robotics and Automa",
+      "expense_pct": 0.95,
+      "source": "https://stockanalysis.com/etf/robo/"
+    },
+    "AIQ": {
+      "name": "Global X Artificial Intelligenc",
+      "expense_pct": 0.68,
+      "source": "https://stockanalysis.com/etf/aiq/"
+    },
+    "VXUS": {
+      "name": "Vanguard Total International St",
+      "expense_pct": 0.05,
+      "source": "https://stockanalysis.com/etf/vxus/"
+    },
+    "VEA": {
+      "name": "Vanguard FTSE Developed Markets",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/vea/"
+    },
+    "VWO": {
+      "name": "Vanguard FTSE Emerging Markets ",
+      "expense_pct": 0.06,
+      "source": "https://stockanalysis.com/etf/vwo/"
+    },
+    "IXUS": {
+      "name": "iShares Core MSCI Total Interna",
+      "expense_pct": 0.07,
+      "source": "https://stockanalysis.com/etf/ixus/"
+    },
+    "EFA": {
+      "name": "iShares MSCI EAFE ETF",
+      "expense_pct": 0.32,
+      "source": "https://stockanalysis.com/etf/efa/"
+    },
+    "EEM": {
+      "name": "iShares MSCI Emerging Index Fun",
+      "expense_pct": 0.72,
+      "source": "https://stockanalysis.com/etf/eem/"
+    },
+    "SGOV": {
+      "name": "iShares 0-3 Month Treasury Bond",
+      "expense_pct": 0.09,
+      "source": "https://stockanalysis.com/etf/sgov/"
+    },
+    "BIL": {
+      "name": "State Street SPDR Bloomberg 1-3",
+      "expense_pct": 0.1352,
+      "source": "https://www.ssga.com/us/en/individual/capabilities/fixed-income/spdr-fixed-income-etfs"
+    },
+    "SHY": {
+      "name": "iShares 1-3 Year Treasury Bond ",
+      "expense_pct": 0.15,
+      "source": "https://stockanalysis.com/etf/shy/"
+    },
+    "IEF": {
+      "name": "iShares 7-10 Year Treasury Bond",
+      "expense_pct": 0.15,
+      "source": "https://stockanalysis.com/etf/ief/"
+    },
+    "TLT": {
+      "name": "iShares 20+ Year Treasury Bond ",
+      "expense_pct": 0.15,
+      "source": "https://stockanalysis.com/etf/tlt/"
+    },
+    "BND": {
+      "name": "Vanguard Total Bond Market ETF",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/bnd/"
+    },
+    "AGG": {
+      "name": "iShares Core U.S. Aggregate Bon",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/agg/"
+    },
+    "VGIT": {
+      "name": "Vanguard Intermediate-Term Trea",
+      "expense_pct": 0.03,
+      "source": "https://stockanalysis.com/etf/vgit/"
+    },
+    "TIP": {
+      "name": "iShares TIPS Bond ETF",
+      "expense_pct": 0.18,
+      "source": "https://stockanalysis.com/etf/tip/"
+    },
+    "LQD": {
+      "name": "iShares iBoxx $ Investment Grad",
+      "expense_pct": 0.14,
+      "source": "https://stockanalysis.com/etf/lqd/"
+    },
+    "HYG": {
+      "name": "iShares iBoxx $ High Yield Corp",
+      "expense_pct": 0.49,
+      "source": "https://stockanalysis.com/etf/hyg/"
+    }
+  }
+}
