@@ -98,23 +98,28 @@ def etf_rows():
         for ticker in symbols.split():
             try:
                 t=yf.Ticker(ticker)
-                h=history(t,"1y")
-                if h is None: continue
-                c=h["Close"].dropna()
+                h=t.history(period="1y",auto_adjust=False,actions=True)
+                if h is None or h.empty: continue
+                raw=h["Close"].dropna()
+                c=h["Adj Close"].dropna()
+                if raw.empty or c.empty: continue
+                cash=number(h["Dividends"].sum()) if "Dividends" in h else None
+                distribution=cash/float(raw.iloc[-1]) if cash is not None and cash>=0 and raw.iloc[-1]>0 else None
                 if len(c)<200: continue
                 daily=c.pct_change().dropna()
                 vol=float(daily.std()*math.sqrt(252))
                 ret=float(c.iloc[-1]/c.iloc[0]-1)
                 dd=float((c/c.cummax()-1).min())
-                pull=float(1-c.iloc[-1]/c.max())
-                trend=float(c.iloc[-1]/c.tail(50).mean()-1)
+                pull=float(1-raw.iloc[-1]/raw.max())
+                trend=float(raw.iloc[-1]/raw.tail(50).mean()-1)
                 info=safe_info(t)
                 expense=number(info.get("annualReportExpenseRatio"))
                 # Yahoo annualReportExpenseRatio is expressed in percentage points (0.03 means 0.03%).
                 if expense is not None: expense/=100
+                if ticker=="SPYI": expense=.0068  # NEOS issuer total annual operating expenses, verified 2026-12-15
                 # Do not guess units for undocumented alternative fields.
                 if expense is not None and not 0<=expense<=.05: expense=None
-                rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(c.iloc[-1]),2),as_of=str(c.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,distribution_yield=number(info.get("yield")),risk_adjusted=ret/max(vol,.005)))
+                rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(raw.iloc[-1]),2),as_of=str(raw.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,distribution_yield=distribution,risk_adjusted=ret/max(vol,.005)))
             except Exception as e: print("ETF skipped",ticker,str(e)[:120])
     # Peer-relative ranks; do not compare bonds against equity funds.
     for category in ETF_GROUPS:
@@ -133,7 +138,7 @@ def etf_rows():
             r["score"]=clamp(sum(v*w for v,w in valid)/sum(w for v,w in valid))
             r["coverage"]=len(valid)
             r["entry_score"]=None if category=="Fixed Income" else clamp(.5*r["score"]+.25*grade(r["pullback_pct"],2,15)+.25*grade(r["trend_pct"],-5,5))
-            r["qualified"]=r["entry_score"] is not None and r["entry_score"]>=70 and r["score"]>=65 and r["trend_pct"]>=0 and r["coverage"]>=4 and len(peers)>=3
+            r["qualified"]=r["entry_score"] is not None and r["entry_score"]>=70 and r["score"]>=65 and r["trend_pct"]>=0 and r["coverage"]>=4 and r["expense_ratio"] is not None and len(peers)>=3
     return rows
 
 
