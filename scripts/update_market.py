@@ -80,6 +80,57 @@ def buying_opportunity(closes, fundamentals):
     if pe is None or pe<=0: reasons.append("Valuation evidence incomplete")
     return {"score":result,"label":label,"reasons":reasons,"rsi":round(rsi,1),"drawdown_pct":round(drawdown,2)}
 
+
+ETF_GROUPS = {
+ "Broad Market":"VOO VTI SPY RSP ITOT SCHB IVV",
+ "Growth":"QQQM QQQ VUG SCHG IWF MGK",
+ "Value":"VTV SCHV VBR IWD IWN",
+ "Dividend":"SCHD VYM DGRO VIG HDV SDY",
+ "Monthly Income":"JEPI JEPQ SPYI QYLD XYLD DIVO",
+ "Sector":"XLK XLE XLF XLV XLI XLY XLP XLU XLB XLRE XLC",
+ "Emerging Technology":"SMH SOXX BOTZ ROBO AIQ",
+ "International":"VXUS VEA VWO IXUS EFA EEM",
+ "Fixed Income":"SGOV BIL SHY IEF TLT BND AGG VGIT TIP LQD HYG"
+}
+def etf_rows():
+    rows=[]
+    for category, symbols in ETF_GROUPS.items():
+        for ticker in symbols.split():
+            try:
+                t=yf.Ticker(ticker)
+                h=history(t,"1y")
+                if h is None: continue
+                c=h["Close"].dropna()
+                if len(c)<200: continue
+                daily=c.pct_change().dropna()
+                vol=float(daily.std()*math.sqrt(252))
+                ret=float(c.iloc[-1]/c.iloc[0]-1)
+                dd=float((c/c.cummax()-1).min())
+                pull=float(1-c.iloc[-1]/c.max())
+                trend=float(c.iloc[-1]/c.tail(50).mean()-1)
+                info=safe_info(t)
+                expense=number(info.get("annualReportExpenseRatio"))
+                if expense is None: expense=number(info.get("netExpenseRatio"))
+                if expense is not None and not 0<=expense<=.05: expense=None
+                rows.append(dict(ticker=ticker,category=category,name=info.get("shortName") or ticker,price=round(float(c.iloc[-1]),2),as_of=str(c.index[-1].date()),return_pct=round(ret*100,2),volatility_pct=round(vol*100,2),max_drawdown_pct=round(dd*100,2),pullback_pct=round(pull*100,2),trend_pct=round(trend*100,2),expense_ratio=expense,risk_adjusted=ret/max(vol,.005)))
+            except Exception as e: print("ETF skipped",ticker,str(e)[:120])
+    # Peer-relative ranks; do not compare bonds against equity funds.
+    for category in ETF_GROUPS:
+        peers=[r for r in rows if r["category"]==category]
+        def rank(r,key,lower=False):
+            v=r[key]
+            if v is None: return None
+            values=[p[key] for p in peers if p[key] is not None]
+            if len(values)<2: return 50
+            return 100*(sum((x>v if lower else x<v) for x in values)+.5*(values.count(v)-1))/(len(values)-1)
+        for r in peers:
+            factors=[(rank(r,"risk_adjusted"),35),(rank(r,"expense_ratio",True),20),(rank(r,"trend_pct"),20),(rank(r,"volatility_pct",True),15),(rank(r,"max_drawdown_pct"),10)]
+            valid=[(v,w) for v,w in factors if v is not None]
+            r["score"]=clamp(sum(v*w for v,w in valid)/sum(w for v,w in valid))
+            r["coverage"]=len(valid)
+            r["entry_score"]=None if category=="Fixed Income" else clamp(.5*r["score"]+.25*grade(r["pullback_pct"],2,15)+.25*grade(r["trend_pct"],-5,5))
+    return rows
+
 def main():
     out={"mode":"live","updated_at":datetime.now(timezone.utc).isoformat(),"source":"Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)","stocks":[],"indices":[],"market":{}}
     for j,sym in enumerate(SYMBOLS):
@@ -119,6 +170,10 @@ def main():
     except Exception as e: print("VIX unavailable",str(e)[:120])
     out["market"]={"vix":vix,"trend":("S&P 500 "+str(sp["drawdown_pct"])+"% from 1y peak") if sp else "Unavailable","entry":"Model-specific scores; not a trade signal"}
     if not out["stocks"] and not out["indices"]: raise RuntimeError("No usable data; refusing to overwrite prior snapshot")
+    try:
+        out["etfs"]=etf_rows()
+    except Exception as e:
+        print("ETF feed unavailable",str(e)[:120])
     Path("data").mkdir(exist_ok=True)
     temp=Path("data/latest.json.tmp");temp.write_text(json.dumps(out,indent=2,allow_nan=False));temp.replace("data/latest.json")
     print("Saved",len(out["stocks"]),"stocks and",len(out["indices"]),"indexes")
