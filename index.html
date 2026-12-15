@@ -9,9 +9,9 @@ function renderIndices(){
  el("correctionNote").textContent="Correction reference: highest daily closing price in the past year. Latest available price uses delayed intraday quotes when available; otherwise the last published closing price.";
  el("correctionRows").innerHTML=idx.map(i=>{
   const q=quotes.get(i.ticker), live=q&&Number.isFinite(Number(q.price))?Number(q.price):null;
-  const price=live??i.close, decline=price!=null&&i.peak?100*(price/i.peak-1):i.drawdown_pct;
-  const label=live!=null?"Delayed quote":"Last close";
-  const stamp=live!=null?new Date(q.as_of).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"}):i.as_of||"";
+  const price=live!=null&&String(q.session_date||q.as_of).slice(0,10)>=String(i.as_of).slice(0,10)?live:i.close, decline=price!=null&&i.peak?100*(price/i.peak-1):i.drawdown_pct;
+  const label=live!=null&&price===live?"Delayed quote":"Last close";
+  const stamp=label==="Delayed quote"?new Date(q.as_of).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"}):i.as_of||"";
   return "<tr><td><b>"+escapeHtml(i.name)+"</b> "+escapeHtml(stamp)+"</td><td>"+fmt(price)+" <small>"+label+"</small></td><td>"+fmt(i.peak)+"</td><td>"+fmt(decline)+"%</td>"+[5,10,15,20].map(p=>"<td>"+fmt(i.levels?.[p])+"</td>").join("")+"</tr>";
  }).join("");
 }
@@ -20,7 +20,7 @@ function showStock(ticker){const t=(data.stocks||[]).find(s=>s.ticker===ticker);
  button.disabled=true;button.textContent="Checking…";message.textContent="Checking published index prices…";
  try{
   const [daily,live]=await Promise.allSettled([
-   fetch("./data/latest.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Daily snapshot unavailable");return r.json()}),
+   fetch("https://raw.githubusercontent.com/pickmaster2000/Stockmaster2000/main/data/latest.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Raw snapshot unavailable");return r.json()}).catch(()=>fetch("./data/latest.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Daily snapshot unavailable");return r.json()})),
    fetch("https://raw.githubusercontent.com/pickmaster2000/Stockmaster2000/main/data/index_live.json?t="+Date.now(),{cache:"no-store"}).catch(()=>fetch("./data/index_live.json?t="+Date.now(),{cache:"no-store"})).then(r=>{if(!r.ok)throw Error("Intraday feed unavailable");return r.json()})
   ]);
   if(daily.status==="fulfilled"&&Array.isArray(daily.value.indices)){data=daily.value;render();renderEtfs();renderPerformance();}
