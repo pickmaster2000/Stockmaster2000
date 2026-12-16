@@ -7,7 +7,7 @@ from pathlib import Path
 import yfinance as yf
 import pandas as pd
 
-from stock_news import screen_candidates
+from stock_news import screen_candidates, screen_etfs, screen_sec
 
 SYMBOLS = """AAPL MSFT NVDA AMZN GOOGL META BRK-B AVGO TSLA JPM V UNH XOM MA COST HD PG JNJ ABBV WMT NFLX ORCL CRM AMD ADBE BAC KO PEP CVX MRK CSCO IBM GE CAT MCD DIS TMO ABT TXN QCOM AMGN INTU NOW UBER PLTR PANW CRWD MU LRCX AMAT KLAC ADP SBUX NKE LOW DE GS MS SCHW BLK SPGI ICE CME USB PFE GILD BMY MDT HON UPS RTX LMT NOC BA COP SLB EOG OXY SO DUK NEE AEP ED WM RSG LIN APD SHW ECL TGT CVS C VS PYPL SQ COIN HOOD ROKU SHOP SNOW DDOG NET MDB SOFI RIVN LCID IONQ RKLB ASTS OKLO SMR HIMS CELH CAVA DUOL AFRM""".split()
 INDICES={"S&P 500":"^GSPC","Nasdaq Composite":"^IXIC","Dow Jones":"^DJI","Russell 2000":"^RUT","RSP (Equal Weight S&P 500)":"RSP","VTI (Total US Market)":"VTI"}
@@ -271,6 +271,8 @@ def main():
     out["etf_source"] = "Yahoo Finance adjusted and closing prices and cash events; published fund expenses"
     screen_candidates(out["stocks"], lambda ticker: yf.Ticker(ticker).get_news(count=12),
                       datetime.now(timezone.utc))
+    screen_etfs(out["etfs"], lambda ticker: yf.Ticker(ticker).get_news(count=12), datetime.now(timezone.utc))
+    screen_sec(out["stocks"], datetime.now(timezone.utc))
     out["performance"] = selection_performance()
     out["updated_at"] = datetime.now(timezone.utc).isoformat()
     Path("data").mkdir(exist_ok=True)
