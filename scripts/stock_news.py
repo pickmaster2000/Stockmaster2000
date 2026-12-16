@@ -93,3 +93,80 @@ def screen_candidates(stocks, fetch, now):
         if review["status"] == "review":
             opportunity["label"] = "Needs News Review"
         print("News screen", ticker, review["status"], len(review["headlines"]))
+
+
+# Sector proxies are screened once per refresh, not once per fund.
+SECTOR_TERMS = {
+    "XLK": "technology|software", "XLE": "oil|energy", "XLF": "banks|banking",
+    "XLV": "healthcare|health care|pharma", "XLI": "industrials|manufacturing",
+    "XLY": "consumer discretionary|retail", "XLP": "consumer staples",
+    "XLU": "utilities", "XLB": "materials|mining", "XLRE": "real estate|REITs",
+    "XLC": "communication services|media", "SMH": "semiconductors|chips",
+    "SOXX": "semiconductors|chips", "QQQ": "technology|Nasdaq",
+    "TLT": "Treasury yields|interest rates|Federal Reserve",
+    "SPY": "S&P 500|stock market|equities",
+}
+
+def screen_etfs(rows, fetch, now):
+    cache = {}
+    for row in rows:
+        ticker = row["ticker"]
+        category = row["category"]
+        proxy = ticker if ticker in SECTOR_TERMS else (
+            "TLT" if category == "Fixed Income" else
+            "QQQ" if category in ("Growth", "Emerging Technology") else "SPY")
+        if proxy not in cache:
+            try:
+                entries = fetch(proxy)
+                terms = re.compile(r"\b(?:" + SECTOR_TERMS[proxy] + r")\b", re.I)
+                relevant = [e for e in entries or [] if terms.search(
+                    str((e.get("content") or e).get("title", "")))]
+                review = review_headlines(relevant, proxy, proxy, now)
+                # Sector headlines are context, not evidence of fund-specific risk.
+                review["status"] = "context" if review["headlines"] else "no_recent_headlines"
+                review["sentiment"] = "neutral" if review["headlines"] else "unavailable"
+                cache[proxy] = review
+            except Exception:
+                cache[proxy] = dict(status="unavailable", headlines=[], sentiment="unavailable")
+        row["news"] = dict(cache[proxy], proxy=proxy)
+
+
+def screen_sec(stocks, now):
+    """Use public SEC submissions metadata; never infer filing contents."""
+    import json
+    import os
+    import time
+    from urllib.request import Request, urlopen
+    candidates = [s for s in stocks if "news" in s["opportunity"]]
+    agent = os.environ.get("SEC_USER_AGENT", "").strip()
+    def get(url):
+        time.sleep(0.15)
+        with urlopen(Request(url, headers={"User-Agent": agent, "Accept-Encoding": "identity"}), timeout=8) as response:
+            return json.load(response)
+    mapping = {}
+    if agent and candidates:
+        try:
+            mapping = {v["ticker"]: v["cik_str"] for v in get("https://www.sec.gov/files/company_tickers.json").values()}
+        except Exception:
+            pass
+    for stock in candidates:
+        result = dict(status="unavailable", filings=[])
+        stock["opportunity"]["sec"] = result
+        cik = mapping.get(stock["ticker"].replace(".", "-"))
+        if not cik:
+            continue
+        try:
+            recent = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")["filings"]["recent"]
+            for form, date, accession, items in zip(recent["form"], recent["filingDate"], recent["accessionNumber"], recent["items"]):
+                age = (now.date() - datetime.fromisoformat(date).date()).days
+                if not 0 <= age <= 30:
+                    continue
+                material = set(re.findall(r"\d\.\d\d", items or "")) & {"1.03", "2.04", "3.01", "4.02"}
+                if form in ("8-K", "8-K/A") and material:
+                    result["filings"].append(dict(date=date, form=form, items=sorted(material),
+                        url=f"https://www.sec.gov/Archives/edgar/data/{cik}/{accession.replace('-', '')}/{accession}-index.htm"))
+            result["status"] = "review" if result["filings"] else "checked"
+            if result["filings"]:
+                stock["opportunity"]["label"] = "Needs News Review"
+        except Exception:
+            result["status"] = "unavailable"
