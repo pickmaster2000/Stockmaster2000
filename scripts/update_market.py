@@ -140,8 +140,18 @@ def etf_rows(session):
     for category, symbols in ETF_GROUPS.items():
         for ticker in symbols.split():
             t = yf.Ticker(ticker)
-            prices = t.history(period="2y", auto_adjust=False, actions=True, raise_errors=True)
-            prices.index = prices.index.tz_localize(None).normalize()
+            for attempt in range(3):
+                try:
+                    prices = t.history(period="2y", auto_adjust=False, actions=True, raise_errors=True)
+                    prices.index = prices.index.tz_localize(None).normalize()
+                    if session not in prices.index or prices.loc[session, ["Close", "Adj Close"]].isna().any():
+                        raise ValueError(f"{ticker}: missing closing price for {session.date()}")
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
+                    time.sleep(5 * (attempt + 1))
+                    t = yf.Ticker(ticker)
             # Yahoo's dividend events are reported on a split-adjusted share basis.
             dividends = prices["Dividends"]
             if "Capital Gains" in prices:
