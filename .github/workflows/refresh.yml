@@ -7,6 +7,7 @@ on:
       - '.github/workflows/refresh.yml'
       - 'scripts/update_market.py'
       - 'scripts/stock_news.py'
+      - 'scripts/test_stock_news.py'
       - 'scripts/validate_snapshot.py'
       - 'scripts/archive_scores.py'
       - 'data/etf_fees.json'
@@ -31,6 +32,8 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Test news screening
+        run: python -m unittest discover -s scripts -p test_stock_news.py
       - run: python scripts/update_market.py
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
