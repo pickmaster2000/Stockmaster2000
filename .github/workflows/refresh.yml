@@ -32,6 +32,8 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python scripts/update_market.py
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
       - name: Validate market snapshot
         run: python scripts/validate_snapshot.py
       - name: Archive point-in-time scores
