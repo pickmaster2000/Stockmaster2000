@@ -9,7 +9,7 @@ import pandas as pd
 
 from stock_news import screen_candidates, screen_etfs, screen_sec
 
-SYMBOLS = """AAPL MSFT NVDA AMZN GOOGL META BRK-B AVGO TSLA JPM V UNH XOM MA COST HD PG JNJ ABBV WMT NFLX ORCL CRM AMD ADBE BAC KO PEP CVX MRK CSCO IBM GE CAT MCD DIS TMO ABT TXN QCOM AMGN INTU NOW UBER PLTR PANW CRWD MU LRCX AMAT KLAC ADP SBUX NKE LOW DE GS MS SCHW BLK SPGI ICE CME USB PFE GILD BMY MDT HON UPS RTX LMT NOC BA COP SLB EOG OXY SO DUK NEE AEP ED WM RSG LIN APD SHW ECL TGT CVS C VS PYPL SQ COIN HOOD ROKU SHOP SNOW DDOG NET MDB SOFI RIVN LCID IONQ RKLB ASTS OKLO SMR HIMS CELH CAVA DUOL AFRM""".split()
+SYMBOLS = """AAPL MSFT NVDA AMZN GOOGL META BRK-B AVGO TSLA JPM V UNH XOM MA COST HD PG JNJ ABBV WMT NFLX ORCL CRM AMD ADBE BAC KO PEP CVX MRK CSCO IBM GE CAT MCD DIS TMO ABT TXN QCOM AMGN INTU NOW UBER PLTR PANW CRWD MU LRCX AMAT KLAC ADP SBUX NKE LOW DE GS MS SCHW BLK SPGI ICE CME USB PFE GILD BMY MDT HON UPS RTX LMT NOC BA COP SLB EOG OXY SO DUK NEE AEP ED WM RSG LIN APD SHW ECL TGT CVS C VS PYPL XYZ COIN HOOD ROKU SHOP SNOW DDOG NET MDB SOFI RIVN LCID IONQ RKLB ASTS OKLO SMR HIMS CELH CAVA DUOL AFRM""".split()
 INDICES={"S&P 500":"^GSPC","Nasdaq Composite":"^IXIC","Dow Jones":"^DJI","Russell 2000":"^RUT","RSP (Equal Weight S&P 500)":"RSP","VTI (Total US Market)":"VTI"}
 def number(v):
     try:
@@ -155,6 +155,21 @@ def etf_rows(session):
                     prices.index = prices.index.tz_localize(None).normalize()
                     print("ETF history", ticker, "attempt", attempt+1, "last date",
                           prices.index.max(), "expected", session, flush=True)
+                    if session in prices.index:
+                        print("ETF session values", ticker, prices.loc[session].to_dict(), flush=True)
+                    # A second adjusted-price request can supply a missing adjusted close
+                    # without assuming it equals the unadjusted close.
+                    if session in prices.index and prices.loc[session, ["Close", "Adj Close"]].isna().any():
+                        for adjusted in (False, True):
+                            column = "Adj Close" if adjusted else "Close"
+                            if pd.isna(prices.loc[session, column]):
+                                alternate = t.history(start=start, end=end, interval="1d",
+                                                      auto_adjust=adjusted, actions=True)
+                                alternate.index = alternate.index.tz_localize(None).normalize()
+                                if session in alternate.index and "Close" in alternate:
+                                    value = alternate.loc[session, "Close"]
+                                    if pd.notna(value) and math.isfinite(float(value)) and value > 0:
+                                        prices.loc[session, column] = value
                     if session not in prices.index or prices.loc[session, ["Close", "Adj Close"]].isna().any():
                         raise ValueError(f"{ticker}: missing closing price for {session.date()}")
                     if "Dividends" not in prices:
