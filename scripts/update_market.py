@@ -140,14 +140,28 @@ def etf_rows(session):
     for category, symbols in ETF_GROUPS.items():
         for ticker in symbols.split():
             t = yf.Ticker(ticker)
+            start = (session - pd.DateOffset(years=2)).date().isoformat()
+            end = (session + pd.Timedelta(days=1)).date().isoformat()
             for attempt in range(3):
                 try:
-                    prices = t.history(period="2y", auto_adjust=False, actions=True, raise_errors=True)
+                    if attempt == 0:
+                        prices = t.history(period="2y", auto_adjust=False, actions=True)
+                    elif attempt == 1:
+                        prices = t.history(start=start, end=end, interval="1d", auto_adjust=False, actions=True)
+                    else:
+                        prices = yf.download(ticker, start=start, end=end, interval="1d",
+                                             auto_adjust=False, actions=True, threads=False,
+                                             progress=False, multi_level_index=False)
                     prices.index = prices.index.tz_localize(None).normalize()
+                    print("ETF history", ticker, "attempt", attempt+1, "last date",
+                          prices.index.max(), "expected", session, flush=True)
                     if session not in prices.index or prices.loc[session, ["Close", "Adj Close"]].isna().any():
                         raise ValueError(f"{ticker}: missing closing price for {session.date()}")
+                    if "Dividends" not in prices:
+                        raise ValueError(f"{ticker}: missing distribution history")
                     break
-                except Exception:
+                except Exception as exc:
+                    print("ETF history retry", ticker, attempt+1, repr(exc), flush=True)
                     if attempt == 2:
                         raise
                     time.sleep(5 * (attempt + 1))
