@@ -170,6 +170,37 @@ def etf_rows(session):
                                     value = alternate.loc[session, "Close"]
                                     if pd.notna(value) and math.isfinite(float(value)) and value > 0:
                                         prices.loc[session, column] = value
+                    if session in prices.index and prices.loc[session, ["Close", "Adj Close"]].isna().any():
+                        # Use regular-session quote only when corroborated by the final
+                        # regular-session minute bar. Never use an after-hours quote.
+                        info = safe_info(t)
+                        quote = number(info.get("regularMarketPrice"))
+                        stamp = number(info.get("regularMarketTime"))
+                        if stamp is not None and stamp > 1e12:
+                            stamp /= 1000
+                        qt = datetime.fromtimestamp(stamp, ZoneInfo("America/New_York")) if stamp else None
+                        row = prices.loc[session]
+                        if (quote is not None and qt and qt.date() == session.date()
+                            and (qt.hour, qt.minute) >= (15, 59)
+                            and (qt.hour, qt.minute) <= (16, 15)
+                            and row["Low"] <= quote <= row["High"]):
+                            intraday = t.history(start=session.date().isoformat(), end=end,
+                                                 interval="1m", auto_adjust=False, prepost=False)
+                            if not intraday.empty and intraday.index.tz is not None:
+                                intraday.index = intraday.index.tz_convert("America/New_York")
+                                bars = intraday.loc[intraday.index.date == session.date()].between_time("15:59", "15:59")
+                                last = number(bars["Close"].iloc[-1]) if not bars.empty else None
+                                if last is not None and abs(last-quote) <= .01:
+                                    # Latest session has no subsequent distribution adjustment.
+                                    # Require previous valid adjusted history and no later events.
+                                    prior = prices.loc[prices.index < session, ["Close", "Adj Close"]].dropna()
+                                    if not prior.empty and prices.index.max() == session:
+                                        existing = number(row["Close"])
+                                        if existing is None or abs(existing-quote) <= .01:
+                                            prices.loc[session, "Close"] = quote
+                                            if pd.isna(row["Adj Close"]):
+                                                prices.loc[session, "Adj Close"] = quote
+                                            print("ETF corroborated quote fallback", ticker, quote, qt, flush=True)
                     if session not in prices.index or prices.loc[session, ["Close", "Adj Close"]].isna().any():
                         raise ValueError(f"{ticker}: missing closing price for {session.date()}")
                     if "Dividends" not in prices:
