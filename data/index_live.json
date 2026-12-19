@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:50:40.196221+00:00",
+  "updated_at": "2026-12-19T00:55:26.600321+00:00",
   "source": "Yahoo Finance via yfinance; unofficial, delayed quotes",
   "indices": [
     {
@@ -40,7 +40,7 @@
     {
       "name": "VTI (Total US Market)",
       "ticker": "VTI",
-      "price": 359.86,
+      "price": 359.83,
       "as_of": "2026-12-18T20:55:00+00:00",
       "session_date": "2026-12-18"
     }
