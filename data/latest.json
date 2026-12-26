@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-25T03:20:54.437803+00:00",
+  "updated_at": "2026-12-26T03:19:17.534159+00:00",
   "source": "Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)",
   "stocks": [
     {
@@ -75,7 +75,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 24.354385,
-        "forward_pe": 19.279236,
+        "forward_pe": 19.2601,
         "pb": 7.3657875,
         "roe": 0.34221,
         "margin": 0.41169998,
@@ -103,30 +103,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-              "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
-              "published_at": "2026-12-24T18:37:27+00:00",
+              "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+              "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
+              "published_at": "2026-12-26T01:51:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-              "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-              "published_at": "2026-12-24T18:35:40+00:00",
+              "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+              "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/",
+              "published_at": "2026-12-26T01:20:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-              "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-              "published_at": "2026-12-24T18:33:42+00:00",
+              "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+              "url": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/",
+              "published_at": "2026-12-26T00:20:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-              "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-              "published_at": "2026-12-24T18:29:18+00:00",
+              "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+              "url": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/",
+              "published_at": "2026-12-25T22:50:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -154,7 +154,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 15.120469,
+        "pe": 15.234157,
         "forward_pe": 8.523114,
         "pb": 12.798232,
         "roe": 1.17364,
@@ -225,30 +225,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
-              "published_at": "2026-12-24T22:08:42+00:00",
+              "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+              "published_at": "2026-12-26T02:05:39+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
-              "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
-              "published_at": "2026-12-24T21:57:02+00:00",
+              "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+              "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
+              "published_at": "2026-12-26T01:51:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
-              "published_at": "2026-12-24T21:45:05+00:00",
+              "title": "Spotify and YouTube have a Jan. 1 problem",
+              "url": "https://www.thestreet.com/entertainment/spotify-and-youtube-have-a-jan-1-problem",
+              "published_at": "2026-12-26T00:17:00+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
-              "published_at": "2026-12-24T21:45:05+00:00",
+              "title": "Michael Burry is buying a chip supplier to Google",
+              "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier",
+              "published_at": "2026-12-25T18:47:00+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -276,7 +276,7 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 15.311553,
+        "pe": 15.295562,
         "forward_pe": 18.938486,
         "pb": 5.460053,
         "roe": 0.44286,
@@ -305,30 +305,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-              "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
-              "published_at": "2026-12-24T21:02:44+00:00",
+              "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+              "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
+              "published_at": "2026-12-26T01:51:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-              "published_at": "2026-12-24T18:26:07+00:00",
+              "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+              "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
+              "published_at": "2026-12-25T21:48:35+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-              "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
-              "published_at": "2026-12-24T18:24:43+00:00",
+              "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+              "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
+              "published_at": "2026-12-25T17:47:51+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-              "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
-              "published_at": "2026-12-24T17:38:44+00:00",
+              "title": "Prediction: This Stock Could Double by the End of 2027",
+              "url": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/",
+              "published_at": "2026-12-25T17:04:15+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -357,7 +357,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 25.14125,
-        "forward_pe": 20.72362,
+        "forward_pe": 20.723978,
         "pb": 6.914805,
         "roe": 0.32264,
         "margin": 0.31145,
@@ -427,30 +427,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-              "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-              "published_at": "2026-12-24T22:36:22+00:00",
+              "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+              "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html",
+              "published_at": "2026-12-25T23:09:04+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
-              "published_at": "2026-12-24T22:24:47+00:00",
+              "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html",
+              "published_at": "2026-12-25T22:07:49+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
-              "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
-              "published_at": "2026-12-24T21:48:42+00:00",
+              "title": "The 3 Best Stocks to Buy Before the New Year",
+              "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/",
+              "published_at": "2026-12-25T18:49:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-              "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
-              "published_at": "2026-12-24T21:20:02+00:00",
+              "title": "Michael Burry is buying a chip supplier to Google",
+              "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier",
+              "published_at": "2026-12-25T18:47:00+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -498,7 +498,7 @@
         "reasons": [
           "RSI(14): 43",
           "17.2% below one-year closing high",
-          "Forward/trailing P/E: 181.8",
+          "Forward/trailing P/E: 182.2",
           "Above 50-day average"
         ],
         "rsi": 42.8,
@@ -520,8 +520,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 437.24445,
-        "forward_pe": 181.76527,
+        "pe": 432.43954,
+        "forward_pe": 182.15903,
         "pb": 17.42164,
         "roe": 0.03844,
         "margin": 0.031070001,
@@ -562,7 +562,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 12.962962,
+        "pe": 13.066275,
         "forward_pe": 12.167303,
         "pb": 2.3545508,
         "roe": 0.18013,
@@ -604,8 +604,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 36.315746,
-        "forward_pe": 26.114573,
+        "pe": 35.936546,
+        "forward_pe": 26.087059,
         "pb": 23.342726,
         "roe": 0.63507,
         "margin": 0.51203996,
@@ -646,7 +646,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 19.771446,
+        "pe": 19.997147,
         "forward_pe": 14.82387,
         "pb": 3.2000694,
         "roe": 0.15773,
@@ -731,7 +731,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 35.870747,
-        "forward_pe": 29.568394,
+        "forward_pe": 29.562632,
         "pb": 88.53028,
         "roe": 2.31366,
         "margin": 0.46732,
@@ -772,7 +772,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 46.99777,
+        "pe": 47.984035,
         "forward_pe": 41.96449,
         "pb": 19.559097,
         "roe": 0.35958,
@@ -814,8 +814,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 23.083334,
-        "forward_pe": 21.219305,
+        "pe": 23.326315,
+        "forward_pe": 21.193045,
         "pb": 18.29389,
         "roe": 0.94803,
         "margin": 0.08375,
@@ -898,7 +898,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 38.87783,
+        "pe": 39.113808,
         "forward_pe": 22.921984,
         "pb": 7.6102753,
         "roe": 0.20018,
@@ -940,8 +940,8 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 50.278347,
-        "forward_pe": 18.036665,
+        "pe": 50.71404,
+        "forward_pe": 18.024366,
         "pb": -112.84998,
         "roe": null,
         "margin": 0.15666,
@@ -972,7 +972,7 @@
       "price": 124.70999908447266,
       "as_of": "2026-12-24",
       "scores": {
-        "value": 28,
+        "value": 27,
         "growth": 21,
         "income": 30,
         "speculative": 20
@@ -982,9 +982,9 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 47.418247,
-        "forward_pe": 38.64963,
-        "pb": 9.857718,
+        "pe": 45.184784,
+        "forward_pe": 38.630238,
+        "pb": 10.082464,
         "roe": 0.20552999,
         "margin": 0.02802,
         "revenue_growth": 0.052,
@@ -1011,6 +1011,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Spotify Cuts 5% of Staff, Citing the \u201cBiggest Shift Since Piracy.\u201d The Stock Is Up 6.6% in 2026",
+              "url": "https://www.tikr.com/blog/spotify-cuts-5-of-staff-citing-the-biggest-shift-since-piracy-the-stock-is-up-6-6-in-2026?ref=yahoofinance&tlnk=yf-261225-pp23qq6p",
+              "published_at": "2026-12-25T11:18:11+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
               "url": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/",
               "published_at": "2026-12-25T02:11:02+00:00",
@@ -1028,13 +1035,6 @@
               "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
               "url": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington",
               "published_at": "2026-12-24T17:33:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Everything that's gone wrong for Netflix this year",
-              "url": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html",
-              "published_at": "2026-12-24T16:51:03+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1062,7 +1062,7 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 18.68661,
+        "pe": 18.956646,
         "forward_pe": 17.451574,
         "pb": 9.196578,
         "roe": 0.53463,
@@ -1091,30 +1091,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-rises-638-billion-191745607.html",
-              "published_at": "2026-12-24T19:17:45+00:00",
+              "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+              "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
+              "published_at": "2026-12-25T17:47:51+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Will Oracle Stock Recover After Losing Half Its Value?",
-              "url": "https://www.trefis.com/stock/orcl/articles/638423/will-oracle-stock-recover-after-losing-half-its-value/2026-12-24",
-              "published_at": "2026-12-24T18:05:04+00:00",
+              "title": "Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would It Take to Get ORCL Stock Back to $150?",
+              "url": "https://247wallst.com/investing/2026/12/25/oracle-is-down-38-this-year-while-michael-burry-issues-a-could-fail-warning-what-would-it-take-to-get-orcl-stock-back-to-150/",
+              "published_at": "2026-12-25T17:09:18+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-              "url": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/",
-              "published_at": "2026-12-24T15:23:52+00:00",
+              "title": "Prediction: This Stock Could Double by the End of 2027",
+              "url": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/",
+              "published_at": "2026-12-25T17:04:15+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-              "url": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/",
-              "published_at": "2026-12-24T14:18:06+00:00",
+              "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft",
+              "url": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm",
+              "published_at": "2026-12-25T15:50:30+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1142,7 +1142,7 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 20.107204,
+        "pe": 20.484642,
         "forward_pe": 11.044844,
         "pb": 4.9397144,
         "roe": 0.31636,
@@ -1185,7 +1185,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 13.963458,
-        "forward_pe": 9.729068,
+        "forward_pe": 9.731236,
         "pb": 3.0444415,
         "roe": 0.19033001,
         "margin": 0.21209998,
@@ -1227,7 +1227,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 102.79915,
-        "forward_pe": 27.272253,
+        "forward_pe": 27.32568,
         "pb": 11.536894,
         "roe": 0.1196,
         "margin": 0.16769,
@@ -1255,6 +1255,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
+              "url": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
+              "published_at": "2026-12-25T12:15:52+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
               "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
               "published_at": "2026-12-24T18:09:11+00:00",
@@ -1272,13 +1279,6 @@
               "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
               "url": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
               "published_at": "2026-12-24T12:24:16+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/",
-              "published_at": "2026-12-23T20:50:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1335,30 +1335,30 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
+              "url": "https://www.tikr.com/blog/how-many-shares-of-bank-of-america-or-wells-fargo-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-j263pvc7",
+              "published_at": "2026-12-25T22:30:29+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
+              "url": "https://247wallst.com/investing/cryptocurrency/2026/12/25/fidelitys-jurrien-timmer-says-bitcoin-is-missing-two-tailwinds-what-are-they/",
+              "published_at": "2026-12-25T16:11:08+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html",
+              "published_at": "2026-12-25T05:14:21+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
               "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
               "published_at": "2026-12-25T02:16:52+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Diageo (LSE:DGE) Stock Gets Fair Value Bump After Q1 Sales Prompt Analyst Revisions",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/diageo-lse-dge-stock-gets-020830459.html",
-              "published_at": "2026-12-25T02:08:30+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
-              "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-cohen-steers?ref=yahoofinancedividend&tlnk=yf-261224-63gg5hw9",
-              "published_at": "2026-12-24T17:06:58+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock?",
-              "url": "https://www.fool.com/investing/2026/12/24/wall-street-keeps-cutting-nvidia-s-price-target-so-why-are-analysts-still-recommending-the-stock/",
-              "published_at": "2026-12-24T14:48:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1386,7 +1386,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 11.324582,
+        "pe": 11.406251,
         "forward_pe": 9.211482,
         "pb": 1.2087632,
         "roe": 0.1073,
@@ -1512,8 +1512,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 15.398678,
-        "forward_pe": 12.904159,
+        "pe": 15.099351,
+        "forward_pe": 12.904166,
         "pb": 2.1059132,
         "roe": 0.13853,
         "margin": 0.11873999,
@@ -1527,12 +1527,12 @@
     },
     {
       "opportunity": {
-        "score": 49,
+        "score": 50,
         "label": "Wait / Higher Risk",
         "reasons": [
           "RSI(14): 38",
           "10.2% below one-year closing high",
-          "Forward/trailing P/E: 15.6",
+          "Forward/trailing P/E: 15.5",
           "Below 50-day average"
         ],
         "rsi": 37.6,
@@ -1544,7 +1544,7 @@
       "price": 138.86000061035156,
       "as_of": "2026-12-24",
       "scores": {
-        "value": 45,
+        "value": 46,
         "growth": 16,
         "income": 36,
         "speculative": 22
@@ -1554,8 +1554,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 140.26262,
-        "forward_pe": 15.582952,
+        "pe": 138.86,
+        "forward_pe": 15.489177,
         "pb": 7.6300898,
         "roe": 0.05057,
         "margin": 0.03641,
@@ -1764,7 +1764,7 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 22.529827,
+        "pe": 22.708069,
         "forward_pe": 21.068277,
         "pb": -590.5967,
         "roe": null,
@@ -1849,7 +1849,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 38.41087,
-        "forward_pe": 26.212652,
+        "forward_pe": 26.209509,
         "pb": 4.927502,
         "roe": 0.13379,
         "margin": 0.14935,
@@ -1890,7 +1890,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 39.86347,
+        "pe": 40.3097,
         "forward_pe": 18.213207,
         "pb": 3.666757,
         "roe": 0.09137999,
@@ -1919,30 +1919,30 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Texas Instruments Incorporated (TXN) Is a Trending Stock: Facts to Know Before Betting on It",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-incorporated-txn-trending-130004569.html",
+              "published_at": "2026-12-25T13:00:04+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Texas Instruments (TXN), What Is Behind The Fresh Attention?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-behind-fresh-051215951.html",
+              "published_at": "2026-12-25T05:12:15+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Texas Instruments Sales Jumped 28%. Are Investors Pricing In Peak Earnings?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-sales-jumped-28-034329388.html",
+              "published_at": "2026-12-25T03:43:29+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Wall Street Analysts See Texas Instruments (TXN) as a Buy: Should You Invest?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-texas-133003316.html",
               "published_at": "2026-12-24T13:30:03+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
-              "url": "https://www.barchart.com/story/news/9426286/jpmorgan-names-texas-instruments-a-top-semiconductor-stock-for-2027",
-              "published_at": "2026-12-24T12:44:33+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-051800818.html",
-              "published_at": "2026-12-24T05:18:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Top Research Reports for Amazon, Texas Instruments & CrowdStrike",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-texas-210600587.html",
-              "published_at": "2026-12-23T21:06:00+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1999,6 +1999,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+              "url": "https://www.tikr.com/blog/qualcomm-or-abm-industries-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261225-928v7f76",
+              "published_at": "2026-12-25T18:37:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
               "published_at": "2026-12-24T17:57:00+00:00",
@@ -2016,13 +2023,6 @@
               "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
               "url": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24",
               "published_at": "2026-12-24T14:30:30+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
-              "url": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/",
-              "published_at": "2026-12-24T14:03:19+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2192,7 +2192,7 @@
         "reasons": [
           "RSI(14): 42",
           "49.5% below one-year closing high",
-          "Forward/trailing P/E: 16.7",
+          "Forward/trailing P/E: 16.8",
           "Below 50-day average"
         ],
         "rsi": 42.1,
@@ -2215,7 +2215,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 57.74101,
-        "forward_pe": 16.702774,
+        "forward_pe": 16.768694,
         "pb": 6.3607545,
         "roe": 0.11846,
         "margin": 0.09364,
@@ -2256,8 +2256,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 37.1506,
-        "forward_pe": 14.004704,
+        "pe": 36.27647,
+        "forward_pe": 14.004388,
         "pb": 4.546929,
         "roe": 0.123339996,
         "margin": 0.061300002,
@@ -2276,7 +2276,7 @@
         "reasons": [
           "RSI(14): 76",
           "0.4% below one-year closing high",
-          "Forward/trailing P/E: 81.1",
+          "Forward/trailing P/E: 81.8",
           "Above 50-day average"
         ],
         "rsi": 75.8,
@@ -2298,8 +2298,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 136.94737,
-        "forward_pe": 81.11763,
+        "pe": 139.7047,
+        "forward_pe": 81.79497,
         "pb": 44.659946,
         "roe": 0.40907001,
         "margin": 0.50343,
@@ -2340,7 +2340,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 863.707,
+        "pe": 878.8597,
         "forward_pe": 101.649284,
         "pb": 14.312858,
         "roe": 0.02438,
@@ -2411,30 +2411,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-              "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-              "published_at": "2026-12-24T22:36:22+00:00",
+              "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
+              "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-commits-3-020605029.html",
+              "published_at": "2026-12-26T02:06:05+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
-              "url": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/",
-              "published_at": "2026-12-24T21:20:02+00:00",
+              "title": "Three of 2025\u2019s Best S&P 500 Stocks Doubled Again in 2026",
+              "url": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/",
+              "published_at": "2026-12-25T20:02:34+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-              "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA",
-              "published_at": "2026-12-24T20:36:18+00:00",
+              "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+              "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/",
+              "published_at": "2026-12-25T19:26:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
-              "url": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd10-000-investment-made-in-micron-today-could-be-worth-by-the-end-of-2027/",
-              "published_at": "2026-12-24T20:11:01+00:00",
+              "title": "The 3 Best Stocks to Buy Before the New Year",
+              "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/",
+              "published_at": "2026-12-25T18:49:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2505,7 +2505,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 26.684053,
-        "forward_pe": 14.589648,
+        "forward_pe": 14.615015,
         "pb": 16.081373,
         "roe": 0.7012,
         "margin": 0.3234,
@@ -2533,30 +2533,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says \u201cI\u2019m Going to Sign It\u201d",
-              "url": "https://www.tikr.com/blog/usa-rare-earth-soars-6-on-chip-bill-pledge-trump-says-im-going-to-sign-it?ref=yahoofinance&tlnk=yf-261224-c72jqfp2",
-              "published_at": "2026-12-24T23:14:19+00:00",
+              "title": "Cramer Hates the Setup, Washington Wants Rules, and I\u2019m Still Buying ASML on Red Days",
+              "url": "https://247wallst.com/investing/2026/12/25/cramer-hates-the-setup-washington-wants-rules-and-im-still-buying-asml-on-red-days/",
+              "published_at": "2026-12-25T15:36:19+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Applied Materials (AMAT), What Is Behind The Latest Attention?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-behind-latest-210942764.html",
-              "published_at": "2026-12-24T21:09:42+00:00",
+              "title": "Lam Research Is Down 10% in a Week. What Will It Take to Get LRCX Stock Back to $195?",
+              "url": "https://www.tikr.com/blog/lam-research-is-down-10-in-a-week-what-will-it-take-to-get-lrcx-stock-back-to-195?ref=yahoofinance&tlnk=yf-261225-q5h7r6m4",
+              "published_at": "2026-12-25T15:20:56+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Trump\u2019s Team Extends the China Trade Truce to July 10, 2027. That\u2019s Six More Months of Relief for PDD and Alibaba",
-              "url": "https://www.tikr.com/blog/trumps-team-extends-the-china-trade-truce-to-july-10-2027-thats-six-more-months-of-relief-for-pdd-and-alibaba?ref=yahoofinance&tlnk=yf-261224-r5c5xr4r",
-              "published_at": "2026-12-24T17:14:50+00:00",
+              "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+              "url": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/",
+              "published_at": "2026-12-25T13:36:04+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "How Low Can Applied Materials Stock Go?",
-              "url": "https://www.trefis.com/stock/amat/articles/638227/how-low-can-applied-materials-stock-go/2026-12-24",
-              "published_at": "2026-12-24T15:55:04+00:00",
+              "title": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+              "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/",
+              "published_at": "2026-12-25T12:17:15+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2604,7 +2604,7 @@
         "reasons": [
           "RSI(14): 45",
           "53.9% below one-year closing high",
-          "Forward/trailing P/E: 19.7",
+          "Forward/trailing P/E: 19.5",
           "Below 50-day average"
         ],
         "rsi": 45.0,
@@ -2626,8 +2626,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 34.39206,
-        "forward_pe": 19.663313,
+        "pe": 34.824123,
+        "forward_pe": 19.493261,
         "pb": 27.692308,
         "roe": 0.91382,
         "margin": 0.3625,
@@ -2710,7 +2710,7 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 47.19469,
+        "pe": 48.262444,
         "forward_pe": 28.618193,
         "pb": -15.855508,
         "roe": null,
@@ -2725,12 +2725,12 @@
     },
     {
       "opportunity": {
-        "score": 56,
+        "score": 57,
         "label": "Wait / Higher Risk",
         "reasons": [
           "RSI(14): 41",
           "47.9% below one-year closing high",
-          "Forward/trailing P/E: 26.9",
+          "Forward/trailing P/E: 26.0",
           "Below 50-day average"
         ],
         "rsi": 41.3,
@@ -2742,7 +2742,7 @@
       "price": 33.290000915527344,
       "as_of": "2026-12-24",
       "scores": {
-        "value": 55,
+        "value": 56,
         "growth": 12,
         "income": 60,
         "speculative": 16
@@ -2752,8 +2752,8 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 17.42932,
-        "forward_pe": 26.88081,
+        "pe": 18.702248,
+        "forward_pe": 25.969873,
         "pb": 3.1816878,
         "roe": 0.19188999,
         "margin": 0.063930005,
@@ -2865,6 +2865,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Is Goldman Sachs Equal Weight U.S. Large Cap Equity ETF (GSEW) a Strong ETF Right Now?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-equal-weight-u-102002716.html",
+              "published_at": "2026-12-25T10:20:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/petco-woof-stock-fair-value-090917331.html",
+              "published_at": "2026-12-25T09:09:17+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises",
               "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-faces-dealmaking-021737879.html",
               "published_at": "2026-12-25T02:17:37+00:00",
@@ -2875,20 +2889,6 @@
               "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
               "published_at": "2026-12-24T14:29:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-              "url": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
-              "published_at": "2026-12-24T14:25:38+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
-              "url": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
-              "published_at": "2026-12-24T14:04:32+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2917,7 +2917,7 @@
       "coverage": 11,
       "metrics": {
         "pe": 11.778432,
-        "forward_pe": 11.04323,
+        "forward_pe": 11.017062,
         "pb": 2.2325695,
         "roe": 0.17712,
         "margin": 0.31208,
@@ -2958,8 +2958,8 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 13.3751,
-        "forward_pe": 12.411738,
+        "pe": 13.343354,
+        "forward_pe": 12.407173,
         "pb": 2.458923,
         "roe": 0.18035,
         "margin": 0.25634,
@@ -2987,6 +2987,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "My End-of-2027 Price Estimate for Schwab's Dividend ETF After Its Big 2026 Gain",
+              "url": "https://www.fool.com/investing/2026/12/25/my-end-of-2027-price-estimate-for-schwab-s-dividend-etf-after-its-big-2026-gain/",
+              "published_at": "2026-12-25T09:43:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Is It Too Early To Buy Robinhood Stock?",
               "url": "https://www.trefis.com/stock/hood/articles/638294/is-it-too-early-to-buy-robinhood-stock/2026-12-24",
               "published_at": "2026-12-24T15:00:04+00:00",
@@ -3004,13 +3011,6 @@
               "title": "Charles Schwab\u2019s Record Inflows Tell a Different Story Than Its Stock Price",
               "url": "https://www.marketbeat.com/articles/charles-schwabs-record-inflows-tell-a-different-story-than-its-stock-price/?utm_source=yahoofinance&utm_medium=yahoofinance",
               "published_at": "2026-12-23T19:00:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Schwab neutral on stocks for 2027 as earnings growth slows, volatility persists",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/schwab-neutral-stocks-2027-earnings-184850056.html",
-              "published_at": "2026-12-23T18:48:50+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -3206,8 +3206,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 25.798077,
-        "forward_pe": 24.316412,
+        "pe": 25.922705,
+        "forward_pe": 24.31219,
         "pb": 4.3326607,
         "roe": 0.16131,
         "margin": 0.63482,
@@ -3268,7 +3268,7 @@
         "reasons": [
           "RSI(14): 30",
           "12.0% below one-year closing high",
-          "Forward/trailing P/E: 9.3",
+          "Forward/trailing P/E: 9.1",
           "Below 50-day average"
         ],
         "rsi": 30.1,
@@ -3280,7 +3280,7 @@
       "price": 26.709999084472656,
       "as_of": "2026-12-24",
       "scores": {
-        "value": 66,
+        "value": 67,
         "growth": 12,
         "income": 64,
         "speculative": 20
@@ -3290,8 +3290,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 38.157143,
-        "forward_pe": 9.276592,
+        "pe": 38.710144,
+        "forward_pe": 9.071766,
         "pb": 1.7106442,
         "roe": 0.04468,
         "margin": 0.06339,
@@ -3333,7 +3333,7 @@
       "coverage": 11,
       "metrics": {
         "pe": null,
-        "forward_pe": 16.128365,
+        "forward_pe": 16.132921,
         "pb": 15.543395,
         "roe": -0.22445999,
         "margin": -0.124630004,
@@ -3416,8 +3416,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 18.16185,
-        "forward_pe": 14.935141,
+        "pe": 18.267443,
+        "forward_pe": 14.946223,
         "pb": 2.4456437,
         "roe": 0.13909,
         "margin": 0.17548999,
@@ -3520,7 +3520,7 @@
         "reasons": [
           "RSI(14): 58",
           "5.9% below one-year closing high",
-          "Forward/trailing P/E: 26.1",
+          "Forward/trailing P/E: 26.2",
           "Above 50-day average"
         ],
         "rsi": 58.0,
@@ -3543,7 +3543,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 34.37073,
-        "forward_pe": 26.113155,
+        "forward_pe": 26.152088,
         "pb": 4.1190224,
         "roe": 0.1285,
         "margin": 0.08754,
@@ -3604,7 +3604,7 @@
         "reasons": [
           "RSI(14): 48",
           "23.2% below one-year closing high",
-          "Forward/trailing P/E: 19.4",
+          "Forward/trailing P/E: 19.5",
           "Above 50-day average"
         ],
         "rsi": 47.6,
@@ -3664,8 +3664,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 18.378788,
-        "forward_pe": 19.438168,
+        "pe": 17.92059,
+        "forward_pe": 19.453482,
         "pb": 4.42731,
         "roe": 0.26073998,
         "margin": 0.103690006,
@@ -3706,7 +3706,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 16.637949,
+        "pe": 16.74097,
         "forward_pe": 78.381546,
         "pb": 19.639225,
         "roe": null,
@@ -3748,7 +3748,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 14.356165,
+        "pe": 14.0453615,
         "forward_pe": 12.305458,
         "pb": 2.4409647,
         "roe": 0.17656,
@@ -3790,8 +3790,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 22.079811,
-        "forward_pe": 15.344158,
+        "pe": 22.830097,
+        "forward_pe": 15.278607,
         "pb": 2.66474,
         "roe": 0.1166,
         "margin": 0.08396,
@@ -3810,7 +3810,7 @@
         "reasons": [
           "RSI(14): 46",
           "10.8% below one-year closing high",
-          "Forward/trailing P/E: 8.7",
+          "Forward/trailing P/E: 8.9",
           "Below 50-day average"
         ],
         "rsi": 46.4,
@@ -3832,8 +3832,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 9.536475,
-        "forward_pe": 8.683895,
+        "pe": 9.3552885,
+        "forward_pe": 8.909014,
         "pb": 2.3203065,
         "roe": 0.25829,
         "margin": 0.28059,
@@ -3874,7 +3874,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 11.496717,
+        "pe": 11.70156,
         "forward_pe": 10.167117,
         "pb": 1.506005,
         "roe": 0.13181,
@@ -3916,7 +3916,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 21.547943,
+        "pe": 21.746542,
         "forward_pe": 19.05104,
         "pb": 2.612812,
         "roe": 0.11897001,
@@ -3958,7 +3958,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 18.935484,
+        "pe": 18.90776,
         "forward_pe": 17.992361,
         "pb": 1.8514961,
         "roe": 0.10099,
@@ -4000,8 +4000,8 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 15.044803,
-        "forward_pe": 19.213516,
+        "pe": 15.126125,
+        "forward_pe": 19.212196,
         "pb": 2.8630378,
         "roe": 0.14064,
         "margin": 0.40370998,
@@ -4020,7 +4020,7 @@
         "reasons": [
           "RSI(14): 43",
           "7.2% below one-year closing high",
-          "Forward/trailing P/E: 18.3",
+          "Forward/trailing P/E: 18.4",
           "Above 50-day average"
         ],
         "rsi": 42.8,
@@ -4043,7 +4043,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 20.707518,
-        "forward_pe": 18.349302,
+        "forward_pe": 18.35629,
         "pb": 2.1054294,
         "roe": 0.10601,
         "margin": 0.14213,
@@ -4084,7 +4084,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 18.955055,
+        "pe": 18.774244,
         "forward_pe": 18.155067,
         "pb": 1.6661493,
         "roe": 0.090959996,
@@ -4169,7 +4169,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 34.409973,
-        "forward_pe": 31.05993,
+        "forward_pe": 31.053486,
         "pb": 6.1916513,
         "roe": 0.1848,
         "margin": 0.12919,
@@ -4267,7 +4267,7 @@
     },
     {
       "opportunity": {
-        "score": 42,
+        "score": 41,
         "label": "Wait / Higher Risk",
         "reasons": [
           "RSI(14): 38",
@@ -4284,7 +4284,7 @@
       "price": 346.8299865722656,
       "as_of": "2026-12-24",
       "scores": {
-        "value": 42,
+        "value": 41,
         "growth": 37,
         "income": 30,
         "speculative": 29
@@ -4295,7 +4295,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 31.907084,
-        "forward_pe": 26.392466,
+        "forward_pe": 26.408361,
         "pb": 20.94637,
         "roe": 0.63701,
         "margin": 0.10742,
@@ -4337,7 +4337,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 41.74422,
-        "forward_pe": 32.474598,
+        "forward_pe": 32.489693,
         "pb": 8.255395,
         "roe": 0.20767,
         "margin": 0.119890004,
@@ -4378,8 +4378,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 14.679367,
-        "forward_pe": 16.171455,
+        "pe": 14.359091,
+        "forward_pe": 16.165462,
         "pb": 3.8933668,
         "roe": 0.29018998,
         "margin": 0.04488,
@@ -4462,7 +4462,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 10.937622,
+        "pe": 10.958984,
         "forward_pe": 8.542806,
         "pb": 0.97067726,
         "roe": 0.09353,
@@ -4535,6 +4535,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
+              "url": "https://247wallst.com/investing/2026/12/25/paypal-stock-at-11-times-earnings-below-a-rejected-buyout-price-is-it-a-bargain/",
+              "published_at": "2026-12-25T19:02:05+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "PayPal Turned Down $60.50 From Stripe. Its Stock Is Still Down 4.3% in 2026",
               "url": "https://www.tikr.com/blog/paypal-turned-down-60-50-from-stripe-its-stock-is-still-down-4-3-in-2026?ref=yahoofinance&tlnk=yf-261224-qhjrf45j",
               "published_at": "2026-12-24T12:21:44+00:00",
@@ -4552,13 +4559,6 @@
               "title": "Investors Heavily Search PayPal Holdings, Inc. (PYPL): Here is What You Need to Know",
               "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-paypal-holdings-130004880.html",
               "published_at": "2026-12-23T13:00:04+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022",
-              "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-these-retail-consumer-and-fintech-stocks-while-separate-data-shows-best-holiday-sales-since-2022/cNdhvYmRaIW",
-              "published_at": "2026-12-22T23:24:41+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -4629,7 +4629,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 97.82895,
-        "forward_pe": 13.811924,
+        "forward_pe": 13.759472,
         "pb": 1.962052,
         "roe": 0.02021,
         "margin": 0.01798,
@@ -4712,7 +4712,7 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 34.83636,
+        "pe": 35.31797,
         "forward_pe": 24.237211,
         "pb": 6.9045043,
         "roe": 0.21452999,
@@ -4791,7 +4791,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 109.75001,
+        "pe": 110.42332,
         "forward_pe": 72.9925,
         "pb": 18.16063,
         "roe": 0.16833,
@@ -4896,7 +4896,7 @@
         "reasons": [
           "RSI(14): 53",
           "0.3% below one-year closing high",
-          "Forward/trailing P/E: 204.5",
+          "Forward/trailing P/E: 212.4",
           "Above 50-day average",
           "Elevated model risk"
         ],
@@ -4920,7 +4920,7 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": 204.46725,
+        "forward_pe": 212.36343,
         "pb": 97.07018,
         "roe": -0.17003,
         "margin": -0.087469995,
@@ -4990,6 +4990,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html",
+              "published_at": "2026-12-25T13:00:05+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "SoFi vs. Lemonade: AI Claims Bots vs. 56% Lending Contribution Margins\u2014Pick Your Chaos",
               "url": "https://247wallst.com/investing/2026/12/24/sofi-vs-lemonade-ai-claims-bots-vs-56-lending-contribution-margins-pick-your-chaos/",
               "published_at": "2026-12-24T13:49:02+00:00",
@@ -5009,13 +5016,6 @@
               "published_at": "2026-12-24T12:20:26+00:00",
               "risk": false,
               "sentiment": "neutral"
-            },
-            {
-              "title": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-sofi-stock-may-look-141046972.html",
-              "published_at": "2026-12-23T14:10:46+00:00",
-              "risk": false,
-              "sentiment": "neutral"
             }
           ],
           "sentiment": "neutral"
@@ -5031,7 +5031,7 @@
       "price": 13.359999656677246,
       "as_of": "2026-12-24",
       "scores": {
-        "value": 70,
+        "value": 69,
         "growth": 88,
         "income": 0,
         "speculative": 78
@@ -5042,7 +5042,7 @@
       "coverage": 11,
       "metrics": {
         "pe": 24.290909,
-        "forward_pe": 14.850549,
+        "forward_pe": 14.885131,
         "pb": 1.533693,
         "roe": 0.07351,
         "margin": 0.15745,
@@ -5158,6 +5158,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "IonQ Is Up 38% in a Month After Cloudflare\u2019s CEO Called the Post-Quantum Switch \u201cUrgent.\u201d Take Profits, or Buy More?",
+              "url": "https://www.tikr.com/blog/ionq-is-up-38-in-a-month-after-cloudflares-ceo-called-the-post-quantum-switch-urgent-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-2fpccf8c",
+              "published_at": "2026-12-25T15:36:40+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
               "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-stock-rgti-still-leap-213931389.html",
               "published_at": "2026-12-24T21:39:31+00:00",
@@ -5175,13 +5182,6 @@
               "title": "Hold IonQ at $31: Niccolo de Masi\u2019s $2B Raise Sets the Bar \u2014 Wait for $28, Stop Under $24",
               "url": "https://247wallst.com/investing/2026/12/24/hold-ionq-at-31-niccolo-de-masis-2b-raise-sets-the-bar-wait-for-28-stop-under-24/",
               "published_at": "2026-12-24T17:31:04+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027?",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/24/cerebras-systems-vs-ionq-is-the-ai-or-quantum-computing-stock-the-better-buy-for-2027/",
-              "published_at": "2026-12-24T16:55:28+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -5314,7 +5314,7 @@
         "reasons": [
           "RSI(14): 55",
           "80.3% below one-year closing high",
-          "Forward/trailing P/E: -18.2",
+          "Forward/trailing P/E: -17.8",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
@@ -5338,7 +5338,7 @@
       "coverage": 8,
       "metrics": {
         "pe": null,
-        "forward_pe": -18.232054,
+        "forward_pe": -17.81002,
         "pb": 1.108377,
         "roe": -0.0679,
         "margin": 0.0,
@@ -5357,7 +5357,7 @@
         "reasons": [
           "RSI(14): 37",
           "85.3% below one-year closing high",
-          "Forward/trailing P/E: -4.1",
+          "Forward/trailing P/E: -4.2",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
@@ -5381,7 +5381,7 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": -4.1046343,
+        "forward_pe": -4.2350373,
         "pb": 0.6146045,
         "roe": -0.17122999,
         "margin": 0.0,
@@ -5507,7 +5507,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 102.58491,
+        "pe": 98.85454,
         "forward_pe": 76.37416,
         "pb": 7.3962727,
         "roe": 0.07949,
@@ -5629,7 +5629,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 11.968696,
+        "pe": 11.92721,
         "forward_pe": 14.093968,
         "pb": 4.0556307,
         "roe": 0.44491002,
@@ -5692,7 +5692,7 @@
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "close": 2701.396728515625,
+      "close": 2701.39990234375,
       "peak": 3068.419921875,
       "drawdown_pct": -11.96,
       "levels": {
@@ -5759,7 +5759,7 @@
       "max_drawdown_pct": -11.61,
       "pullback_pct": 4.96,
       "trend_pct": 0.24,
-      "risk_adjusted": 0.5415464190630234,
+      "risk_adjusted": 0.541546811739123,
       "score": 68,
       "coverage": 5,
       "entry_score": 53,
@@ -5768,16 +5768,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5799,7 +5799,7 @@
       "max_drawdown_pct": -11.3,
       "pullback_pct": 5.09,
       "trend_pct": 0.28,
-      "risk_adjusted": 0.5412537507247475,
+      "risk_adjusted": 0.541253959361876,
       "score": 69,
       "coverage": 5,
       "entry_score": 54,
@@ -5808,16 +5808,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5839,7 +5839,7 @@
       "max_drawdown_pct": -11.62,
       "pullback_pct": 4.99,
       "trend_pct": 0.22,
-      "risk_adjusted": 0.530516366493307,
+      "risk_adjusted": 0.5305162868527298,
       "score": 18,
       "coverage": 5,
       "entry_score": 28,
@@ -5848,16 +5848,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5879,7 +5879,7 @@
       "max_drawdown_pct": -7.85,
       "pullback_pct": 2.45,
       "trend_pct": 0.64,
-      "risk_adjusted": 1.0928628971985315,
+      "risk_adjusted": 1.092862203105338,
       "score": 80,
       "coverage": 5,
       "entry_score": 55,
@@ -5888,16 +5888,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5919,7 +5919,7 @@
       "max_drawdown_pct": -11.47,
       "pullback_pct": 5.37,
       "trend_pct": 0.19,
-      "risk_adjusted": 0.5304349424632983,
+      "risk_adjusted": 0.5304348564413776,
       "score": 22,
       "coverage": 5,
       "entry_score": 30,
@@ -5928,16 +5928,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5959,7 +5959,7 @@
       "max_drawdown_pct": -11.39,
       "pullback_pct": 5.28,
       "trend_pct": 0.27,
-      "risk_adjusted": 0.5343003381860129,
+      "risk_adjusted": 0.5342998586870747,
       "score": 50,
       "coverage": 5,
       "entry_score": 44,
@@ -5968,16 +5968,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5999,7 +5999,7 @@
       "max_drawdown_pct": -11.61,
       "pullback_pct": 5.07,
       "trend_pct": 0.16,
-      "risk_adjusted": 0.5348415519924743,
+      "risk_adjusted": 0.5348430745004022,
       "score": 43,
       "coverage": 5,
       "entry_score": 40,
@@ -6008,16 +6008,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6039,7 +6039,7 @@
       "max_drawdown_pct": -19.67,
       "pullback_pct": 10.35,
       "trend_pct": 1.19,
-      "risk_adjusted": 0.4038694139093491,
+      "risk_adjusted": 0.40386884545435203,
       "score": 68,
       "coverage": 5,
       "entry_score": 66,
@@ -6086,7 +6086,7 @@
       "max_drawdown_pct": -19.9,
       "pullback_pct": 10.38,
       "trend_pct": 1.19,
-      "risk_adjusted": 0.39602776666386247,
+      "risk_adjusted": 0.3960270417619522,
       "score": 50,
       "coverage": 5,
       "entry_score": 56,
@@ -6133,7 +6133,7 @@
       "max_drawdown_pct": -18.3,
       "pullback_pct": 9.78,
       "trend_pct": 0.68,
-      "risk_adjusted": 0.08000953219372678,
+      "risk_adjusted": 0.08000956309106506,
       "score": 51,
       "coverage": 5,
       "entry_score": 55,
@@ -6180,7 +6180,7 @@
       "max_drawdown_pct": -17.33,
       "pullback_pct": 8.58,
       "trend_pct": 0.91,
-      "risk_adjusted": 0.1184826246322838,
+      "risk_adjusted": 0.11848204791666624,
       "score": 70,
       "coverage": 5,
       "entry_score": 62,
@@ -6227,7 +6227,7 @@
       "max_drawdown_pct": -21.26,
       "pullback_pct": 11.6,
       "trend_pct": 0.56,
-      "risk_adjusted": -0.1951741639822147,
+      "risk_adjusted": -0.1951741757782499,
       "score": 8,
       "coverage": 5,
       "entry_score": 36,
@@ -6274,7 +6274,7 @@
       "max_drawdown_pct": -19.25,
       "pullback_pct": 10.18,
       "trend_pct": 0.94,
-      "risk_adjusted": 0.10531076691300396,
+      "risk_adjusted": 0.10531033244421685,
       "score": 53,
       "coverage": 5,
       "entry_score": 57,
@@ -6321,7 +6321,7 @@
       "max_drawdown_pct": -8.01,
       "pullback_pct": 3.31,
       "trend_pct": -0.01,
-      "risk_adjusted": 1.5471887137381113,
+      "risk_adjusted": 1.5471908556666485,
       "score": 81,
       "coverage": 5,
       "entry_score": 56,
@@ -6330,16 +6330,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6361,7 +6361,7 @@
       "max_drawdown_pct": -8.09,
       "pullback_pct": 3.82,
       "trend_pct": 0.03,
-      "risk_adjusted": 1.2338239594346205,
+      "risk_adjusted": 1.2338233009647266,
       "score": 62,
       "coverage": 5,
       "entry_score": 47,
@@ -6370,16 +6370,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6410,16 +6410,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6441,7 +6441,7 @@
       "max_drawdown_pct": -8.45,
       "pullback_pct": 3.46,
       "trend_pct": 0.06,
-      "risk_adjusted": 1.800434523190687,
+      "risk_adjusted": 1.8004368700833542,
       "score": 76,
       "coverage": 5,
       "entry_score": 54,
@@ -6450,16 +6450,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6481,7 +6481,7 @@
       "max_drawdown_pct": -15.01,
       "pullback_pct": 12.23,
       "trend_pct": -3.69,
-      "risk_adjusted": 0.5931950183632939,
+      "risk_adjusted": 0.5931949577210778,
       "score": 0,
       "coverage": 5,
       "entry_score": 23,
@@ -6490,16 +6490,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6521,7 +6521,7 @@
       "max_drawdown_pct": -8.03,
       "pullback_pct": 3.84,
       "trend_pct": -0.49,
-      "risk_adjusted": 2.392715891594567,
+      "risk_adjusted": 2.392715383678628,
       "score": 62,
       "coverage": 5,
       "entry_score": 46,
@@ -6530,16 +6530,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6561,7 +6561,7 @@
       "max_drawdown_pct": -8.14,
       "pullback_pct": 3.48,
       "trend_pct": 0.53,
-      "risk_adjusted": 1.1261068747131806,
+      "risk_adjusted": 1.1261072421776175,
       "score": 40,
       "coverage": 5,
       "entry_score": 36,
@@ -6570,16 +6570,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6601,7 +6601,7 @@
       "max_drawdown_pct": -7.93,
       "pullback_pct": 3.77,
       "trend_pct": -0.2,
-      "risk_adjusted": 1.4074207616184347,
+      "risk_adjusted": 1.4074200125380767,
       "score": 56,
       "coverage": 5,
       "entry_score": 44,
@@ -6610,16 +6610,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6641,7 +6641,7 @@
       "max_drawdown_pct": -7.91,
       "pullback_pct": 2.99,
       "trend_pct": 0.42,
-      "risk_adjusted": 1.016956333373483,
+      "risk_adjusted": 1.0169557203943107,
       "score": 34,
       "coverage": 5,
       "entry_score": 32,
@@ -6650,16 +6650,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6681,7 +6681,7 @@
       "max_drawdown_pct": -6.41,
       "pullback_pct": 2.22,
       "trend_pct": 0.36,
-      "risk_adjusted": 2.3181022358615073,
+      "risk_adjusted": 2.318102393971445,
       "score": 64,
       "coverage": 5,
       "entry_score": 46,
@@ -6690,16 +6690,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6721,7 +6721,7 @@
       "max_drawdown_pct": -7.67,
       "pullback_pct": 3.31,
       "trend_pct": -0.39,
-      "risk_adjusted": 1.3720517906969585,
+      "risk_adjusted": 1.372050629530895,
       "score": 45,
       "coverage": 5,
       "entry_score": 36,
@@ -6730,16 +6730,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6761,7 +6761,7 @@
       "max_drawdown_pct": -6.93,
       "pullback_pct": 4.71,
       "trend_pct": 0.69,
-      "risk_adjusted": 0.6286493934106923,
+      "risk_adjusted": 0.6286473013007794,
       "score": 70,
       "coverage": 5,
       "entry_score": 54,
@@ -6770,16 +6770,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6801,7 +6801,7 @@
       "max_drawdown_pct": -16.24,
       "pullback_pct": 9.58,
       "trend_pct": 0.03,
-      "risk_adjusted": 0.2909107642071216,
+      "risk_adjusted": 0.2909103139792565,
       "score": 38,
       "coverage": 5,
       "entry_score": 46,
@@ -6810,16 +6810,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6841,7 +6841,7 @@
       "max_drawdown_pct": -9.85,
       "pullback_pct": 6.05,
       "trend_pct": -0.26,
-      "risk_adjusted": 0.5635259839626527,
+      "risk_adjusted": 0.5635251098605407,
       "score": 47,
       "coverage": 5,
       "entry_score": 43,
@@ -6850,16 +6850,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6881,7 +6881,7 @@
       "max_drawdown_pct": -13.98,
       "pullback_pct": 8.86,
       "trend_pct": -1.16,
-      "risk_adjusted": 0.5382477058216663,
+      "risk_adjusted": 0.5382481141086376,
       "score": 42,
       "coverage": 5,
       "entry_score": 44,
@@ -6890,16 +6890,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6921,7 +6921,7 @@
       "max_drawdown_pct": -9.08,
       "pullback_pct": 5.24,
       "trend_pct": -0.61,
-      "risk_adjusted": 0.848333998164307,
+      "risk_adjusted": 0.8483354429088802,
       "score": 72,
       "coverage": 5,
       "entry_score": 53,
@@ -6930,16 +6930,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6961,7 +6961,7 @@
       "max_drawdown_pct": -10.36,
       "pullback_pct": 6.78,
       "trend_pct": -1.44,
-      "risk_adjusted": 0.46813953679462494,
+      "risk_adjusted": 0.4681389074313093,
       "score": 32,
       "coverage": 5,
       "entry_score": 34,
@@ -6970,16 +6970,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7001,7 +7001,7 @@
       "max_drawdown_pct": -26.23,
       "pullback_pct": 17.05,
       "trend_pct": -0.89,
-      "risk_adjusted": 0.4673693034182804,
+      "risk_adjusted": 0.46736933203448433,
       "score": 34,
       "coverage": 5,
       "entry_score": 52,
@@ -7041,7 +7041,7 @@
       "max_drawdown_pct": -18.65,
       "pullback_pct": 11.34,
       "trend_pct": -2.11,
-      "risk_adjusted": 1.8147582925379846,
+      "risk_adjusted": 1.8147590219432757,
       "score": 50,
       "coverage": 5,
       "entry_score": 50,
@@ -7095,7 +7095,7 @@
       "max_drawdown_pct": -14.79,
       "pullback_pct": 5.24,
       "trend_pct": -0.24,
-      "risk_adjusted": 0.1435771370223092,
+      "risk_adjusted": 0.14357760306134884,
       "score": 45,
       "coverage": 5,
       "entry_score": 41,
@@ -7120,7 +7120,7 @@
       "max_drawdown_pct": -10.47,
       "pullback_pct": 4.31,
       "trend_pct": -0.3,
-      "risk_adjusted": 1.0623545457441328,
+      "risk_adjusted": 1.0623546288413206,
       "score": 64,
       "coverage": 5,
       "entry_score": 48,
@@ -7199,7 +7199,7 @@
       "max_drawdown_pct": -14.98,
       "pullback_pct": 4.42,
       "trend_pct": 1.53,
-      "risk_adjusted": -0.10126287184230606,
+      "risk_adjusted": -0.10126258239507939,
       "score": 32,
       "coverage": 5,
       "entry_score": 37,
@@ -7239,7 +7239,7 @@
       "max_drawdown_pct": -9.69,
       "pullback_pct": 3.96,
       "trend_pct": -0.97,
-      "risk_adjusted": 1.0751278483557833,
+      "risk_adjusted": 1.075127261656753,
       "score": 66,
       "coverage": 5,
       "entry_score": 47,
@@ -7278,13 +7278,6 @@
             "published_at": "2026-12-21T18:43:32+00:00",
             "risk": false,
             "sentiment": "neutral"
-          },
-          {
-            "title": "Atmos Energy Stock: Is ATO Underperforming the Utilities Sector?",
-            "url": "https://www.barchart.com/story/news/9351263/atmos-energy-stock-is-ato-underperforming-the-utilities-sector",
-            "published_at": "2026-12-18T15:56:11+00:00",
-            "risk": false,
-            "sentiment": "neutral"
           }
         ],
         "sentiment": "neutral",
@@ -7304,7 +7297,7 @@
       "max_drawdown_pct": -12.38,
       "pullback_pct": 7.74,
       "trend_pct": -2.62,
-      "risk_adjusted": 0.5585689948413538,
+      "risk_adjusted": 0.5585690287073711,
       "score": 44,
       "coverage": 5,
       "entry_score": 39,
@@ -7337,7 +7330,7 @@
       "max_drawdown_pct": -11.08,
       "pullback_pct": 1.83,
       "trend_pct": 3.63,
-      "risk_adjusted": 1.0362598245461447,
+      "risk_adjusted": 1.0362597475084558,
       "score": 76,
       "coverage": 5,
       "entry_score": 60,
@@ -7370,7 +7363,7 @@
       "max_drawdown_pct": -16.05,
       "pullback_pct": 1.71,
       "trend_pct": 9.46,
-      "risk_adjusted": 0.06358365877062294,
+      "risk_adjusted": 0.06358365708180673,
       "score": 44,
       "coverage": 5,
       "entry_score": 47,
@@ -7420,7 +7413,7 @@
       "max_drawdown_pct": -43.44,
       "pullback_pct": 35.07,
       "trend_pct": -3.23,
-      "risk_adjusted": 0.7054817231689587,
+      "risk_adjusted": 0.7054816340111703,
       "score": 60,
       "coverage": 5,
       "entry_score": 60,
@@ -7445,7 +7438,7 @@
       "max_drawdown_pct": -34.29,
       "pullback_pct": 23.4,
       "trend_pct": 2.07,
-      "risk_adjusted": -0.4229029801270817,
+      "risk_adjusted": -0.4229032856013744,
       "score": 38,
       "coverage": 5,
       "entry_score": 62,
@@ -7586,7 +7579,7 @@
       "max_drawdown_pct": -14.58,
       "pullback_pct": 11.21,
       "trend_pct": -2.63,
-      "risk_adjusted": 0.347596630220966,
+      "risk_adjusted": 0.3475965360173079,
       "score": 54,
       "coverage": 5,
       "entry_score": 51,
@@ -7595,16 +7588,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7626,7 +7619,7 @@
       "max_drawdown_pct": -13.57,
       "pullback_pct": 9.89,
       "trend_pct": -1.87,
-      "risk_adjusted": 0.36397361960617997,
+      "risk_adjusted": 0.3639735593815715,
       "score": 74,
       "coverage": 5,
       "entry_score": 60,
@@ -7635,16 +7628,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7675,16 +7668,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7706,7 +7699,7 @@
       "max_drawdown_pct": -14.56,
       "pullback_pct": 10.15,
       "trend_pct": -1.77,
-      "risk_adjusted": 0.3572987482251119,
+      "risk_adjusted": 0.3572993120005693,
       "score": 60,
       "coverage": 5,
       "entry_score": 54,
@@ -7715,16 +7708,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7755,16 +7748,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7786,7 +7779,7 @@
       "max_drawdown_pct": -24.39,
       "pullback_pct": 19.8,
       "trend_pct": -3.97,
-      "risk_adjusted": 0.2381633977332704,
+      "risk_adjusted": 0.23816340068816405,
       "score": 11,
       "coverage": 5,
       "entry_score": 33,
@@ -7795,16 +7788,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-            "published_at": "2026-12-24T23:48:01+00:00",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+            "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+            "published_at": "2026-12-25T18:32:33+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
-            "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-            "published_at": "2026-12-24T14:15:11+00:00",
+            "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+            "published_at": "2026-12-24T23:48:01+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7826,7 +7819,7 @@
       "max_drawdown_pct": -0.01,
       "pullback_pct": 0.36,
       "trend_pct": -0.17,
-      "risk_adjusted": 7.558991040647678,
+      "risk_adjusted": 7.5589582938248245,
       "score": 75,
       "coverage": 5,
       "entry_score": null,
@@ -7851,7 +7844,7 @@
       "max_drawdown_pct": -0.01,
       "pullback_pct": 0.41,
       "trend_pct": -0.22,
-      "risk_adjusted": 7.3847686007253,
+      "risk_adjusted": 7.384786566581836,
       "score": 66,
       "coverage": 5,
       "entry_score": null,
@@ -7876,7 +7869,7 @@
       "max_drawdown_pct": -0.91,
       "pullback_pct": 2.46,
       "trend_pct": -0.3,
-      "risk_adjusted": 1.1076724704494751,
+      "risk_adjusted": 1.107653805390677,
       "score": 52,
       "coverage": 5,
       "entry_score": null,
@@ -7901,7 +7894,7 @@
       "max_drawdown_pct": -6.81,
       "pullback_pct": 7.41,
       "trend_pct": -0.38,
-      "risk_adjusted": -0.36826267102731414,
+      "risk_adjusted": -0.36826249157102386,
       "score": 28,
       "coverage": 5,
       "entry_score": null,
@@ -7926,7 +7919,7 @@
       "max_drawdown_pct": -12.47,
       "pullback_pct": 12.28,
       "trend_pct": -1.48,
-      "risk_adjusted": -0.5160541182879156,
+      "risk_adjusted": -0.5160537845706682,
       "score": 24,
       "coverage": 5,
       "entry_score": null,
@@ -7951,7 +7944,7 @@
       "max_drawdown_pct": -4.49,
       "pullback_pct": 5.87,
       "trend_pct": -0.46,
-      "risk_adjusted": -0.23271482519216372,
+      "risk_adjusted": -0.2327207412390447,
       "score": 52,
       "coverage": 5,
       "entry_score": null,
@@ -7976,7 +7969,7 @@
       "max_drawdown_pct": -4.63,
       "pullback_pct": 5.93,
       "trend_pct": -0.45,
-      "risk_adjusted": -0.14506802428395288,
+      "risk_adjusted": -0.1450637992237641,
       "score": 54,
       "coverage": 5,
       "entry_score": null,
@@ -8001,7 +7994,7 @@
       "max_drawdown_pct": -4.56,
       "pullback_pct": 5.89,
       "trend_pct": -0.37,
-      "risk_adjusted": -0.2976148122092631,
+      "risk_adjusted": -0.2976135236231732,
       "score": 49,
       "coverage": 5,
       "entry_score": null,
@@ -8026,7 +8019,7 @@
       "max_drawdown_pct": -3.95,
       "pullback_pct": 6.94,
       "trend_pct": -1.07,
-      "risk_adjusted": -0.3496263315661036,
+      "risk_adjusted": -0.3496251191271543,
       "score": 50,
       "coverage": 5,
       "entry_score": null,
@@ -8051,7 +8044,7 @@
       "max_drawdown_pct": -6.01,
       "pullback_pct": 7.77,
       "trend_pct": -0.54,
-      "risk_adjusted": -0.408184516057637,
+      "risk_adjusted": -0.4081837123817392,
       "score": 38,
       "coverage": 5,
       "entry_score": null,
@@ -8076,7 +8069,7 @@
       "max_drawdown_pct": -3.04,
       "pullback_pct": 5.93,
       "trend_pct": -0.43,
-      "risk_adjusted": 0.14827951967544095,
+      "risk_adjusted": 0.14827908339759727,
       "score": 63,
       "coverage": 5,
       "entry_score": null,
