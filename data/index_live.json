@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-30T01:40:40.352565+00:00",
+  "updated_at": "2026-12-30T20:10:07.870803+00:00",
   "source": "Yahoo Finance via yfinance; unofficial, delayed quotes",
   "indices": [
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "price": 7393.3799,
-      "as_of": "2026-12-29T20:55:00+00:00",
-      "session_date": "2026-12-29"
+      "price": 7306.3901,
+      "as_of": "2026-12-30T20:10:00+00:00",
+      "session_date": "2026-12-30"
     },
     {
       "name": "Nasdaq Composite",
       "ticker": "^IXIC",
-      "price": 24935.9473,
-      "as_of": "2026-12-29T20:55:00+00:00",
-      "session_date": "2026-12-29"
+      "price": 24606.1445,
+      "as_of": "2026-12-30T20:10:00+00:00",
+      "session_date": "2026-12-30"
     },
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
-      "price": 50454.4102,
-      "as_of": "2026-12-29T20:55:00+00:00",
-      "session_date": "2026-12-29"
+      "price": 49874.0508,
+      "as_of": "2026-12-30T20:10:00+00:00",
+      "session_date": "2026-12-30"
     },
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "price": 2686.1091,
-      "as_of": "2026-12-29T20:55:00+00:00",
-      "session_date": "2026-12-29"
+      "price": 2638.8823,
+      "as_of": "2026-12-30T19:55:00+00:00",
+      "session_date": "2026-12-30"
     },
     {
       "name": "RSP (Equal Weight S&P 500)",
       "ticker": "RSP",
-      "price": 217.39,
-      "as_of": "2026-12-29T20:55:00+00:00",
-      "session_date": "2026-12-29"
+      "price": 214.875,
+      "as_of": "2026-12-30T20:10:00+00:00",
+      "session_date": "2026-12-30"
     },
     {
       "name": "VTI (Total US Market)",
       "ticker": "VTI",
-      "price": 362.76,
-      "as_of": "2026-12-29T20:55:00+00:00",
-      "session_date": "2026-12-29"
+      "price": 358.45,
+      "as_of": "2026-12-30T20:10:00+00:00",
+      "session_date": "2026-12-30"
     }
   ]
 }
