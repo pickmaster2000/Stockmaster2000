@@ -1,0 +1,4143 @@
+{
+  "etfs": [
+    {
+      "ticker": "VOO",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 62,
+      "qualified": false
+    },
+    {
+      "ticker": "VTI",
+      "as_of": "2026-12-30",
+      "entry_score": 55,
+      "score": 72,
+      "qualified": false
+    },
+    {
+      "ticker": "SPY",
+      "as_of": "2026-12-30",
+      "entry_score": 25,
+      "score": 13,
+      "qualified": false
+    },
+    {
+      "ticker": "RSP",
+      "as_of": "2026-12-30",
+      "entry_score": 54,
+      "score": 80,
+      "qualified": false
+    },
+    {
+      "ticker": "ITOT",
+      "as_of": "2026-12-30",
+      "entry_score": 38,
+      "score": 38,
+      "qualified": false
+    },
+    {
+      "ticker": "SCHB",
+      "as_of": "2026-12-30",
+      "entry_score": 46,
+      "score": 53,
+      "qualified": false
+    },
+    {
+      "ticker": "IVV",
+      "as_of": "2026-12-30",
+      "entry_score": 35,
+      "score": 33,
+      "qualified": false
+    },
+    {
+      "ticker": "QQQM",
+      "as_of": "2026-12-30",
+      "entry_score": 65,
+      "score": 68,
+      "qualified": false
+    },
+    {
+      "ticker": "QQQ",
+      "as_of": "2026-12-30",
+      "entry_score": 56,
+      "score": 50,
+      "qualified": false
+    },
+    {
+      "ticker": "VUG",
+      "as_of": "2026-12-30",
+      "entry_score": 54,
+      "score": 51,
+      "qualified": false
+    },
+    {
+      "ticker": "SCHG",
+      "as_of": "2026-12-30",
+      "entry_score": 62,
+      "score": 70,
+      "qualified": false
+    },
+    {
+      "ticker": "IWF",
+      "as_of": "2026-12-30",
+      "entry_score": 36,
+      "score": 8,
+      "qualified": false
+    },
+    {
+      "ticker": "MGK",
+      "as_of": "2026-12-30",
+      "entry_score": 57,
+      "score": 53,
+      "qualified": false
+    },
+    {
+      "ticker": "VTV",
+      "as_of": "2026-12-30",
+      "entry_score": 55,
+      "score": 81,
+      "qualified": false
+    },
+    {
+      "ticker": "SCHV",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 68,
+      "qualified": false
+    },
+    {
+      "ticker": "VBR",
+      "as_of": "2026-12-30",
+      "entry_score": 31,
+      "score": 30,
+      "qualified": false
+    },
+    {
+      "ticker": "IWD",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 71,
+      "qualified": false
+    },
+    {
+      "ticker": "IWN",
+      "as_of": "2026-12-30",
+      "entry_score": 23,
+      "score": 0,
+      "qualified": false
+    },
+    {
+      "ticker": "SCHD",
+      "as_of": "2026-12-30",
+      "entry_score": 45,
+      "score": 62,
+      "qualified": false
+    },
+    {
+      "ticker": "VYM",
+      "as_of": "2026-12-30",
+      "entry_score": 36,
+      "score": 40,
+      "qualified": false
+    },
+    {
+      "ticker": "DGRO",
+      "as_of": "2026-12-30",
+      "entry_score": 43,
+      "score": 56,
+      "qualified": false
+    },
+    {
+      "ticker": "VIG",
+      "as_of": "2026-12-30",
+      "entry_score": 32,
+      "score": 34,
+      "qualified": false
+    },
+    {
+      "ticker": "HDV",
+      "as_of": "2026-12-30",
+      "entry_score": 45,
+      "score": 64,
+      "qualified": false
+    },
+    {
+      "ticker": "SDY",
+      "as_of": "2026-12-30",
+      "entry_score": 36,
+      "score": 45,
+      "qualified": false
+    },
+    {
+      "ticker": "JEPI",
+      "as_of": "2026-12-30",
+      "entry_score": 57,
+      "score": 76,
+      "qualified": false
+    },
+    {
+      "ticker": "JEPQ",
+      "as_of": "2026-12-30",
+      "entry_score": 45,
+      "score": 34,
+      "qualified": false
+    },
+    {
+      "ticker": "SPYI",
+      "as_of": "2026-12-30",
+      "entry_score": 41,
+      "score": 42,
+      "qualified": false
+    },
+    {
+      "ticker": "QYLD",
+      "as_of": "2026-12-30",
+      "entry_score": 48,
+      "score": 52,
+      "qualified": false
+    },
+    {
+      "ticker": "XYLD",
+      "as_of": "2026-12-30",
+      "entry_score": 48,
+      "score": 64,
+      "qualified": false
+    },
+    {
+      "ticker": "DIVO",
+      "as_of": "2026-12-30",
+      "entry_score": 34,
+      "score": 32,
+      "qualified": false
+    },
+    {
+      "ticker": "XLK",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 32,
+      "qualified": false
+    },
+    {
+      "ticker": "XLE",
+      "as_of": "2026-12-30",
+      "entry_score": 56,
+      "score": 58,
+      "qualified": false
+    },
+    {
+      "ticker": "XLF",
+      "as_of": "2026-12-30",
+      "entry_score": 38,
+      "score": 42,
+      "qualified": false
+    },
+    {
+      "ticker": "XLV",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 68,
+      "qualified": false
+    },
+    {
+      "ticker": "XLI",
+      "as_of": "2026-12-30",
+      "entry_score": 54,
+      "score": 48,
+      "qualified": false
+    },
+    {
+      "ticker": "XLY",
+      "as_of": "2026-12-30",
+      "entry_score": 38,
+      "score": 36,
+      "qualified": false
+    },
+    {
+      "ticker": "XLP",
+      "as_of": "2026-12-30",
+      "entry_score": 43,
+      "score": 60,
+      "qualified": false
+    },
+    {
+      "ticker": "XLU",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 47,
+      "qualified": false
+    },
+    {
+      "ticker": "XLB",
+      "as_of": "2026-12-30",
+      "entry_score": 38,
+      "score": 44,
+      "qualified": false
+    },
+    {
+      "ticker": "XLRE",
+      "as_of": "2026-12-30",
+      "entry_score": 57,
+      "score": 76,
+      "qualified": false
+    },
+    {
+      "ticker": "XLC",
+      "as_of": "2026-12-30",
+      "entry_score": 50,
+      "score": 40,
+      "qualified": false
+    },
+    {
+      "ticker": "SMH",
+      "as_of": "2026-12-30",
+      "entry_score": 44,
+      "score": 39,
+      "qualified": false
+    },
+    {
+      "ticker": "SOXX",
+      "as_of": "2026-12-30",
+      "entry_score": 56,
+      "score": 60,
+      "qualified": false
+    },
+    {
+      "ticker": "BOTZ",
+      "as_of": "2026-12-30",
+      "entry_score": 57,
+      "score": 42,
+      "qualified": false
+    },
+    {
+      "ticker": "ROBO",
+      "as_of": "2026-12-30",
+      "entry_score": 61,
+      "score": 48,
+      "qualified": false
+    },
+    {
+      "ticker": "AIQ",
+      "as_of": "2026-12-30",
+      "entry_score": 58,
+      "score": 61,
+      "qualified": false
+    },
+    {
+      "ticker": "VXUS",
+      "as_of": "2026-12-30",
+      "entry_score": 51,
+      "score": 54,
+      "qualified": false
+    },
+    {
+      "ticker": "VEA",
+      "as_of": "2026-12-30",
+      "entry_score": 56,
+      "score": 67,
+      "qualified": false
+    },
+    {
+      "ticker": "VWO",
+      "as_of": "2026-12-30",
+      "entry_score": 34,
+      "score": 17,
+      "qualified": false
+    },
+    {
+      "ticker": "IXUS",
+      "as_of": "2026-12-30",
+      "entry_score": 57,
+      "score": 67,
+      "qualified": false
+    },
+    {
+      "ticker": "EFA",
+      "as_of": "2026-12-30",
+      "entry_score": 63,
+      "score": 84,
+      "qualified": false
+    },
+    {
+      "ticker": "EEM",
+      "as_of": "2026-12-30",
+      "entry_score": 32,
+      "score": 11,
+      "qualified": false
+    },
+    {
+      "ticker": "SGOV",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 75,
+      "qualified": false
+    },
+    {
+      "ticker": "BIL",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 66,
+      "qualified": false
+    },
+    {
+      "ticker": "SHY",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 52,
+      "qualified": false
+    },
+    {
+      "ticker": "IEF",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 28,
+      "qualified": false
+    },
+    {
+      "ticker": "TLT",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 24,
+      "qualified": false
+    },
+    {
+      "ticker": "BND",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 52,
+      "qualified": false
+    },
+    {
+      "ticker": "AGG",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 54,
+      "qualified": false
+    },
+    {
+      "ticker": "VGIT",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 49,
+      "qualified": false
+    },
+    {
+      "ticker": "TIP",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 50,
+      "qualified": false
+    },
+    {
+      "ticker": "LQD",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 38,
+      "qualified": false
+    },
+    {
+      "ticker": "HYG",
+      "as_of": "2026-12-30",
+      "entry_score": null,
+      "score": 63,
+      "qualified": false
+    }
+  ],
+  "etf_data_version": 2,
+  "snapshot_date": "2026-12-30",
+  "updated_at": "2026-12-31T03:50:54.785455+00:00",
+  "source": "Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)",
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "as_of": "2026-12-30",
+      "price": 339.9800109863281,
+      "scores": {
+        "value": 50,
+        "growth": 56,
+        "income": 30,
+        "speculative": 36
+      },
+      "opportunity": {
+        "score": 32,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 38",
+          "5.2% below one-year closing high",
+          "Forward/trailing P/E: 32.2",
+          "Below 50-day average"
+        ],
+        "rsi": 38.1,
+        "drawdown_pct": -5.18
+      },
+      "risk_score": 11,
+      "coverage": 12
+    },
+    {
+      "ticker": "MSFT",
+      "as_of": "2026-12-30",
+      "price": 462.1700134277344,
+      "scores": {
+        "value": 75,
+        "growth": 74,
+        "income": 30,
+        "speculative": 44
+      },
+      "opportunity": {
+        "score": 68,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 53",
+          "16.7% below one-year closing high",
+          "Forward/trailing P/E: 19.1",
+          "Below 50-day average"
+        ],
+        "rsi": 52.5,
+        "drawdown_pct": -16.69
+      },
+      "risk_score": 4,
+      "coverage": 12
+    },
+    {
+      "ticker": "NVDA",
+      "as_of": "2026-12-30",
+      "price": 136.6699981689453,
+      "scores": {
+        "value": 79,
+        "growth": 100,
+        "income": 30,
+        "speculative": 80
+      },
+      "opportunity": {
+        "score": 88,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 53",
+          "42.8% below one-year closing high",
+          "Forward/trailing P/E: 8.2",
+          "Below 50-day average"
+        ],
+        "rsi": 53.3,
+        "drawdown_pct": -42.78,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+              "url": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/",
+              "published_at": "2026-12-31T03:20:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+              "url": "https://www.fool.com/investing/2026/12/30/is-visa-stock-a-buy-sell-or-hold-within-5-of-its-52-week-high/",
+              "published_at": "2026-12-31T03:20:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+              "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
+              "published_at": "2026-12-31T02:33:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+              "url": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
+              "published_at": "2026-12-31T01:46:28+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 2,
+      "coverage": 12
+    },
+    {
+      "ticker": "AMZN",
+      "as_of": "2026-12-30",
+      "price": 271.8399963378906,
+      "scores": {
+        "value": 66,
+        "growth": 41,
+        "income": 0,
+        "speculative": 32
+      },
+      "opportunity": {
+        "score": 60,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 68",
+          "4.3% below one-year closing high",
+          "Forward/trailing P/E: 24.9",
+          "Above 50-day average"
+        ],
+        "rsi": 67.7,
+        "drawdown_pct": -4.29
+      },
+      "risk_score": 11,
+      "coverage": 12
+    },
+    {
+      "ticker": "GOOGL",
+      "as_of": "2026-12-30",
+      "price": 282.04998779296875,
+      "scores": {
+        "value": 80,
+        "growth": 55,
+        "income": 30,
+        "speculative": 34
+      },
+      "opportunity": {
+        "score": 75,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 50",
+          "29.8% below one-year closing high",
+          "Forward/trailing P/E: 18.2",
+          "Below 50-day average"
+        ],
+        "rsi": 49.6,
+        "drawdown_pct": -29.81
+      },
+      "risk_score": 3,
+      "coverage": 12
+    },
+    {
+      "ticker": "META",
+      "as_of": "2026-12-30",
+      "price": 705.1900024414062,
+      "scores": {
+        "value": 75,
+        "growth": 91,
+        "income": 30,
+        "speculative": 59
+      },
+      "opportunity": {
+        "score": 77,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 65",
+          "9.2% below one-year closing high",
+          "Forward/trailing P/E: 19.8",
+          "Above 50-day average"
+        ],
+        "rsi": 64.9,
+        "drawdown_pct": -9.24,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "CRWV Stock Heads For December Win \u2014 CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+              "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB",
+              "published_at": "2026-12-31T02:49:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Why AI hardware wins or loses before customers ever use it",
+              "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+              "published_at": "2026-12-31T02:03:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Americans Are Spending Billions on AI Subscriptions \u2014 But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+              "url": "https://finance.yahoo.com/technology/ai/articles/americans-spending-billions-ai-subscriptions-013004631.html",
+              "published_at": "2026-12-31T01:30:04+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
+              "url": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+              "published_at": "2026-12-31T00:31:46+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 6,
+      "coverage": 12
+    },
+    {
+      "ticker": "BRK-B",
+      "as_of": "2026-12-30",
+      "price": 591.3599853515625,
+      "scores": {
+        "value": 63,
+        "growth": 32,
+        "income": 0,
+        "speculative": 26
+      },
+      "opportunity": {
+        "score": 56,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 68",
+          "0.3% below one-year closing high",
+          "Forward/trailing P/E: 25.9",
+          "Above 50-day average"
+        ],
+        "rsi": 67.8,
+        "drawdown_pct": -0.27
+      },
+      "risk_score": 5,
+      "coverage": 12
+    },
+    {
+      "ticker": "AVGO",
+      "as_of": "2026-12-30",
+      "price": 393.69000244140625,
+      "scores": {
+        "value": 73,
+        "growth": 100,
+        "income": 30,
+        "speculative": 80
+      },
+      "opportunity": {
+        "score": 91,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 80",
+          "17.8% below one-year closing high",
+          "Forward/trailing P/E: 12.8",
+          "Above 50-day average"
+        ],
+        "rsi": 80.3,
+        "drawdown_pct": -17.82,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+              "url": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/",
+              "published_at": "2026-12-31T01:20:03+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "CGDV's Perfect Dip Record Says Less Than It Seems",
+              "url": "https://www.trefis.com/stock/cgdv/articles/639870/cgdv-etf-has-looked-like-this-before-what-happened-next/2026-12-30",
+              "published_at": "2026-12-31T01:09:19+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+              "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/",
+              "published_at": "2026-12-31T00:52:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
+              "url": "https://finance.yahoo.com/technology/ai/articles/oracle-could-borrow-15-7-220739716.html",
+              "published_at": "2026-12-30T22:07:39+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 7,
+      "coverage": 12
+    },
+    {
+      "ticker": "TSLA",
+      "as_of": "2026-12-30",
+      "price": 387.5400085449219,
+      "scores": {
+        "value": 14,
+        "growth": 10,
+        "income": 0,
+        "speculative": 15
+      },
+      "opportunity": {
+        "score": 41,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 78",
+          "14.2% below one-year closing high",
+          "Forward/trailing P/E: 179.4",
+          "Above 50-day average"
+        ],
+        "rsi": 77.8,
+        "drawdown_pct": -14.2
+      },
+      "risk_score": 12,
+      "coverage": 12
+    },
+    {
+      "ticker": "JPM",
+      "as_of": "2026-12-30",
+      "price": 308.2200012207031,
+      "scores": {
+        "value": 80,
+        "growth": 48,
+        "income": 56,
+        "speculative": 35
+      },
+      "opportunity": {
+        "score": 71,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 45",
+          "15.2% below one-year closing high",
+          "Forward/trailing P/E: 12.0",
+          "Below 50-day average"
+        ],
+        "rsi": 45.2,
+        "drawdown_pct": -15.18
+      },
+      "risk_score": 20,
+      "coverage": 10
+    },
+    {
+      "ticker": "V",
+      "as_of": "2026-12-30",
+      "price": 443.1099853515625,
+      "scores": {
+        "value": 58,
+        "growth": 62,
+        "income": 30,
+        "speculative": 39
+      },
+      "opportunity": {
+        "score": 51,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 53",
+          "1.0% below one-year closing high",
+          "Forward/trailing P/E: 25.8",
+          "Above 50-day average"
+        ],
+        "rsi": 53.0,
+        "drawdown_pct": -0.96
+      },
+      "risk_score": 8,
+      "coverage": 12
+    },
+    {
+      "ticker": "UNH",
+      "as_of": "2026-12-30",
+      "price": 349.5,
+      "scores": {
+        "value": 64,
+        "growth": 49,
+        "income": 62,
+        "speculative": 39
+      },
+      "opportunity": {
+        "score": 66,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 41",
+          "18.9% below one-year closing high",
+          "Forward/trailing P/E: 14.8",
+          "Below 50-day average"
+        ],
+        "rsi": 41.2,
+        "drawdown_pct": -18.89
+      },
+      "risk_score": 22,
+      "coverage": 12
+    },
+    {
+      "ticker": "XOM",
+      "as_of": "2026-12-30",
+      "price": 161.80999755859375,
+      "scores": {
+        "value": 73,
+        "growth": 86,
+        "income": 67,
+        "speculative": 60
+      },
+      "opportunity": {
+        "score": 71,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 48",
+          "13.0% below one-year closing high",
+          "Forward/trailing P/E: 13.3",
+          "Below 50-day average"
+        ],
+        "rsi": 47.8,
+        "drawdown_pct": -13.04
+      },
+      "risk_score": 10,
+      "coverage": 12
+    },
+    {
+      "ticker": "MA",
+      "as_of": "2026-12-30",
+      "price": 676.52001953125,
+      "scores": {
+        "value": 47,
+        "growth": 63,
+        "income": 30,
+        "speculative": 39
+      },
+      "opportunity": {
+        "score": 47,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 50",
+          "1.3% below one-year closing high",
+          "Forward/trailing P/E: 29.2",
+          "Above 50-day average"
+        ],
+        "rsi": 49.9,
+        "drawdown_pct": -1.31
+      },
+      "risk_score": 40,
+      "coverage": 12
+    },
+    {
+      "ticker": "COST",
+      "as_of": "2026-12-30",
+      "price": 1053.8299560546875,
+      "scores": {
+        "value": 30,
+        "growth": 53,
+        "income": 30,
+        "speculative": 35
+      },
+      "opportunity": {
+        "score": 32,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 40",
+          "4.6% below one-year closing high",
+          "Forward/trailing P/E: 42.0",
+          "Above 50-day average"
+        ],
+        "rsi": 40.3,
+        "drawdown_pct": -4.63
+      },
+      "risk_score": 15,
+      "coverage": 12
+    },
+    {
+      "ticker": "HD",
+      "as_of": "2026-12-30",
+      "price": 324.489990234375,
+      "scores": {
+        "value": 46,
+        "growth": 34,
+        "income": 52,
+        "speculative": 27
+      },
+      "opportunity": {
+        "score": 46,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 21",
+          "14.7% below one-year closing high",
+          "Forward/trailing P/E: 20.7",
+          "Below 50-day average"
+        ],
+        "rsi": 20.9,
+        "drawdown_pct": -14.66
+      },
+      "risk_score": 52,
+      "coverage": 12
+    },
+    {
+      "ticker": "PG",
+      "as_of": "2026-12-30",
+      "price": 173.85000610351562,
+      "scores": {
+        "value": 65,
+        "growth": 37,
+        "income": 57,
+        "speculative": 28
+      },
+      "opportunity": {
+        "score": 49,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 42",
+          "1.8% below one-year closing high",
+          "Forward/trailing P/E: 23.4",
+          "Above 50-day average"
+        ],
+        "rsi": 41.7,
+        "drawdown_pct": -1.82
+      },
+      "risk_score": 17,
+      "coverage": 12
+    },
+    {
+      "ticker": "JNJ",
+      "as_of": "2026-12-30",
+      "price": 257.92999267578125,
+      "scores": {
+        "value": 58,
+        "growth": 28,
+        "income": 50,
+        "speculative": 22
+      },
+      "opportunity": {
+        "score": 44,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 34",
+          "9.3% below one-year closing high",
+          "Forward/trailing P/E: 22.9",
+          "Below 50-day average"
+        ],
+        "rsi": 34.1,
+        "drawdown_pct": -9.29
+      },
+      "risk_score": 18,
+      "coverage": 12
+    },
+    {
+      "ticker": "ABBV",
+      "as_of": "2026-12-30",
+      "price": 291.989990234375,
+      "scores": {
+        "value": 69,
+        "growth": 66,
+        "income": 36,
+        "speculative": 49
+      },
+      "opportunity": {
+        "score": 59,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 51",
+          "2.8% below one-year closing high",
+          "Forward/trailing P/E: 18.0",
+          "Above 50-day average"
+        ],
+        "rsi": 50.7,
+        "drawdown_pct": -2.76
+      },
+      "risk_score": 35,
+      "coverage": 10
+    },
+    {
+      "ticker": "WMT",
+      "as_of": "2026-12-30",
+      "price": 123.30000305175781,
+      "scores": {
+        "value": 28,
+        "growth": 21,
+        "income": 30,
+        "speculative": 20
+      },
+      "opportunity": {
+        "score": 22,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 40",
+          "7.7% below one-year closing high",
+          "Forward/trailing P/E: 38.2",
+          "Below 50-day average"
+        ],
+        "rsi": 40.5,
+        "drawdown_pct": -7.72
+      },
+      "risk_score": 21,
+      "coverage": 12
+    },
+    {
+      "ticker": "NFLX",
+      "as_of": "2026-12-30",
+      "price": 62.279998779296875,
+      "scores": {
+        "value": 74,
+        "growth": 75,
+        "income": 0,
+        "speculative": 44
+      },
+      "opportunity": {
+        "score": 82,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 58",
+          "42.2% below one-year closing high",
+          "Forward/trailing P/E: 16.6",
+          "Above 50-day average"
+        ],
+        "rsi": 57.5,
+        "drawdown_pct": -42.22,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html",
+              "published_at": "2026-12-31T00:10:18+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "The Dealmaking 3: Top 3 Sports Tech Stories of 2026 \u2013 WHOOP, Genius Sports & MLB ABS",
+              "url": "https://finance.yahoo.com/media-advertising/articles/dealmaking-3-top-3-sports-222740618.html",
+              "published_at": "2026-12-30T22:27:40+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Netflix Stock Fell A Third, Its Business Did Not",
+              "url": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30",
+              "published_at": "2026-12-30T20:17:08+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-cut-2026-ad-190119149.html",
+              "published_at": "2026-12-30T19:01:19+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 8,
+      "coverage": 12
+    },
+    {
+      "ticker": "ORCL",
+      "as_of": "2026-12-30",
+      "price": 113.41999816894531,
+      "scores": {
+        "value": 80,
+        "growth": 64,
+        "income": 41,
+        "speculative": 42
+      },
+      "opportunity": {
+        "score": 87,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 68",
+          "54.0% below one-year closing high",
+          "Forward/trailing P/E: 10.4",
+          "Below 50-day average"
+        ],
+        "rsi": 68.1,
+        "drawdown_pct": -53.97,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "CRWV Stock Heads For December Win \u2014 CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+              "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB",
+              "published_at": "2026-12-31T02:49:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Why AI hardware wins or loses before customers ever use it",
+              "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it",
+              "published_at": "2026-12-31T02:03:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "CGDV's Perfect Dip Record Says Less Than It Seems",
+              "url": "https://www.trefis.com/stock/cgdv/articles/639870/cgdv-etf-has-looked-like-this-before-what-happened-next/2026-12-30",
+              "published_at": "2026-12-31T01:09:19+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+              "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/",
+              "published_at": "2026-12-31T00:52:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 32,
+      "coverage": 12
+    },
+    {
+      "ticker": "CRM",
+      "as_of": "2026-12-30",
+      "price": 152.9499969482422,
+      "scores": {
+        "value": 81,
+        "growth": 51,
+        "income": 58,
+        "speculative": 37
+      },
+      "opportunity": {
+        "score": 72,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 18",
+          "42.0% below one-year closing high",
+          "Forward/trailing P/E: 9.5",
+          "Below 50-day average"
+        ],
+        "rsi": 18.1,
+        "drawdown_pct": -41.97
+      },
+      "risk_score": 23,
+      "coverage": 12
+    },
+    {
+      "ticker": "AMD",
+      "as_of": "2026-12-30",
+      "price": 473.04998779296875,
+      "scores": {
+        "value": 43,
+        "growth": 90,
+        "income": 0,
+        "speculative": 68
+      },
+      "opportunity": {
+        "score": 74,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 58",
+          "27.2% below one-year closing high",
+          "Forward/trailing P/E: 26.8",
+          "Below 50-day average"
+        ],
+        "rsi": 57.7,
+        "drawdown_pct": -27.16
+      },
+      "risk_score": 5,
+      "coverage": 12
+    },
+    {
+      "ticker": "ADBE",
+      "as_of": "2026-12-30",
+      "price": 201.7899932861328,
+      "scores": {
+        "value": 88,
+        "growth": 52,
+        "income": 0,
+        "speculative": 34
+      },
+      "opportunity": {
+        "score": 80,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 43",
+          "42.3% below one-year closing high",
+          "Forward/trailing P/E: 6.6",
+          "Below 50-day average"
+        ],
+        "rsi": 42.7,
+        "drawdown_pct": -42.34
+      },
+      "risk_score": 19,
+      "coverage": 11
+    },
+    {
+      "ticker": "BAC",
+      "as_of": "2026-12-30",
+      "price": 46.70000076293945,
+      "scores": {
+        "value": 81,
+        "growth": 27,
+        "income": 60,
+        "speculative": 26
+      },
+      "opportunity": {
+        "score": 82,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 52",
+          "27.1% below one-year closing high",
+          "Forward/trailing P/E: 9.1",
+          "Below 50-day average"
+        ],
+        "rsi": 51.9,
+        "drawdown_pct": -27.08,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Moderna Stock (MRNA): Here\u2019s Why BofA and UBS Remain Cautious",
+              "url": "https://finance.yahoo.com/healthcare/articles/moderna-stock-mrna-why-bofa-201914240.html",
+              "published_at": "2026-12-30T20:19:14+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html",
+              "published_at": "2026-12-30T19:15:27+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
+              "url": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/",
+              "published_at": "2026-12-30T18:53:32+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "A Bank Of America Recovery Once Took 13 Years",
+              "url": "https://www.trefis.com/stock/bac/articles/640401/a-bank-of-america-recovery-once-took-13-years/2026-12-30",
+              "published_at": "2026-12-30T18:45:05+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 20,
+      "coverage": 10
+    },
+    {
+      "ticker": "KO",
+      "as_of": "2026-12-30",
+      "price": 94.11000061035156,
+      "scores": {
+        "value": 58,
+        "growth": 48,
+        "income": 46,
+        "speculative": 33
+      },
+      "opportunity": {
+        "score": 37,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 37",
+          "4.9% below one-year closing high",
+          "Forward/trailing P/E: 26.6",
+          "Below 50-day average"
+        ],
+        "rsi": 36.5,
+        "drawdown_pct": -4.87
+      },
+      "risk_score": 18,
+      "coverage": 12
+    },
+    {
+      "ticker": "PEP",
+      "as_of": "2026-12-30",
+      "price": 138.77999877929688,
+      "scores": {
+        "value": 60,
+        "growth": 45,
+        "income": 57,
+        "speculative": 31
+      },
+      "opportunity": {
+        "score": 69,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 55",
+          "15.2% below one-year closing high",
+          "Forward/trailing P/E: 16.2",
+          "Above 50-day average"
+        ],
+        "rsi": 54.6,
+        "drawdown_pct": -15.22
+      },
+      "risk_score": 43,
+      "coverage": 12
+    },
+    {
+      "ticker": "CVX",
+      "as_of": "2026-12-30",
+      "price": 213.1199951171875,
+      "scores": {
+        "value": 73,
+        "growth": 88,
+        "income": 69,
+        "speculative": 62
+      },
+      "opportunity": {
+        "score": 75,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 51",
+          "8.8% below one-year closing high",
+          "Forward/trailing P/E: 13.1",
+          "Above 50-day average"
+        ],
+        "rsi": 50.8,
+        "drawdown_pct": -8.76,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "How Exxon and Chevron Could Rewrite Iraq\u2019s Oil Future",
+              "url": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html",
+              "published_at": "2026-12-31T00:00:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Better Dividend Stock: AT&T vs. Chevron",
+              "url": "https://www.tikr.com/blog/better-dividend-stock-att-vs-chevron?ref=yahoofinancedividend&tlnk=yf-261230-7pwqmfv2",
+              "published_at": "2026-12-30T18:37:36+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/company-specific-catalysts-drive-chevron-161847616.html",
+              "published_at": "2026-12-30T16:18:47+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Chevron Stayed in Venezuela When Exxon Walked Away. History Shows How That Strategy Plays Out.",
+              "url": "https://247wallst.com/investing/2026/12/30/chevron-stayed-in-venezuela-when-exxon-walked-away-history-shows-how-that-strategy-plays-out/",
+              "published_at": "2026-12-30T14:05:38+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 11,
+      "coverage": 12
+    },
+    {
+      "ticker": "MRK",
+      "as_of": "2026-12-30",
+      "price": 137.1999969482422,
+      "scores": {
+        "value": 46,
+        "growth": 16,
+        "income": 37,
+        "speculative": 22
+      },
+      "opportunity": {
+        "score": 51,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 39",
+          "11.2% below one-year closing high",
+          "Forward/trailing P/E: 15.3",
+          "Below 50-day average"
+        ],
+        "rsi": 38.6,
+        "drawdown_pct": -11.22
+      },
+      "risk_score": 41,
+      "coverage": 12
+    },
+    {
+      "ticker": "CSCO",
+      "as_of": "2026-12-30",
+      "price": 137.3800048828125,
+      "scores": {
+        "value": 63,
+        "growth": 88,
+        "income": 55,
+        "speculative": 53
+      },
+      "opportunity": {
+        "score": 67,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 77",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 22.7",
+          "Above 50-day average"
+        ],
+        "rsi": 77.3,
+        "drawdown_pct": 0.0
+      },
+      "risk_score": 11,
+      "coverage": 12
+    },
+    {
+      "ticker": "IBM",
+      "as_of": "2026-12-30",
+      "price": 285.5899963378906,
+      "scores": {
+        "value": 60,
+        "growth": 50,
+        "income": 54,
+        "speculative": 34
+      },
+      "opportunity": {
+        "score": 64,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 52",
+          "12.0% below one-year closing high",
+          "Forward/trailing P/E: 21.5",
+          "Above 50-day average"
+        ],
+        "rsi": 52.2,
+        "drawdown_pct": -12.03
+      },
+      "risk_score": 32,
+      "coverage": 12
+    },
+    {
+      "ticker": "GE",
+      "as_of": "2026-12-30",
+      "price": 351.42999267578125,
+      "scores": {
+        "value": 38,
+        "growth": 53,
+        "income": 30,
+        "speculative": 36
+      },
+      "opportunity": {
+        "score": 43,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 53",
+          "7.6% below one-year closing high",
+          "Forward/trailing P/E: 37.6",
+          "Above 50-day average"
+        ],
+        "rsi": 52.9,
+        "drawdown_pct": -7.55
+      },
+      "risk_score": 19,
+      "coverage": 12
+    },
+    {
+      "ticker": "CAT",
+      "as_of": "2026-12-30",
+      "price": 574.1199951171875,
+      "scores": {
+        "value": 55,
+        "growth": 75,
+        "income": 45,
+        "speculative": 45
+      },
+      "opportunity": {
+        "score": 74,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 50",
+          "45.9% below one-year closing high",
+          "Forward/trailing P/E: 17.8",
+          "Below 50-day average"
+        ],
+        "rsi": 49.7,
+        "drawdown_pct": -45.86
+      },
+      "risk_score": 32,
+      "coverage": 12
+    },
+    {
+      "ticker": "MCD",
+      "as_of": "2026-12-30",
+      "price": 288.7200012207031,
+      "scores": {
+        "value": 71,
+        "growth": 38,
+        "income": 51,
+        "speculative": 30
+      },
+      "opportunity": {
+        "score": 72,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 61",
+          "13.1% below one-year closing high",
+          "Forward/trailing P/E: 21.2",
+          "Above 50-day average"
+        ],
+        "rsi": 61.3,
+        "drawdown_pct": -13.08,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "McDonald's vs. PepsiCo: Which Iconic Consumer Stock Is a Better Buy for 2027?",
+              "url": "https://www.fool.com/coverage/better-buy/2026/12/30/mcdonald-s-vs-pepsico-which-iconic-consumer-stock-is-a-better-buy-for-2027/",
+              "published_at": "2026-12-30T22:44:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Lululemon Athletica vs. McDonald's: Which Company Has the Superior Revenue Trend?",
+              "url": "https://www.fool.com/coverage/charts/2026/12/30/lululemon-athletica-vs-mcdonald-s-which-company-has-the-superior-revenue-trend/",
+              "published_at": "2026-12-30T16:18:38+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Is McDonald's Stock A Safe Investment?",
+              "url": "https://www.trefis.com/stock/mcd/articles/640341/is-mcdonald-s-stock-a-safe-investment/2026-12-30",
+              "published_at": "2026-12-30T14:25:24+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Can McDonald's 2.5X Loyalty Visit Growth Sustain Customer Spending?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-2-5x-loyalty-visit-140700648.html",
+              "published_at": "2026-12-30T14:07:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 24,
+      "coverage": 10
+    },
+    {
+      "ticker": "DIS",
+      "as_of": "2026-12-30",
+      "price": 134.86000061035156,
+      "scores": {
+        "value": 65,
+        "growth": 66,
+        "income": 59,
+        "speculative": 50
+      },
+      "opportunity": {
+        "score": 63,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 57",
+          "1.0% below one-year closing high",
+          "Forward/trailing P/E: 15.7",
+          "Above 50-day average"
+        ],
+        "rsi": 57.2,
+        "drawdown_pct": -1.03
+      },
+      "risk_score": 12,
+      "coverage": 12
+    },
+    {
+      "ticker": "TMO",
+      "as_of": "2026-12-30",
+      "price": 724.7899780273438,
+      "scores": {
+        "value": 53,
+        "growth": 39,
+        "income": 30,
+        "speculative": 32
+      },
+      "opportunity": {
+        "score": 52,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 62",
+          "0.7% below one-year closing high",
+          "Forward/trailing P/E: 26.1",
+          "Above 50-day average"
+        ],
+        "rsi": 62.4,
+        "drawdown_pct": -0.67
+      },
+      "risk_score": 14,
+      "coverage": 12
+    },
+    {
+      "ticker": "ABT",
+      "as_of": "2026-12-30",
+      "price": 111.44000244140625,
+      "scores": {
+        "value": 58,
+        "growth": 30,
+        "income": 41,
+        "speculative": 25
+      },
+      "opportunity": {
+        "score": 69,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 70",
+          "10.6% below one-year closing high",
+          "Forward/trailing P/E: 18.8",
+          "Above 50-day average"
+        ],
+        "rsi": 70.2,
+        "drawdown_pct": -10.62
+      },
+      "risk_score": 24,
+      "coverage": 12
+    },
+    {
+      "ticker": "TXN",
+      "as_of": "2026-12-30",
+      "price": 287.0799865722656,
+      "scores": {
+        "value": 59,
+        "growth": 93,
+        "income": 43,
+        "speculative": 59
+      },
+      "opportunity": {
+        "score": 64,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 51",
+          "12.7% below one-year closing high",
+          "Forward/trailing P/E: 24.4",
+          "Below 50-day average"
+        ],
+        "rsi": 51.3,
+        "drawdown_pct": -12.74
+      },
+      "risk_score": 15,
+      "coverage": 12
+    },
+    {
+      "ticker": "QCOM",
+      "as_of": "2026-12-30",
+      "price": 160.3800048828125,
+      "scores": {
+        "value": 84,
+        "growth": 42,
+        "income": 66,
+        "speculative": 32
+      },
+      "opportunity": {
+        "score": 81,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 50",
+          "35.2% below one-year closing high",
+          "Forward/trailing P/E: 13.2",
+          "Below 50-day average"
+        ],
+        "rsi": 49.5,
+        "drawdown_pct": -35.17,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-suffers-larger-drop-214502742.html",
+              "published_at": "2026-12-30T21:45:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Micron Is Up 150% in 2026, and Its CEO Doesn\u2019t \u201cSee When Supply Catches Up.\u201d Take Profits, or Buy More?",
+              "url": "https://www.tikr.com/blog/micron-is-up-150-in-2026-and-its-ceo-doesnt-see-when-supply-catches-up-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-p7qjrxjq",
+              "published_at": "2026-12-30T21:36:43+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
+              "url": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/",
+              "published_at": "2026-12-30T16:03:04+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
+              "url": "https://www.tikr.com/blog/qualcomm-is-down-6-in-2026-while-lattice-semiconductor-is-up-135-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-9hmrrr7c",
+              "published_at": "2026-12-30T14:56:16+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 10,
+      "coverage": 11
+    },
+    {
+      "ticker": "AMGN",
+      "as_of": "2026-12-30",
+      "price": 472.8900146484375,
+      "scores": {
+        "value": 58,
+        "growth": 55,
+        "income": 46,
+        "speculative": 36
+      },
+      "opportunity": {
+        "score": 52,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 43",
+          "2.6% below one-year closing high",
+          "Forward/trailing P/E: 18.8",
+          "Above 50-day average"
+        ],
+        "rsi": 42.6,
+        "drawdown_pct": -2.57
+      },
+      "risk_score": 44,
+      "coverage": 12
+    },
+    {
+      "ticker": "INTU",
+      "as_of": "2026-12-30",
+      "price": 275.70001220703125,
+      "scores": {
+        "value": 85,
+        "growth": 74,
+        "income": 62,
+        "speculative": 48
+      },
+      "opportunity": {
+        "score": 77,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 39",
+          "57.8% below one-year closing high",
+          "Forward/trailing P/E: 10.6",
+          "Below 50-day average"
+        ],
+        "rsi": 39.2,
+        "drawdown_pct": -57.79
+      },
+      "risk_score": 20,
+      "coverage": 12
+    },
+    {
+      "ticker": "NOW",
+      "as_of": "2026-12-30",
+      "price": 81.0199966430664,
+      "scores": {
+        "value": 56,
+        "growth": 37,
+        "income": 0,
+        "speculative": 28
+      },
+      "opportunity": {
+        "score": 66,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 44",
+          "49.0% below one-year closing high",
+          "Forward/trailing P/E: 16.9",
+          "Below 50-day average"
+        ],
+        "rsi": 43.5,
+        "drawdown_pct": -49.03
+      },
+      "risk_score": 27,
+      "coverage": 12
+    },
+    {
+      "ticker": "UBER",
+      "as_of": "2026-12-30",
+      "price": 58.27000045776367,
+      "scores": {
+        "value": 63,
+        "growth": 24,
+        "income": 0,
+        "speculative": 21
+      },
+      "opportunity": {
+        "score": 68,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 36",
+          "33.5% below one-year closing high",
+          "Forward/trailing P/E: 13.2",
+          "Below 50-day average"
+        ],
+        "rsi": 35.6,
+        "drawdown_pct": -33.47
+      },
+      "risk_score": 25,
+      "coverage": 12
+    },
+    {
+      "ticker": "PLTR",
+      "as_of": "2026-12-30",
+      "price": 212.9199981689453,
+      "scores": {
+        "value": 45,
+        "growth": 100,
+        "income": 0,
+        "speculative": 80
+      },
+      "opportunity": {
+        "score": 55,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 72",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 82.9",
+          "Above 50-day average"
+        ],
+        "rsi": 72.4,
+        "drawdown_pct": 0.0
+      },
+      "risk_score": 0,
+      "coverage": 12
+    },
+    {
+      "ticker": "PANW",
+      "as_of": "2026-12-30",
+      "price": 522.9199829101562,
+      "scores": {
+        "value": 13,
+        "growth": 63,
+        "income": 0,
+        "speculative": 48
+      },
+      "opportunity": {
+        "score": 44,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 77",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 106.1",
+          "Above 50-day average"
+        ],
+        "rsi": 77.4,
+        "drawdown_pct": 0.0
+      },
+      "risk_score": 11,
+      "coverage": 12
+    },
+    {
+      "ticker": "CRWD",
+      "as_of": "2026-12-30",
+      "price": 272.1000061035156,
+      "scores": {
+        "value": 12,
+        "growth": 55,
+        "income": 0,
+        "speculative": 43
+      },
+      "opportunity": {
+        "score": 42,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 68",
+          "2.4% below one-year closing high",
+          "Forward/trailing P/E: 163.9",
+          "Above 50-day average"
+        ],
+        "rsi": 68.4,
+        "drawdown_pct": -2.42
+      },
+      "risk_score": 12,
+      "coverage": 11
+    },
+    {
+      "ticker": "MU",
+      "as_of": "2026-12-30",
+      "price": 698.219970703125,
+      "scores": {
+        "value": 94,
+        "growth": 100,
+        "income": 30,
+        "speculative": 80
+      },
+      "opportunity": {
+        "score": 84,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 45",
+          "42.4% below one-year closing high",
+          "Forward/trailing P/E: 3.4",
+          "Below 50-day average"
+        ],
+        "rsi": 44.6,
+        "drawdown_pct": -42.44,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
+              "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html",
+              "published_at": "2026-12-31T03:13:28+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026\u2019s Big Winners \u2014 Says MU CEO Made Investors Nearly $600B",
+              "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI",
+              "published_at": "2026-12-31T02:25:12+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Micron stock has a 2027 pricing problem",
+              "url": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce",
+              "published_at": "2026-12-30T22:33:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "TrendForce Sees DRAM Prices Rising Up to 8%. What It Means for Micron Stock",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-dram-prices-rising-220836412.html",
+              "published_at": "2026-12-30T22:08:36+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 0,
+      "coverage": 12
+    },
+    {
+      "ticker": "LRCX",
+      "as_of": "2026-12-30",
+      "price": 175.83999633789062,
+      "scores": {
+        "value": 72,
+        "growth": 100,
+        "income": 30,
+        "speculative": 74
+      },
+      "opportunity": {
+        "score": 81,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 42",
+          "59.3% below one-year closing high",
+          "Forward/trailing P/E: 14.4",
+          "Below 50-day average"
+        ],
+        "rsi": 41.8,
+        "drawdown_pct": -59.31,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Lam Research (LRCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-falls-more-215004601.html",
+              "published_at": "2026-12-30T21:50:04+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell\u2019s Buyout Offer",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
+              "published_at": "2026-12-30T19:42:36+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "How Lam Research (LRCX) Made Hedge Funds\u2019 Top 30 Despite Losing 17 Holders in Q3",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-made-hedge-194051867.html",
+              "published_at": "2026-12-30T19:40:51+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Teradyne Is Down 55% From Its June High. What Will It Take to Get Back to $480?",
+              "url": "https://www.tikr.com/blog/teradyne-is-down-53-from-its-june-high-what-will-it-take-to-get-back-to-480?ref=yahoofinance&tlnk=yf-261230-vhw442r7",
+              "published_at": "2026-12-30T19:06:43+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 4,
+      "coverage": 12
+    },
+    {
+      "ticker": "AMAT",
+      "as_of": "2026-12-30",
+      "price": 291.1300048828125,
+      "scores": {
+        "value": 80,
+        "growth": 96,
+        "income": 30,
+        "speculative": 65
+      },
+      "opportunity": {
+        "score": 81,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 39",
+          "59.6% below one-year closing high",
+          "Forward/trailing P/E: 11.7",
+          "Below 50-day average"
+        ],
+        "rsi": 38.7,
+        "drawdown_pct": -59.63,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
+              "url": "https://finance.yahoo.com/technology/articles/wedbush-flags-2-stocks-long-230855790.html",
+              "published_at": "2026-12-30T23:08:55+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds\u2019 Top 30 Heading Into 2027",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html",
+              "published_at": "2026-12-30T19:47:38+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Teradyne Is Down 55% From Its June High. What Will It Take to Get Back to $480?",
+              "url": "https://www.tikr.com/blog/teradyne-is-down-53-from-its-june-high-what-will-it-take-to-get-back-to-480?ref=yahoofinance&tlnk=yf-261230-vhw442r7",
+              "published_at": "2026-12-30T19:06:43+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "5 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/5-hedge-fund-favorites-most-185903261.html",
+              "published_at": "2026-12-30T18:59:03+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 4,
+      "coverage": 12
+    },
+    {
+      "ticker": "KLAC",
+      "as_of": "2026-12-30",
+      "price": 137.2899932861328,
+      "scores": {
+        "value": 64,
+        "growth": 87,
+        "income": 30,
+        "speculative": 51
+      },
+      "opportunity": {
+        "score": 74,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 45",
+          "54.4% below one-year closing high",
+          "Forward/trailing P/E: 19.5",
+          "Below 50-day average"
+        ],
+        "rsi": 45.4,
+        "drawdown_pct": -54.38
+      },
+      "risk_score": 15,
+      "coverage": 12
+    },
+    {
+      "ticker": "ADP",
+      "as_of": "2026-12-30",
+      "price": 321.510009765625,
+      "scores": {
+        "value": 56,
+        "growth": 48,
+        "income": 50,
+        "speculative": 33
+      },
+      "opportunity": {
+        "score": 51,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 52",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 23.8",
+          "Above 50-day average"
+        ],
+        "rsi": 51.7,
+        "drawdown_pct": 0.0
+      },
+      "risk_score": 28,
+      "coverage": 12
+    },
+    {
+      "ticker": "SBUX",
+      "as_of": "2026-12-30",
+      "price": 107.37000274658203,
+      "scores": {
+        "value": 51,
+        "growth": 46,
+        "income": 28,
+        "speculative": 41
+      },
+      "opportunity": {
+        "score": 43,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 48",
+          "2.4% below one-year closing high",
+          "Forward/trailing P/E: 28.8",
+          "Above 50-day average"
+        ],
+        "rsi": 48.3,
+        "drawdown_pct": -2.4
+      },
+      "risk_score": 46,
+      "coverage": 10
+    },
+    {
+      "ticker": "NKE",
+      "as_of": "2026-12-30",
+      "price": 32.470001220703125,
+      "scores": {
+        "value": 56,
+        "growth": 12,
+        "income": 61,
+        "speculative": 17
+      },
+      "opportunity": {
+        "score": 54,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 33",
+          "49.2% below one-year closing high",
+          "Forward/trailing P/E: 25.3",
+          "Below 50-day average"
+        ],
+        "rsi": 33.4,
+        "drawdown_pct": -49.16
+      },
+      "risk_score": 38,
+      "coverage": 11
+    },
+    {
+      "ticker": "LOW",
+      "as_of": "2026-12-30",
+      "price": 215.5500030517578,
+      "scores": {
+        "value": 65,
+        "growth": 33,
+        "income": 56,
+        "speculative": 29
+      },
+      "opportunity": {
+        "score": 63,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 21",
+          "23.7% below one-year closing high",
+          "Forward/trailing P/E: 17.1",
+          "Below 50-day average"
+        ],
+        "rsi": 21.3,
+        "drawdown_pct": -23.69
+      },
+      "risk_score": 37,
+      "coverage": 10
+    },
+    {
+      "ticker": "DE",
+      "as_of": "2026-12-30",
+      "price": 627.6799926757812,
+      "scores": {
+        "value": 48,
+        "growth": 22,
+        "income": 39,
+        "speculative": 24
+      },
+      "opportunity": {
+        "score": 42,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 34",
+          "11.3% below one-year closing high",
+          "Forward/trailing P/E: 23.8",
+          "Below 50-day average"
+        ],
+        "rsi": 33.6,
+        "drawdown_pct": -11.32
+      },
+      "risk_score": 40,
+      "coverage": 12
+    },
+    {
+      "ticker": "GS",
+      "as_of": "2026-12-30",
+      "price": 803.219970703125,
+      "scores": {
+        "value": 76,
+        "growth": 78,
+        "income": 54,
+        "speculative": 48
+      },
+      "opportunity": {
+        "score": 78,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 45",
+          "29.5% below one-year closing high",
+          "Forward/trailing P/E: 10.8",
+          "Below 50-day average"
+        ],
+        "rsi": 45.0,
+        "drawdown_pct": -29.52
+      },
+      "risk_score": 40,
+      "coverage": 11
+    },
+    {
+      "ticker": "MS",
+      "as_of": "2026-12-30",
+      "price": 164.3699951171875,
+      "scores": {
+        "value": 75,
+        "growth": 48,
+        "income": 55,
+        "speculative": 35
+      },
+      "opportunity": {
+        "score": 76,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 42",
+          "27.2% below one-year closing high",
+          "Forward/trailing P/E: 12.1",
+          "Below 50-day average"
+        ],
+        "rsi": 42.5,
+        "drawdown_pct": -27.25
+      },
+      "risk_score": 40,
+      "coverage": 11
+    },
+    {
+      "ticker": "SCHW",
+      "as_of": "2026-12-30",
+      "price": 93.47000122070312,
+      "scores": {
+        "value": 79,
+        "growth": 66,
+        "income": 50,
+        "speculative": 42
+      },
+      "opportunity": {
+        "score": 79,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 50",
+          "17.5% below one-year closing high",
+          "Forward/trailing P/E: 12.1",
+          "Above 50-day average"
+        ],
+        "rsi": 50.2,
+        "drawdown_pct": -17.47,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "A Bank Of America Recovery Once Took 13 Years",
+              "url": "https://www.trefis.com/stock/bac/articles/640401/a-bank-of-america-recovery-once-took-13-years/2026-12-30",
+              "published_at": "2026-12-30T18:45:05+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "What\u2019s Your New Year\u2019s Resolution?",
+              "url": "https://www.thedailyupside.com/advisor/industry-news/whats-your-new-years-resolution/",
+              "published_at": "2026-12-29T05:03:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Here's How Much You'd Need in Schwab's Dividend ETF to Collect $500 a Month. It's About $40,000 More Than a Year Ago.",
+              "url": "https://www.fool.com/investing/2026/12/28/here-s-how-much-you-d-need-in-schwab-s-dividend-etf-to-collect-usd500-a-month-it-s-about-usd40-000-more-than-a-year-ago/",
+              "published_at": "2026-12-28T22:58:01+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "SCHW vs IBKR: revenue trends, valuations, and a pairs trade thesis",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/schw-vs-ibkr-revenue-trends-182808569.html",
+              "published_at": "2026-12-28T18:28:08+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 24,
+      "coverage": 11
+    },
+    {
+      "ticker": "BLK",
+      "as_of": "2026-12-30",
+      "price": 1121.93994140625,
+      "scores": {
+        "value": 72,
+        "growth": 63,
+        "income": 58,
+        "speculative": 43
+      },
+      "opportunity": {
+        "score": 56,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 45",
+          "8.0% below one-year closing high",
+          "Forward/trailing P/E: 17.5",
+          "Below 50-day average"
+        ],
+        "rsi": 45.1,
+        "drawdown_pct": -8.05
+      },
+      "risk_score": 8,
+      "coverage": 12
+    },
+    {
+      "ticker": "SPGI",
+      "as_of": "2026-12-30",
+      "price": 469.739990234375,
+      "scores": {
+        "value": 62,
+        "growth": 45,
+        "income": 30,
+        "speculative": 32
+      },
+      "opportunity": {
+        "score": 56,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 46",
+          "8.3% below one-year closing high",
+          "Forward/trailing P/E: 23.3",
+          "Above 50-day average"
+        ],
+        "rsi": 46.2,
+        "drawdown_pct": -8.3
+      },
+      "risk_score": 14,
+      "coverage": 12
+    },
+    {
+      "ticker": "ICE",
+      "as_of": "2026-12-30",
+      "price": 180.9499969482422,
+      "scores": {
+        "value": 69,
+        "growth": 56,
+        "income": 44,
+        "speculative": 39
+      },
+      "opportunity": {
+        "score": 54,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 44",
+          "1.4% below one-year closing high",
+          "Forward/trailing P/E: 20.3",
+          "Above 50-day average"
+        ],
+        "rsi": 43.5,
+        "drawdown_pct": -1.41
+      },
+      "risk_score": 21,
+      "coverage": 12
+    },
+    {
+      "ticker": "CME",
+      "as_of": "2026-12-30",
+      "price": 324.2200012207031,
+      "scores": {
+        "value": 66,
+        "growth": 54,
+        "income": 33,
+        "speculative": 38
+      },
+      "opportunity": {
+        "score": 53,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 53",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 24.5",
+          "Above 50-day average"
+        ],
+        "rsi": 53.2,
+        "drawdown_pct": 0.0
+      },
+      "risk_score": 18,
+      "coverage": 12
+    },
+    {
+      "ticker": "USB",
+      "as_of": "2026-12-30",
+      "price": 52.61000061035156,
+      "scores": {
+        "value": 82,
+        "growth": 45,
+        "income": 65,
+        "speculative": 34
+      },
+      "opportunity": {
+        "score": 71,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 34",
+          "18.8% below one-year closing high",
+          "Forward/trailing P/E: 9.0",
+          "Below 50-day average"
+        ],
+        "rsi": 34.5,
+        "drawdown_pct": -18.83
+      },
+      "risk_score": 33,
+      "coverage": 10
+    },
+    {
+      "ticker": "PFE",
+      "as_of": "2026-12-30",
+      "price": 26.549999237060547,
+      "scores": {
+        "value": 67,
+        "growth": 12,
+        "income": 64,
+        "speculative": 20
+      },
+      "opportunity": {
+        "score": 59,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 32",
+          "12.5% below one-year closing high",
+          "Forward/trailing P/E: 9.0",
+          "Below 50-day average"
+        ],
+        "rsi": 31.7,
+        "drawdown_pct": -12.51
+      },
+      "risk_score": 38,
+      "coverage": 12
+    },
+    {
+      "ticker": "GILD",
+      "as_of": "2026-12-30",
+      "price": 164.58999633789062,
+      "scores": {
+        "value": 28,
+        "growth": 12,
+        "income": 55,
+        "speculative": 17
+      },
+      "opportunity": {
+        "score": 42,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 41",
+          "7.2% below one-year closing high",
+          "Forward/trailing P/E: 16.3",
+          "Below 50-day average"
+        ],
+        "rsi": 40.5,
+        "drawdown_pct": -7.21
+      },
+      "risk_score": 45,
+      "coverage": 11
+    },
+    {
+      "ticker": "BMY",
+      "as_of": "2026-12-30",
+      "price": 56.040000915527344,
+      "scores": {
+        "value": 81,
+        "growth": 38,
+        "income": 62,
+        "speculative": 30
+      },
+      "opportunity": {
+        "score": 67,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 26",
+          "16.8% below one-year closing high",
+          "Forward/trailing P/E: 8.4",
+          "Below 50-day average"
+        ],
+        "rsi": 26.2,
+        "drawdown_pct": -16.84
+      },
+      "risk_score": 40,
+      "coverage": 12
+    },
+    {
+      "ticker": "MDT",
+      "as_of": "2026-12-30",
+      "price": 92.98999786376953,
+      "scores": {
+        "value": 72,
+        "growth": 60,
+        "income": 59,
+        "speculative": 47
+      },
+      "opportunity": {
+        "score": 65,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 53",
+          "10.7% below one-year closing high",
+          "Forward/trailing P/E: 14.7",
+          "Below 50-day average"
+        ],
+        "rsi": 52.7,
+        "drawdown_pct": -10.71
+      },
+      "risk_score": 23,
+      "coverage": 12
+    },
+    {
+      "ticker": "HON",
+      "as_of": "2026-12-30",
+      "price": 233.2100067138672,
+      "scores": {
+        "value": 72,
+        "growth": 28,
+        "income": 52,
+        "speculative": 20
+      },
+      "opportunity": {
+        "score": 57,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 47",
+          "9.3% below one-year closing high",
+          "Forward/trailing P/E: 23.6",
+          "Above 50-day average"
+        ],
+        "rsi": 47.1,
+        "drawdown_pct": -9.3
+      },
+      "risk_score": 26,
+      "coverage": 12
+    },
+    {
+      "ticker": "UPS",
+      "as_of": "2026-12-30",
+      "price": 114.44999694824219,
+      "scores": {
+        "value": 62,
+        "growth": 26,
+        "income": 48,
+        "speculative": 23
+      },
+      "opportunity": {
+        "score": 62,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 52",
+          "3.9% below one-year closing high",
+          "Forward/trailing P/E: 14.2",
+          "Above 50-day average"
+        ],
+        "rsi": 51.9,
+        "drawdown_pct": -3.93
+      },
+      "risk_score": 59,
+      "coverage": 12
+    },
+    {
+      "ticker": "RTX",
+      "as_of": "2026-12-30",
+      "price": 209.3000030517578,
+      "scores": {
+        "value": 51,
+        "growth": 53,
+        "income": 54,
+        "speculative": 37
+      },
+      "opportunity": {
+        "score": 54,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 56",
+          "6.8% below one-year closing high",
+          "Forward/trailing P/E: 25.9",
+          "Above 50-day average"
+        ],
+        "rsi": 56.3,
+        "drawdown_pct": -6.83
+      },
+      "risk_score": 17,
+      "coverage": 12
+    },
+    {
+      "ticker": "LMT",
+      "as_of": "2026-12-30",
+      "price": 634.3099975585938,
+      "scores": {
+        "value": 50,
+        "growth": 47,
+        "income": 48,
+        "speculative": 33
+      },
+      "opportunity": {
+        "score": 57,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 56",
+          "4.5% below one-year closing high",
+          "Forward/trailing P/E: 19.0",
+          "Above 50-day average"
+        ],
+        "rsi": 56.1,
+        "drawdown_pct": -4.5
+      },
+      "risk_score": 42,
+      "coverage": 12
+    },
+    {
+      "ticker": "NOC",
+      "as_of": "2026-12-30",
+      "price": 587.760009765625,
+      "scores": {
+        "value": 66,
+        "growth": 36,
+        "income": 52,
+        "speculative": 28
+      },
+      "opportunity": {
+        "score": 77,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 59",
+          "22.4% below one-year closing high",
+          "Forward/trailing P/E: 19.6",
+          "Above 50-day average"
+        ],
+        "rsi": 58.6,
+        "drawdown_pct": -22.44,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+              "url": "https://247wallst.com/investing/2026/12/30/these-3-defense-dividend-stocks-have-record-backlogs-and-keep-giving-investors-a-raise/",
+              "published_at": "2026-12-30T19:17:13+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000",
+              "url": "https://www.trefis.com/stock/ba/articles/640335/is-boeing-stock-still-worth-holding-100-000-became-79-000/2026-12-30",
+              "published_at": "2026-12-30T14:25:24+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Can LHX's $1B Virginia Expansion Scale Its Rocket Motor Production?",
+              "url": "https://finance.yahoo.com/technology/articles/lhxs-1b-virginia-expansion-scale-140000344.html",
+              "published_at": "2026-12-30T14:00:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "U.S. defense stocks slip premarket as Trump notes \u2019extremely good\u2019 Cuba talks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/u-defense-stocks-slip-premarket-133047561.html",
+              "published_at": "2026-12-30T13:30:47+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 31,
+      "coverage": 12
+    },
+    {
+      "ticker": "BA",
+      "as_of": "2026-12-30",
+      "price": 160.58999633789062,
+      "scores": {
+        "value": 15,
+        "growth": 38,
+        "income": 0,
+        "speculative": 31
+      },
+      "opportunity": {
+        "score": 42,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 47",
+          "36.3% below one-year closing high",
+          "Forward/trailing P/E: 77.6",
+          "Below 50-day average"
+        ],
+        "rsi": 47.0,
+        "drawdown_pct": -36.31
+      },
+      "risk_score": 55,
+      "coverage": 10
+    },
+    {
+      "ticker": "COP",
+      "as_of": "2026-12-30",
+      "price": 138.38999938964844,
+      "scores": {
+        "value": 78,
+        "growth": 86,
+        "income": 69,
+        "speculative": 60
+      },
+      "opportunity": {
+        "score": 78,
+        "label": "Potential Buying Opportunity",
+        "reasons": [
+          "RSI(14): 54",
+          "9.6% below one-year closing high",
+          "Forward/trailing P/E: 12.5",
+          "Above 50-day average"
+        ],
+        "rsi": 53.7,
+        "drawdown_pct": -9.56,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "These 3 Energy Stocks Keep Raising Their Dividends and One Did It Twice in 2026",
+              "url": "https://247wallst.com/investing/2026/12/30/these-3-energy-stocks-keep-raising-their-dividends-and-one-did-it-twice-in-2026/",
+              "published_at": "2026-12-30T19:47:46+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "ConocoPhillips (COP) Stock Looks Cheap As Its 116% Five Year Run Continues",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-stock-looks-cheap-151044218.html",
+              "published_at": "2026-12-30T15:10:44+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+              "url": "https://247wallst.com/investing/2026/12/30/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-6/",
+              "published_at": "2026-12-30T14:54:59+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Chevron Stayed in Venezuela When Exxon Walked Away. History Shows How That Strategy Plays Out.",
+              "url": "https://247wallst.com/investing/2026/12/30/chevron-stayed-in-venezuela-when-exxon-walked-away-history-shows-how-that-strategy-plays-out/",
+              "published_at": "2026-12-30T14:05:38+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 13,
+      "coverage": 12
+    },
+    {
+      "ticker": "SLB",
+      "as_of": "2026-12-30",
+      "price": 47.06999969482422,
+      "scores": {
+        "value": 65,
+        "growth": 26,
+        "income": 50,
+        "speculative": 26
+      },
+      "opportunity": {
+        "score": 69,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 44",
+          "20.8% below one-year closing high",
+          "Forward/trailing P/E: 15.3",
+          "Below 50-day average"
+        ],
+        "rsi": 44.2,
+        "drawdown_pct": -20.8
+      },
+      "risk_score": 30,
+      "coverage": 12
+    },
+    {
+      "ticker": "EOG",
+      "as_of": "2026-12-30",
+      "price": 149.4600067138672,
+      "scores": {
+        "value": 93,
+        "growth": 99,
+        "income": 66,
+        "speculative": 68
+      },
+      "opportunity": {
+        "score": 73,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 49",
+          "9.7% below one-year closing high",
+          "Forward/trailing P/E: 9.0",
+          "Below 50-day average"
+        ],
+        "rsi": 49.0,
+        "drawdown_pct": -9.71
+      },
+      "risk_score": 15,
+      "coverage": 12
+    },
+    {
+      "ticker": "OXY",
+      "as_of": "2026-12-30",
+      "price": 52.84000015258789,
+      "scores": {
+        "value": 84,
+        "growth": 78,
+        "income": 60,
+        "speculative": 55
+      },
+      "opportunity": {
+        "score": 77,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 45",
+          "19.1% below one-year closing high",
+          "Forward/trailing P/E: 10.2",
+          "Below 50-day average"
+        ],
+        "rsi": 45.1,
+        "drawdown_pct": -19.08
+      },
+      "risk_score": 19,
+      "coverage": 12
+    },
+    {
+      "ticker": "SO",
+      "as_of": "2026-12-30",
+      "price": 93.2699966430664,
+      "scores": {
+        "value": 61,
+        "growth": 46,
+        "income": 42,
+        "speculative": 36
+      },
+      "opportunity": {
+        "score": 53,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 43",
+          "3.5% below one-year closing high",
+          "Forward/trailing P/E: 18.8",
+          "Above 50-day average"
+        ],
+        "rsi": 42.7,
+        "drawdown_pct": -3.55
+      },
+      "risk_score": 40,
+      "coverage": 12
+    },
+    {
+      "ticker": "DUK",
+      "as_of": "2026-12-30",
+      "price": 127.98999786376953,
+      "scores": {
+        "value": 63,
+        "growth": 37,
+        "income": 44,
+        "speculative": 32
+      },
+      "opportunity": {
+        "score": 54,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 43",
+          "3.2% below one-year closing high",
+          "Forward/trailing P/E: 17.8",
+          "Above 50-day average"
+        ],
+        "rsi": 42.7,
+        "drawdown_pct": -3.16
+      },
+      "risk_score": 40,
+      "coverage": 12
+    },
+    {
+      "ticker": "NEE",
+      "as_of": "2026-12-30",
+      "price": 83.12000274658203,
+      "scores": {
+        "value": 68,
+        "growth": 62,
+        "income": 49,
+        "speculative": 46
+      },
+      "opportunity": {
+        "score": 58,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 43",
+          "13.2% below one-year closing high",
+          "Forward/trailing P/E: 19.0",
+          "Below 50-day average"
+        ],
+        "rsi": 42.7,
+        "drawdown_pct": -13.18
+      },
+      "risk_score": 25,
+      "coverage": 12
+    },
+    {
+      "ticker": "AEP",
+      "as_of": "2026-12-30",
+      "price": 124.86000061035156,
+      "scores": {
+        "value": 61,
+        "growth": 49,
+        "income": 42,
+        "speculative": 37
+      },
+      "opportunity": {
+        "score": 52,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 42",
+          "8.6% below one-year closing high",
+          "Forward/trailing P/E: 18.1",
+          "Below 50-day average"
+        ],
+        "rsi": 42.1,
+        "drawdown_pct": -8.6
+      },
+      "risk_score": 44,
+      "coverage": 12
+    },
+    {
+      "ticker": "ED",
+      "as_of": "2026-12-30",
+      "price": 116.61000061035156,
+      "scores": {
+        "value": 62,
+        "growth": 36,
+        "income": 46,
+        "speculative": 34
+      },
+      "opportunity": {
+        "score": 47,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 41",
+          "4.2% below one-year closing high",
+          "Forward/trailing P/E: 17.9",
+          "Below 50-day average"
+        ],
+        "rsi": 40.5,
+        "drawdown_pct": -4.17
+      },
+      "risk_score": 39,
+      "coverage": 12
+    },
+    {
+      "ticker": "WM",
+      "as_of": "2026-12-30",
+      "price": 240.8000030517578,
+      "scores": {
+        "value": 46,
+        "growth": 57,
+        "income": 38,
+        "speculative": 36
+      },
+      "opportunity": {
+        "score": 44,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 43",
+          "2.2% below one-year closing high",
+          "Forward/trailing P/E: 26.9",
+          "Above 50-day average"
+        ],
+        "rsi": 42.8,
+        "drawdown_pct": -2.24
+      },
+      "risk_score": 50,
+      "coverage": 12
+    },
+    {
+      "ticker": "RSG",
+      "as_of": "2026-12-30",
+      "price": 251.16000366210938,
+      "scores": {
+        "value": 45,
+        "growth": 40,
+        "income": 43,
+        "speculative": 32
+      },
+      "opportunity": {
+        "score": 41,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 54",
+          "1.7% below one-year closing high",
+          "Forward/trailing P/E: 31.4",
+          "Above 50-day average"
+        ],
+        "rsi": 53.8,
+        "drawdown_pct": -1.72
+      },
+      "risk_score": 34,
+      "coverage": 12
+    },
+    {
+      "ticker": "LIN",
+      "as_of": "2026-12-30",
+      "price": 506.2699890136719,
+      "scores": {
+        "value": 57,
+        "growth": 32,
+        "income": 48,
+        "speculative": 29
+      },
+      "opportunity": {
+        "score": 40,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 39",
+          "6.8% below one-year closing high",
+          "Forward/trailing P/E: 25.9",
+          "Below 50-day average"
+        ],
+        "rsi": 38.9,
+        "drawdown_pct": -6.8
+      },
+      "risk_score": 13,
+      "coverage": 12
+    },
+    {
+      "ticker": "APD",
+      "as_of": "2026-12-30",
+      "price": 293.5899963378906,
+      "scores": {
+        "value": 47,
+        "growth": 58,
+        "income": 21,
+        "speculative": 47
+      },
+      "opportunity": {
+        "score": 47,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 33",
+          "9.3% below one-year closing high",
+          "Forward/trailing P/E: 18.9",
+          "Below 50-day average"
+        ],
+        "rsi": 33.2,
+        "drawdown_pct": -9.28
+      },
+      "risk_score": 52,
+      "coverage": 12
+    },
+    {
+      "ticker": "SHW",
+      "as_of": "2026-12-30",
+      "price": 337.2099914550781,
+      "scores": {
+        "value": 42,
+        "growth": 37,
+        "income": 30,
+        "speculative": 29
+      },
+      "opportunity": {
+        "score": 35,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 32",
+          "8.6% below one-year closing high",
+          "Forward/trailing P/E: 25.7",
+          "Below 50-day average"
+        ],
+        "rsi": 32.4,
+        "drawdown_pct": -8.64
+      },
+      "risk_score": 58,
+      "coverage": 12
+    },
+    {
+      "ticker": "ECL",
+      "as_of": "2026-12-30",
+      "price": 304.19000244140625,
+      "scores": {
+        "value": 41,
+        "growth": 36,
+        "income": 41,
+        "speculative": 31
+      },
+      "opportunity": {
+        "score": 35,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 44",
+          "3.2% below one-year closing high",
+          "Forward/trailing P/E: 32.2",
+          "Above 50-day average"
+        ],
+        "rsi": 43.8,
+        "drawdown_pct": -3.17
+      },
+      "risk_score": 36,
+      "coverage": 12
+    },
+    {
+      "ticker": "TGT",
+      "as_of": "2026-12-30",
+      "price": 158.41000366210938,
+      "scores": {
+        "value": 69,
+        "growth": 62,
+        "income": 54,
+        "speculative": 43
+      },
+      "opportunity": {
+        "score": 55,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 34",
+          "11.4% below one-year closing high",
+          "Forward/trailing P/E: 16.2",
+          "Below 50-day average"
+        ],
+        "rsi": 33.8,
+        "drawdown_pct": -11.35
+      },
+      "risk_score": 38,
+      "coverage": 12
+    },
+    {
+      "ticker": "CVS",
+      "as_of": "2026-12-30",
+      "price": 79.69000244140625,
+      "scores": {
+        "value": 71,
+        "growth": 36,
+        "income": 73,
+        "speculative": 30
+      },
+      "opportunity": {
+        "score": 71,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 33",
+          "27.0% below one-year closing high",
+          "Forward/trailing P/E: 9.1",
+          "Below 50-day average"
+        ],
+        "rsi": 33.4,
+        "drawdown_pct": -26.98
+      },
+      "risk_score": 33,
+      "coverage": 11
+    },
+    {
+      "ticker": "C",
+      "as_of": "2026-12-30",
+      "price": 110.6500015258789,
+      "scores": {
+        "value": 80,
+        "growth": 65,
+        "income": 58,
+        "speculative": 43
+      },
+      "opportunity": {
+        "score": 78,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 45",
+          "23.2% below one-year closing high",
+          "Forward/trailing P/E: 8.4",
+          "Below 50-day average"
+        ],
+        "rsi": 44.8,
+        "drawdown_pct": -23.24
+      },
+      "risk_score": 22,
+      "coverage": 10
+    },
+    {
+      "ticker": "VS",
+      "as_of": "2026-12-30",
+      "price": 0.718999981880188,
+      "scores": {
+        "value": 60,
+        "growth": 38,
+        "income": 0,
+        "speculative": 50
+      },
+      "opportunity": {
+        "score": 81,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 67",
+          "57.5% below one-year closing high",
+          "Forward/trailing P/E: -0.4",
+          "Below 50-day average",
+          "Elevated model risk",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 66.7,
+        "drawdown_pct": -57.46
+      },
+      "risk_score": 65,
+      "coverage": 8
+    },
+    {
+      "ticker": "PYPL",
+      "as_of": "2026-12-30",
+      "price": 55.84000015258789,
+      "scores": {
+        "value": 82,
+        "growth": 28,
+        "income": 50,
+        "speculative": 27
+      },
+      "opportunity": {
+        "score": 67,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 46",
+          "9.9% below one-year closing high",
+          "Forward/trailing P/E: 9.5",
+          "Below 50-day average"
+        ],
+        "rsi": 45.6,
+        "drawdown_pct": -9.93
+      },
+      "risk_score": 30,
+      "coverage": 12
+    },
+    {
+      "ticker": "XYZ",
+      "as_of": "2026-12-30",
+      "price": 72.48999786376953,
+      "scores": {
+        "value": 59,
+        "growth": 39,
+        "income": 0,
+        "speculative": 35
+      },
+      "opportunity": {
+        "score": 61,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 31",
+          "18.1% below one-year closing high",
+          "Forward/trailing P/E: 13.4",
+          "Below 50-day average"
+        ],
+        "rsi": 31.4,
+        "drawdown_pct": -18.15
+      },
+      "risk_score": 30,
+      "coverage": 12
+    },
+    {
+      "ticker": "COIN",
+      "as_of": "2026-12-30",
+      "price": 93.30000305175781,
+      "scores": {
+        "value": 27,
+        "growth": 35,
+        "income": 0,
+        "speculative": 43
+      },
+      "opportunity": {
+        "score": 35,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 34",
+          "63.5% below one-year closing high",
+          "Forward/trailing P/E: 41.7",
+          "Below 50-day average"
+        ],
+        "rsi": 34.1,
+        "drawdown_pct": -63.53
+      },
+      "risk_score": 41,
+      "coverage": 11
+    },
+    {
+      "ticker": "HOOD",
+      "as_of": "2026-12-30",
+      "price": 70.27999877929688,
+      "scores": {
+        "value": 60,
+        "growth": 39,
+        "income": 0,
+        "speculative": 29
+      },
+      "opportunity": {
+        "score": 62,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 43",
+          "43.6% below one-year closing high",
+          "Forward/trailing P/E: 22.2",
+          "Below 50-day average"
+        ],
+        "rsi": 43.1,
+        "drawdown_pct": -43.65
+      },
+      "risk_score": 44,
+      "coverage": 11
+    },
+    {
+      "ticker": "ROKU",
+      "as_of": "2026-11-06",
+      "price": 160.52000427246094,
+      "scores": {
+        "value": 35,
+        "growth": 78,
+        "income": 0,
+        "speculative": 66
+      },
+      "opportunity": {
+        "score": null,
+        "label": "Insufficient history",
+        "reasons": [
+          "At least 200 daily closes required"
+        ]
+      },
+      "risk_score": 26,
+      "coverage": 12
+    },
+    {
+      "ticker": "SHOP",
+      "as_of": "2026-12-30",
+      "price": 176.05999755859375,
+      "scores": {
+        "value": 30,
+        "growth": 87,
+        "income": 0,
+        "speculative": 61
+      },
+      "opportunity": {
+        "score": 51,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 70",
+          "2.2% below one-year closing high",
+          "Forward/trailing P/E: 71.4",
+          "Above 50-day average"
+        ],
+        "rsi": 69.8,
+        "drawdown_pct": -2.18
+      },
+      "risk_score": 4,
+      "coverage": 12
+    },
+    {
+      "ticker": "SNOW",
+      "as_of": "2026-12-30",
+      "price": 306.8900146484375,
+      "scores": {
+        "value": 0,
+        "growth": 58,
+        "income": 0,
+        "speculative": 45
+      },
+      "opportunity": {
+        "score": 55,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 59",
+          "16.8% below one-year closing high",
+          "Forward/trailing P/E: 97.4",
+          "Above 50-day average",
+          "Elevated model risk"
+        ],
+        "rsi": 59.2,
+        "drawdown_pct": -16.81
+      },
+      "risk_score": 76,
+      "coverage": 9
+    },
+    {
+      "ticker": "DDOG",
+      "as_of": "2026-12-30",
+      "price": 202.44000244140625,
+      "scores": {
+        "value": 17,
+        "growth": 83,
+        "income": 0,
+        "speculative": 60
+      },
+      "opportunity": {
+        "score": 65,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 61",
+          "31.0% below one-year closing high",
+          "Forward/trailing P/E: 63.3",
+          "Above 50-day average"
+        ],
+        "rsi": 60.9,
+        "drawdown_pct": -30.97
+      },
+      "risk_score": 25,
+      "coverage": 12
+    },
+    {
+      "ticker": "NET",
+      "as_of": "2026-12-30",
+      "price": 417.010009765625,
+      "scores": {
+        "value": 0,
+        "growth": 58,
+        "income": 0,
+        "speculative": 45
+      },
+      "opportunity": {
+        "score": 42,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 70",
+          "-0.0% below one-year closing high",
+          "Forward/trailing P/E: 223.1",
+          "Above 50-day average",
+          "Elevated model risk"
+        ],
+        "rsi": 69.5,
+        "drawdown_pct": 0.0
+      },
+      "risk_score": 68,
+      "coverage": 9
+    },
+    {
+      "ticker": "MDB",
+      "as_of": "2026-12-30",
+      "price": 285.3699951171875,
+      "scores": {
+        "value": 29,
+        "growth": 53,
+        "income": 0,
+        "speculative": 52
+      },
+      "opportunity": {
+        "score": 58,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 63",
+          "39.6% below one-year closing high",
+          "Forward/trailing P/E: 34.9",
+          "Below 50-day average"
+        ],
+        "rsi": 62.8,
+        "drawdown_pct": -39.58
+      },
+      "risk_score": 28,
+      "coverage": 11
+    },
+    {
+      "ticker": "SOFI",
+      "as_of": "2026-12-30",
+      "price": 12.699999809265137,
+      "scores": {
+        "value": 71,
+        "growth": 88,
+        "income": 0,
+        "speculative": 78
+      },
+      "opportunity": {
+        "score": 78,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 42",
+          "56.6% below one-year closing high",
+          "Forward/trailing P/E: 14.1",
+          "Below 50-day average"
+        ],
+        "rsi": 41.9,
+        "drawdown_pct": -56.63
+      },
+      "risk_score": 27,
+      "coverage": 11
+    },
+    {
+      "ticker": "RIVN",
+      "as_of": "2026-12-30",
+      "price": 12.729999542236328,
+      "scores": {
+        "value": 57,
+        "growth": 58,
+        "income": 0,
+        "speculative": 47
+      },
+      "opportunity": {
+        "score": 84,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 68",
+          "36.8% below one-year closing high",
+          "Forward/trailing P/E: -7.3",
+          "Above 50-day average",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 68.3,
+        "drawdown_pct": -36.79,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "Musk: Tesla vs Other Cars Is \u201cLike Smartphone vs Flip Phone.\u201d Near-Record Sales Say Tesla\u2019s Car Business Is Back",
+              "url": "https://www.tikr.com/blog/musk-tesla-vs-other-cars-is-like-smartphone-vs-flip-phone-near-record-sales-say-teslas-car-business-is-back?ref=yahoofinance&tlnk=yf-261230-xcgg6wr8",
+              "published_at": "2026-12-30T20:55:16+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Elon Musk Says \u2018Tesla Owners Are the Happiest\u2019 After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
+              "url": "https://247wallst.com/investing/2026/12/30/elon-musk-says-tesla-owners-are-the-happiest-after-a-consumer-reports-win-tesla-stock-has-dropped-15-this-year-as-fed-minutes-rattle-markets/",
+              "published_at": "2026-12-30T19:52:15+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Rivian Stock's Real Cash Risk Is Running Costs",
+              "url": "https://www.trefis.com/stock/rivn/articles/640290/rivian-stock-s-real-cash-risk-is-running-costs/2026-12-30",
+              "published_at": "2026-12-30T18:20:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Rivian Needs Its Best Quarter Ever, Plus 31%, to Hit Its Own Guidance",
+              "url": "https://247wallst.com/investing/2026/12/30/rivian-needs-its-best-quarter-ever-plus-31-to-hit-its-own-guidance/",
+              "published_at": "2026-12-30T16:27:38+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 64,
+      "coverage": 9
+    },
+    {
+      "ticker": "LCID",
+      "as_of": "2026-12-30",
+      "price": 2.690000057220459,
+      "scores": {
+        "value": 55,
+        "growth": 27,
+        "income": 0,
+        "speculative": 35
+      },
+      "opportunity": {
+        "score": 75,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 54",
+          "77.0% below one-year closing high",
+          "Forward/trailing P/E: -0.4",
+          "Below 50-day average",
+          "Elevated model risk",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 53.8,
+        "drawdown_pct": -76.99
+      },
+      "risk_score": 85,
+      "coverage": 10
+    },
+    {
+      "ticker": "IONQ",
+      "as_of": "2026-12-30",
+      "price": 33.91999816894531,
+      "scores": {
+        "value": 81,
+        "growth": 75,
+        "income": 0,
+        "speculative": 82
+      },
+      "opportunity": {
+        "score": 86,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 54",
+          "52.9% below one-year closing high",
+          "Forward/trailing P/E: -23.5",
+          "Above 50-day average",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 53.7,
+        "drawdown_pct": -52.93,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "New Nasdaq quantum stock tops $2 billion despite generating no revenue",
+              "url": "https://www.thestreet.com/latest-news/new-nasdaq-quantum-stock-eigenq-tops-2-billion-despite-generating-no-revenue",
+              "published_at": "2026-12-31T02:03:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+              "url": "https://www.fool.com/investing/2026/12/30/rigetti-computing-vs-ionq-which-is-the-better-quantum-computing-stock-to-own-for-the-next-5-years/",
+              "published_at": "2026-12-30T22:57:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-ionq-rises-defying-the-broader-market-s-decline/",
+              "published_at": "2026-12-30T22:12:14+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "IonQ Owners' Bigger Cost Is New Shares",
+              "url": "https://www.trefis.com/stock/ionq/articles/640255/ionq-owners-bigger-cost-is-new-shares/2026-12-30",
+              "published_at": "2026-12-30T21:24:34+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 19,
+      "coverage": 11
+    },
+    {
+      "ticker": "RKLB",
+      "as_of": "2026-12-30",
+      "price": 53.459999084472656,
+      "scores": {
+        "value": 21,
+        "growth": 58,
+        "income": 0,
+        "speculative": 60
+      },
+      "opportunity": {
+        "score": 45,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 40",
+          "64.4% below one-year closing high",
+          "Forward/trailing P/E: 746.9",
+          "Below 50-day average"
+        ],
+        "rsi": 40.4,
+        "drawdown_pct": -64.41
+      },
+      "risk_score": 40,
+      "coverage": 10
+    },
+    {
+      "ticker": "ASTS",
+      "as_of": "2026-12-30",
+      "price": 25.190000534057617,
+      "scores": {
+        "value": 51,
+        "growth": 60,
+        "income": 0,
+        "speculative": 78
+      },
+      "opportunity": {
+        "score": 73,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 46",
+          "81.1% below one-year closing high",
+          "Forward/trailing P/E: -16.6",
+          "Below 50-day average",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 46.0,
+        "drawdown_pct": -81.07
+      },
+      "risk_score": 63,
+      "coverage": 9
+    },
+    {
+      "ticker": "OKLO",
+      "as_of": "2026-12-30",
+      "price": 19.450000762939453,
+      "scores": {
+        "value": 65,
+        "growth": 40,
+        "income": 0,
+        "speculative": 63
+      },
+      "opportunity": {
+        "score": 75,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 49",
+          "81.5% below one-year closing high",
+          "Forward/trailing P/E: -16.7",
+          "Below 50-day average",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 48.6,
+        "drawdown_pct": -81.53
+      },
+      "risk_score": 38,
+      "coverage": 8
+    },
+    {
+      "ticker": "SMR",
+      "as_of": "2026-12-30",
+      "price": 2.8499999046325684,
+      "scores": {
+        "value": 65,
+        "growth": 20,
+        "income": 0,
+        "speculative": 47
+      },
+      "opportunity": {
+        "score": 74,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 44",
+          "86.2% below one-year closing high",
+          "Forward/trailing P/E: -4.0",
+          "Below 50-day average",
+          "Valuation evidence incomplete"
+        ],
+        "rsi": 44.0,
+        "drawdown_pct": -86.19
+      },
+      "risk_score": 39,
+      "coverage": 9
+    },
+    {
+      "ticker": "HIMS",
+      "as_of": "2026-12-30",
+      "price": 12.289999961853027,
+      "scores": {
+        "value": 7,
+        "growth": 58,
+        "income": 0,
+        "speculative": 70
+      },
+      "opportunity": {
+        "score": 41,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 32",
+          "67.9% below one-year closing high",
+          "Forward/trailing P/E: 41.0",
+          "Below 50-day average",
+          "Elevated model risk"
+        ],
+        "rsi": 32.0,
+        "drawdown_pct": -67.89
+      },
+      "risk_score": 74,
+      "coverage": 10
+    },
+    {
+      "ticker": "CELH",
+      "as_of": "2026-12-30",
+      "price": 32.68000030517578,
+      "scores": {
+        "value": 54,
+        "growth": 50,
+        "income": 0,
+        "speculative": 56
+      },
+      "opportunity": {
+        "score": 66,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 35",
+          "42.4% below one-year closing high",
+          "Forward/trailing P/E: 19.6",
+          "Above 50-day average"
+        ],
+        "rsi": 34.5,
+        "drawdown_pct": -42.35
+      },
+      "risk_score": 29,
+      "coverage": 11
+    },
+    {
+      "ticker": "CAVA",
+      "as_of": "2026-12-30",
+      "price": 54.47999954223633,
+      "scores": {
+        "value": 24,
+        "growth": 36,
+        "income": 0,
+        "speculative": 50
+      },
+      "opportunity": {
+        "score": 34,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 29",
+          "44.1% below one-year closing high",
+          "Forward/trailing P/E: 76.5",
+          "Below 50-day average"
+        ],
+        "rsi": 28.7,
+        "drawdown_pct": -44.06
+      },
+      "risk_score": 37,
+      "coverage": 12
+    },
+    {
+      "ticker": "DUOL",
+      "as_of": "2026-12-30",
+      "price": 171.07000732421875,
+      "scores": {
+        "value": 56,
+        "growth": 31,
+        "income": 0,
+        "speculative": 42
+      },
+      "opportunity": {
+        "score": 57,
+        "label": "Wait / Higher Risk",
+        "reasons": [
+          "RSI(14): 53",
+          "7.6% below one-year closing high",
+          "Forward/trailing P/E: 22.2",
+          "Above 50-day average"
+        ],
+        "rsi": 53.3,
+        "drawdown_pct": -7.6
+      },
+      "risk_score": 26,
+      "coverage": 12
+    },
+    {
+      "ticker": "AFRM",
+      "as_of": "2026-12-30",
+      "price": 66.08000183105469,
+      "scores": {
+        "value": 82,
+        "growth": 100,
+        "income": 0,
+        "speculative": 75
+      },
+      "opportunity": {
+        "score": 90,
+        "label": "Worth Watching",
+        "reasons": [
+          "RSI(14): 60",
+          "23.0% below one-year closing high",
+          "Forward/trailing P/E: 13.5",
+          "Below 50-day average"
+        ],
+        "rsi": 60.0,
+        "drawdown_pct": -22.97,
+        "news": {
+          "status": "checked",
+          "headlines": [
+            {
+              "title": "3 Fintech Stocks to Buy That More Than Doubled in 2023 After the 2022 Crash",
+              "url": "https://www.fool.com/investing/2026/12/30/3-fintech-stocks-to-buy-that-more-than-doubled-in-2023-after-the-2022-crash/",
+              "published_at": "2026-12-30T18:00:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "AFRM Card Gains Momentum: Can Growth Translate Into Higher Engagement?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/afrm-card-gains-momentum-growth-134600991.html",
+              "published_at": "2026-12-30T13:46:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/why-affirm-holdings-afrm-dipped-215002738.html",
+              "published_at": "2026-12-29T21:50:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Affirm Holdings, Inc. (AFRM) is Attracting Investor Attention: Here is What You Should Know",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/affirm-holdings-inc-afrm-attracting-130005292.html",
+              "published_at": "2026-12-29T13:00:05+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            }
+          ],
+          "sentiment": "neutral"
+        },
+        "sec": {
+          "status": "unavailable",
+          "filings": []
+        }
+      },
+      "risk_score": 42,
+      "coverage": 12
+    }
+  ],
+  "indices": [
+    {
+      "name": "S&P 500",
+      "ticker": "^GSPC",
+      "close": 7331.43994140625,
+      "peak": 7818.93017578125,
+      "drawdown_pct": -6.23,
+      "levels": {
+        "5": 7427.98,
+        "10": 7037.04,
+        "15": 6646.09,
+        "20": 6255.14
+      },
+      "as_of": "2026-12-30",
+      "basis": "Highest daily close within past 1 year"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "ticker": "^IXIC",
+      "close": 24729.818359375,
+      "peak": 27599.7890625,
+      "drawdown_pct": -10.4,
+      "levels": {
+        "5": 26219.8,
+        "10": 24839.81,
+        "15": 23459.82,
+        "20": 22079.83
+      },
+      "as_of": "2026-12-30",
+      "basis": "Highest daily close within past 1 year"
+    },
+    {
+      "name": "Dow Jones",
+      "ticker": "^DJI",
+      "close": 49962.51171875,
+      "peak": 54349.12109375,
+      "drawdown_pct": -8.07,
+      "levels": {
+        "5": 51631.67,
+        "10": 48914.21,
+        "15": 46196.75,
+        "20": 43479.3
+      },
+      "as_of": "2026-12-30",
+      "basis": "Highest daily close within past 1 year"
+    },
+    {
+      "name": "Russell 2000",
+      "ticker": "^RUT",
+      "close": 2645.174560546875,
+      "peak": 3068.419921875,
+      "drawdown_pct": -13.79,
+      "levels": {
+        "5": 2915.0,
+        "10": 2761.58,
+        "15": 2608.16,
+        "20": 2454.74
+      },
+      "as_of": "2026-12-30",
+      "basis": "Highest daily close within past 1 year"
+    },
+    {
+      "name": "RSP (Equal Weight S&P 500)",
+      "ticker": "RSP",
+      "close": 215.3800048828125,
+      "peak": 223.3300018310547,
+      "drawdown_pct": -3.56,
+      "levels": {
+        "5": 212.16,
+        "10": 201.0,
+        "15": 189.83,
+        "20": 178.66
+      },
+      "as_of": "2026-12-30",
+      "basis": "Highest daily close within past 1 year"
+    },
+    {
+      "name": "VTI (Total US Market)",
+      "ticker": "VTI",
+      "close": 359.5199890136719,
+      "peak": 384.29998779296875,
+      "drawdown_pct": -6.45,
+      "levels": {
+        "5": 365.08,
+        "10": 345.87,
+        "15": 326.65,
+        "20": 307.44
+      },
+      "as_of": "2026-12-30",
+      "basis": "Highest daily close within past 1 year"
+    }
+  ],
+  "market": {
+    "vix": {
+      "value": 16.82,
+      "as_of": "2026-12-30",
+      "interpretation": "Moderate volatility expectations"
+    },
+    "trend": "S&P 500 -6.23% from 1y peak",
+    "entry": "Model-specific scores; not a trade signal"
+  }
+}
