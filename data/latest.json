@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2027-01-01T03:58:54.858944+00:00",
+  "updated_at": "2027-01-02T03:40:03.965786+00:00",
   "source": "Yahoo Finance via yfinance (unofficial; delayed, missing, or revised data possible)",
   "stocks": [
     {
@@ -52,7 +52,7 @@
         "reasons": [
           "RSI(14): 61",
           "17.6% below one-year closing high",
-          "Forward/trailing P/E: 18.9",
+          "Forward/trailing P/E: 18.8",
           "Below 50-day average"
         ],
         "rsi": 60.7,
@@ -75,7 +75,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 23.867954,
-        "forward_pe": 18.875416,
+        "forward_pe": 18.838133,
         "pb": 7.2186704,
         "roe": 0.34221,
         "margin": 0.41169998,
@@ -103,30 +103,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
-              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
-              "published_at": "2027-01-01T02:30:05+00:00",
+              "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+              "url": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/",
+              "published_at": "2027-01-02T03:20:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Quanta Services' $63.7 Billion Backlog, Explained",
-              "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
-              "published_at": "2027-01-01T01:57:01+00:00",
+              "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+              "url": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026",
+              "published_at": "2027-01-02T02:17:00+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
-              "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
-              "published_at": "2027-01-01T01:57:01+00:00",
+              "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+              "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
+              "published_at": "2027-01-02T01:41:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Why JetBlue Stock Dived by Almost 14% Today",
-              "url": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
-              "published_at": "2027-01-01T01:30:35+00:00",
+              "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+              "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/",
+              "published_at": "2027-01-02T00:28:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -154,7 +154,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 14.673559,
+        "pe": 14.484426,
         "forward_pe": 8.10366,
         "pb": 12.168382,
         "roe": 1.17364,
@@ -196,7 +196,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 21.828617,
+        "pe": 21.810984,
         "forward_pe": 24.701431,
         "pb": 4.7574744,
         "roe": 0.27416,
@@ -238,7 +238,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 14.686685,
+        "pe": 14.70204,
         "forward_pe": 18.184593,
         "pb": 5.242702,
         "roe": 0.44286,
@@ -267,30 +267,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html",
-              "published_at": "2026-12-31T23:13:31+00:00",
+              "title": "Hochul gives OpenAI, Google and Musk\u2019s SpaceX 72 hours to report AI disasters\u2014but most of the law\u2019s triggers require the damage to be done first",
+              "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+              "published_at": "2027-01-01T22:37:00+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Anthropic's privacy problem just hit Wall Street",
-              "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
-              "published_at": "2026-12-31T22:07:29+00:00",
+              "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html",
+              "published_at": "2027-01-01T21:07:55+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
-              "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html",
-              "published_at": "2026-12-31T21:28:12+00:00",
+              "title": "Opinion: \u201cMeta Could Benefit From an AI Bust,\u201d per Dan Niles. Here Are His Other 2027 Picks",
+              "url": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp",
+              "published_at": "2027-01-01T21:05:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
-              "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
-              "published_at": "2026-12-31T21:20:27+00:00",
+              "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html",
+              "published_at": "2027-01-01T20:07:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -319,7 +319,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 23.989424,
-        "forward_pe": 19.774527,
+        "forward_pe": 19.774183,
         "pb": 6.5980086,
         "roe": 0.32264,
         "margin": 0.31145,
@@ -389,30 +389,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
-              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
-              "published_at": "2027-01-01T02:30:05+00:00",
+              "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
+              "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq",
+              "published_at": "2027-01-01T18:36:24+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Chips as Nvidia Pushes Back. That\u2019s More OpenAI Risk for Broadcom",
-              "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw",
-              "published_at": "2026-12-31T21:20:25+00:00",
+              "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+              "url": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
+              "published_at": "2027-01-01T18:32:37+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html",
-              "published_at": "2026-12-31T21:08:35+00:00",
+              "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+              "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr",
+              "published_at": "2027-01-01T17:07:15+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
-              "published_at": "2026-12-31T21:07:56+00:00",
+              "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk. NVDA Sank 27% in 2026. Here\u2019s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+              "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/",
+              "published_at": "2027-01-01T17:05:45+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -441,7 +441,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 41.552094,
-        "forward_pe": 12.55658,
+        "forward_pe": 12.566418,
         "pb": 16.4526,
         "roe": 0.46925,
         "margin": 0.42679,
@@ -460,7 +460,7 @@
         "reasons": [
           "RSI(14): 80",
           "13.7% below one-year closing high",
-          "Forward/trailing P/E: 180.5",
+          "Forward/trailing P/E: 180.1",
           "Above 50-day average"
         ],
         "rsi": 79.9,
@@ -482,8 +482,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 428.56042,
-        "forward_pe": 180.52501,
+        "pe": 433.32224,
+        "forward_pe": 180.13478,
         "pb": 17.265362,
         "roe": 0.03844,
         "margin": 0.031070001,
@@ -524,7 +524,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 12.930538,
+        "pe": 12.805789,
         "forward_pe": 11.924739,
         "pb": 2.307611,
         "roe": 0.18013,
@@ -566,8 +566,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 34.878716,
-        "forward_pe": 25.319157,
+        "pe": 35.246754,
+        "forward_pe": 25.345861,
         "pb": 22.655605,
         "roe": 0.63507,
         "margin": 0.51203996,
@@ -608,7 +608,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 19.948719,
+        "pe": 19.982876,
         "forward_pe": 14.813292,
         "pb": 3.1977859,
         "roe": 0.15773,
@@ -693,7 +693,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 34.725273,
-        "forward_pe": 28.618597,
+        "forward_pe": 28.624174,
         "pb": 85.70321,
         "roe": 2.31366,
         "margin": 0.46732,
@@ -734,7 +734,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 47.96396,
+        "pe": 46.978107,
         "forward_pe": 41.94693,
         "pb": 19.550915,
         "roe": 0.35958,
@@ -776,8 +776,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 22.541225,
-        "forward_pe": 20.434147,
+        "pe": 22.2125,
+        "forward_pe": 20.418793,
         "pb": 17.60374,
         "roe": 0.94803,
         "margin": 0.08375,
@@ -860,7 +860,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 39.130898,
+        "pe": 39.01214,
         "forward_pe": 22.862402,
         "pb": 7.590493,
         "roe": 0.20018,
@@ -973,6 +973,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "GTN or NFLX: Which Is the Better Value Stock Right Now?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/gtn-nflx-better-value-stock-154002669.html",
+              "published_at": "2027-01-01T15:40:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
+              "url": "https://247wallst.com/investing/2027/01/01/jim-cramer-warns-that-passive-investing-can-punish-great-companies-for-problems-they-dont-have/",
+              "published_at": "2027-01-01T11:17:33+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Own Netflix Stock? Watch Its Slowing Sales Growth",
               "url": "https://www.trefis.com/stock/nflx/articles/640756/own-netflix-stock-watch-its-slowing-sales-growth/2026-12-31",
               "published_at": "2026-12-31T20:15:06+00:00",
@@ -983,20 +997,6 @@
               "title": "Netflix Stock At Half Off Was Never The Bottom",
               "url": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31",
               "published_at": "2026-12-31T19:10:02+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Michael Burry Is Worried About Growth at Netflix, But Its Fundamentals Remain Solid",
-              "url": "https://www.barchart.com/story/news/9493638/michael-burry-is-worried-about-growth-at-netflix-but-its-fundamentals-remain-solid",
-              "published_at": "2026-12-31T14:00:04+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-smashes-37-nfl-record-132827035.html",
-              "published_at": "2026-12-31T13:28:27+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1024,7 +1024,7 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 17.965418,
+        "pe": 18.017342,
         "forward_pe": 16.586845,
         "pb": 8.740886,
         "roe": 0.53463,
@@ -1053,30 +1053,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Chips as Nvidia Pushes Back. That\u2019s More OpenAI Risk for Broadcom",
-              "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw",
-              "published_at": "2026-12-31T21:20:25+00:00",
+              "title": "PFF Charges 0.45% and Yields About 6.4%. Global X\u2019s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+              "url": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/",
+              "published_at": "2027-01-01T22:33:29+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Big Tech\u2019s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
-              "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/",
-              "published_at": "2026-12-31T19:02:05+00:00",
+              "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+              "url": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/",
+              "published_at": "2027-01-01T19:20:03+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "In 2028, Anthropic \u201cWill Be Broadcom\u2019s Largest Customer,\u201d per Gil Luria. Broadcom\u2019s Growth Now Rides on Two AI Labs",
-              "url": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq",
-              "published_at": "2026-12-31T18:26:59+00:00",
+              "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+              "url": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
+              "published_at": "2027-01-01T18:32:37+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Broadcom\u2019s Reported $15.7B Oracle Deal Locks Out Nvidia\u2014Buy the Custom Silicon Breakout",
-              "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/",
-              "published_at": "2026-12-31T17:55:08+00:00",
+              "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+              "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr",
+              "published_at": "2027-01-01T17:07:15+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1104,7 +1104,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 19.344948,
+        "pe": 18.948805,
         "forward_pe": 10.216757,
         "pb": 4.5693593,
         "roe": 0.31636,
@@ -1189,7 +1189,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 99.65171,
-        "forward_pe": 26.418919,
+        "forward_pe": 26.437248,
         "pb": 11.183664,
         "roe": 0.1196,
         "margin": 0.16769,
@@ -1259,6 +1259,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Elon Musk\u2019s Grok Predicts Dogecoin\u2019s Price if Bitcoin Hits $100,000",
+              "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/",
+              "published_at": "2027-01-01T22:02:08+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
+              "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-bitcoin-reclaim-its-2-trillion-valuation-in-2027/",
+              "published_at": "2027-01-01T20:41:14+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle",
               "url": "https://247wallst.com/investing/cryptocurrency/2026/12/31/claude-predicts-how-much-bitcoin-could-gain-in-the-next-halving-cycle/",
               "published_at": "2026-12-31T20:56:45+00:00",
@@ -1269,20 +1283,6 @@
               "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here\u2019s How",
               "url": "https://www.tikr.com/blog/94-upside-for-sk-hynix-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261231-qw6jr84g",
               "published_at": "2026-12-31T17:51:16+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 \u2014 and names sectors to buy instead",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sees-1-6-143000155.html",
-              "published_at": "2026-12-31T14:30:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Citi Cut Its Bank of America Target to $57. It Still Sees 22% Upside",
-              "url": "https://www.tikr.com/blog/citi-cut-its-bank-of-america-target-to-57-it-still-sees-22-upside?ref=yahoofinance&tlnk=yf-261231-9fj392hp",
-              "published_at": "2026-12-31T14:03:49+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1352,8 +1352,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 27.343107,
-        "forward_pe": 26.386389,
+        "pe": 27.504423,
+        "forward_pe": 26.445513,
         "pb": 10.733279,
         "roe": 0.40592998,
         "margin": 0.28654,
@@ -1394,7 +1394,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 17.451128,
+        "pe": 17.516981,
         "forward_pe": 16.281834,
         "pb": 8.521079,
         "roe": 0.52187,
@@ -1423,30 +1423,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html",
-              "published_at": "2026-12-31T21:45:04+00:00",
+              "title": "If I Were Entering 2027 in My 60s, I\u2019d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+              "url": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/",
+              "published_at": "2027-01-01T22:53:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "What Are the Dogs of the Dow for 2027?",
-              "url": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
-              "published_at": "2026-12-31T21:38:42+00:00",
+              "title": "The Dow\u2019s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+              "url": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/",
+              "published_at": "2027-01-01T19:32:54+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
-              "published_at": "2026-12-31T19:15:00+00:00",
+              "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon",
+              "url": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
+              "published_at": "2027-01-01T14:20:35+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
-              "published_at": "2026-12-31T17:39:25+00:00",
+              "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?",
+              "url": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html",
+              "published_at": "2027-01-01T14:09:06+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1474,8 +1474,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 15.541396,
-        "forward_pe": 13.281945,
+        "pe": 15.849485,
+        "forward_pe": 13.281938,
         "pb": 2.167565,
         "roe": 0.13853,
         "margin": 0.11873999,
@@ -1494,7 +1494,7 @@
         "reasons": [
           "RSI(14): 46",
           "11.1% below one-year closing high",
-          "Forward/trailing P/E: 15.3",
+          "Forward/trailing P/E: 15.5",
           "Below 50-day average"
         ],
         "rsi": 45.8,
@@ -1516,8 +1516,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 137.39,
-        "forward_pe": 15.325205,
+        "pe": 138.77777,
+        "forward_pe": 15.494267,
         "pb": 7.549316,
         "roe": 0.05057,
         "margin": 0.03641,
@@ -1713,30 +1713,30 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Starbucks makes a surprising move beyond coffee in 2027",
+              "url": "https://www.thestreet.com/restaurants/starbucks-menu-changes-beyond-coffee-2027",
+              "published_at": "2027-01-02T02:37:00+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Hercules Capital or McDonalds: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
+              "url": "https://www.tikr.com/blog/hercules-capital-or-mcdonalds-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-2fc73g42",
+              "published_at": "2027-01-01T17:21:28+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Here is What to Know Beyond Why McDonald's Corporation (MCD) is a Trending Stock",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-mcdonalds-corporation-130005275.html",
+              "published_at": "2027-01-01T13:00:05+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "What Are the Dogs of the Dow for 2027?",
               "url": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
               "published_at": "2026-12-31T21:38:42+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Better Dividend Stock for Retirees: Watermark Utilities vs. McDonald\u2019s",
-              "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-watermark-utilities-vs-mcdonalds?ref=yahoofinancedividend&tlnk=yf-261231-6rm24cc9",
-              "published_at": "2026-12-31T21:07:51+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "McDonald's Stock Flashes Bullish Signal After 25% Recovery",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-stock-flashes-bullish-signal-155032848.html",
-              "published_at": "2026-12-31T15:50:32+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
-              "url": "https://www.trefis.com/stock/sbux/articles/640408/starbucks-owners-need-time-100-000-once-fell-to-18-000/2026-12-30",
-              "published_at": "2026-12-31T11:00:20+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -1764,7 +1764,7 @@
       "entry_score": 80,
       "coverage": 10,
       "metrics": {
-        "pe": 22.846395,
+        "pe": 22.828321,
         "forward_pe": 21.179846,
         "pb": -593.72424,
         "roe": null,
@@ -1849,7 +1849,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 37.99367,
-        "forward_pe": 25.924837,
+        "forward_pe": 25.927946,
         "pb": 4.8739824,
         "roe": 0.13379,
         "margin": 0.14935,
@@ -1890,7 +1890,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 41.513206,
+        "pe": 41.048508,
         "forward_pe": 18.547024,
         "pb": 3.7339625,
         "roe": 0.09137999,
@@ -1932,7 +1932,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 37.220474,
+        "pe": 36.78599,
         "forward_pe": 24.200422,
         "pb": 13.512149,
         "roe": 0.39723998,
@@ -1947,7 +1947,7 @@
     },
     {
       "opportunity": {
-        "score": 83,
+        "score": 84,
         "label": "Worth Watching",
         "reasons": [
           "RSI(14): 56",
@@ -1960,6 +1960,13 @@
         "news": {
           "status": "checked",
           "headlines": [
+            {
+              "title": "Can QUALCOMM (QCOM) Stay Cheap As Cash Flow Faces Export Risk?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stay-cheap-cash-150732325.html",
+              "published_at": "2027-01-01T15:07:32+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
             {
               "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
               "url": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w",
@@ -1978,13 +1985,6 @@
               "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
               "url": "https://247wallst.com/investing/2026/12/31/inflation-protected-treasuries-now-yield-more-than-ibm-and-qualcomm-before-inflation-is-even-factored-in/",
               "published_at": "2026-12-31T15:47:35+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/",
-              "published_at": "2026-12-31T15:33:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2013,7 +2013,7 @@
       "coverage": 11,
       "metrics": {
         "pe": 12.462993,
-        "forward_pe": 13.034637,
+        "forward_pe": 12.968944,
         "pb": 5.581297,
         "roe": 0.52814996,
         "margin": 0.31605,
@@ -2097,7 +2097,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 15.65111,
-        "forward_pe": 10.6168165,
+        "forward_pe": 10.626097,
         "pb": 3.989525,
         "roe": 0.25641,
         "margin": 0.21969,
@@ -2180,8 +2180,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 34.335293,
-        "forward_pe": 13.255004,
+        "pe": 35.16265,
+        "forward_pe": 13.255304,
         "pb": 4.3036203,
         "roe": 0.123339996,
         "margin": 0.061300002,
@@ -2222,8 +2222,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 145.2,
-        "forward_pe": 82.00514,
+        "pe": 138.51315,
+        "forward_pe": 82.04509,
         "pb": 45.170567,
         "roe": 0.40907001,
         "margin": 0.50343,
@@ -2264,7 +2264,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 918.1607,
+        "pe": 902.0526,
         "forward_pe": 104.33179,
         "pb": 14.690571,
         "roe": 0.02438,
@@ -2307,7 +2307,7 @@
       "coverage": 11,
       "metrics": {
         "pe": 2246.4167,
-        "forward_pe": 162.42091,
+        "forward_pe": 162.38474,
         "pb": 46.987976,
         "roe": 0.02327,
         "margin": 0.01682,
@@ -2335,30 +2335,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Unless US Buyers Replace China, Memory Could \u201cEnd Up in a Down Cycle,\u201d per Matt Bryson. Micron Isn\u2019t Immune",
-              "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w",
-              "published_at": "2026-12-31T22:36:28+00:00",
+              "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+              "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
+              "published_at": "2027-01-02T01:41:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "These Were the Hottest S&P 500 Stocks of 2026",
-              "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026",
-              "published_at": "2026-12-31T21:57:36+00:00",
+              "title": "Micron\u2019s $250 Billion US Build \u201cWill Create 90,000 Plus Jobs,\u201d Says Its CEO. Washington Has Reason to Protect Its Margins",
+              "url": "https://www.tikr.com/blog/microns-250-billion-us-build-will-create-90000-plus-jobs-says-its-ceo-washington-has-reason-to-protect-its-margins?ref=yahoofinance&tlnk=yf-270101-7r5wp9g2",
+              "published_at": "2027-01-01T18:50:20+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
-              "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today",
-              "published_at": "2026-12-31T21:09:15+00:00",
+              "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+              "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/",
+              "published_at": "2027-01-01T18:50:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
-              "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg",
-              "published_at": "2026-12-31T18:51:23+00:00",
+              "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
+              "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq",
+              "published_at": "2027-01-01T18:36:24+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2386,7 +2386,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 6.2983236,
+        "pe": 6.1341333,
         "forward_pe": 3.2688854,
         "pb": 4.190267,
         "roe": 1.04476,
@@ -2406,7 +2406,7 @@
         "reasons": [
           "RSI(14): 47",
           "60.1% below one-year closing high",
-          "Forward/trailing P/E: 14.1",
+          "Forward/trailing P/E: 14.2",
           "Below 50-day average"
         ],
         "rsi": 46.8,
@@ -2467,7 +2467,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 25.676601,
-        "forward_pe": 14.063227,
+        "forward_pe": 14.166453,
         "pb": 15.474223,
         "roe": 0.7012,
         "margin": 0.3234,
@@ -2495,6 +2495,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Memory Makers\u2019 Gains \u201cExceed the Total Market Cap Creation of Anthropic,\u201d per Chamath Palihapitiya. Micron\u2019s Profits Back Him Up",
+              "url": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv",
+              "published_at": "2027-01-01T18:06:24+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Micron Dropped \u201cOn Track\u201d for Its Second Idaho Fab, per SemiAnalysis. That\u2019s Good News for Micron\u2019s Margins",
+              "url": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6",
+              "published_at": "2027-01-01T14:50:37+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown",
               "url": "https://247wallst.com/investing/2026/12/31/my-2027-semiconductor-equipment-forecast-the-59-billion-surge-before-the-memory-slowdown/",
               "published_at": "2026-12-31T18:08:22+00:00",
@@ -2505,20 +2519,6 @@
               "title": "Applied Materials Stock Halved Despite A Record Quarter",
               "url": "https://www.trefis.com/stock/amat/articles/640767/applied-materials-stock-halved-despite-a-record-quarter/2026-12-31",
               "published_at": "2026-12-31T16:00:15+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
-              "url": "https://www.tikr.com/blog/lam-research-is-up-3-in-2026-and-asml-41-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-6r92q5qp",
-              "published_at": "2026-12-31T14:09:52+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Applied Materials vs. ASML: Which Chip Hardware Stock Is a Better Buy for 2027?",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/31/applied-materials-vs-asml-which-chip-hardware-stock-is-a-better-buy-for-2027/",
-              "published_at": "2026-12-31T13:49:48+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -2546,7 +2546,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 23.177326,
+        "pe": 22.681458,
         "forward_pe": 11.5441,
         "pb": 8.661864,
         "roe": 0.4337,
@@ -2588,7 +2588,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 33.64411,
+        "pe": 33.310173,
         "forward_pe": 19.044756,
         "pb": 26.821178,
         "roe": 0.91382,
@@ -2673,7 +2673,7 @@
       "coverage": 10,
       "metrics": {
         "pe": 47.832577,
-        "forward_pe": 28.363295,
+        "forward_pe": 28.376696,
         "pb": -15.714285,
         "roe": null,
         "margin": 0.06665,
@@ -2687,12 +2687,12 @@
     },
     {
       "opportunity": {
-        "score": 57,
+        "score": 56,
         "label": "Wait / Higher Risk",
         "reasons": [
           "RSI(14): 39",
           "49.2% below one-year closing high",
-          "Forward/trailing P/E: 25.3",
+          "Forward/trailing P/E: 26.2",
           "Below 50-day average"
         ],
         "rsi": 38.6,
@@ -2704,18 +2704,18 @@
       "price": 32.439998626708984,
       "as_of": "2026-12-31",
       "scores": {
-        "value": 56,
+        "value": 55,
         "growth": 12,
-        "income": 59,
+        "income": 54,
         "speculative": 17
       },
       "risk_score": 39,
       "risk": "Moderate",
       "entry_score": 25,
-      "coverage": 11,
+      "coverage": 12,
       "metrics": {
-        "pe": 18.224718,
-        "forward_pe": 25.306778,
+        "pe": 16.984293,
+        "forward_pe": 26.194454,
         "pb": 3.100449,
         "roe": 0.19188999,
         "margin": 0.063930005,
@@ -2756,7 +2756,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 17.844799,
+        "pe": 18.087585,
         "forward_pe": 16.875116,
         "pb": -18.622833,
         "roe": null,
@@ -2818,7 +2818,7 @@
         "reasons": [
           "RSI(14): 53",
           "30.1% below one-year closing high",
-          "Forward/trailing P/E: 10.8",
+          "Forward/trailing P/E: 10.7",
           "Below 50-day average"
         ],
         "rsi": 52.9,
@@ -2841,7 +2841,7 @@
       "coverage": 11,
       "metrics": {
         "pe": 11.459669,
-        "forward_pe": 10.757104,
+        "forward_pe": 10.744364,
         "pb": 2.1721487,
         "roe": 0.17712,
         "margin": 0.31208,
@@ -2911,6 +2911,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
+              "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-5000-in-avalanche-or-solana-become-25000-by-2030/",
+              "published_at": "2027-01-02T01:41:51+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+              "url": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+              "published_at": "2027-01-01T06:42:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
               "url": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/",
               "published_at": "2026-12-31T05:24:01+00:00",
@@ -2921,20 +2935,6 @@
               "title": "A Bank Of America Recovery Once Took 13 Years",
               "url": "https://www.trefis.com/stock/bac/articles/640401/a-bank-of-america-recovery-once-took-13-years/2026-12-30",
               "published_at": "2026-12-30T18:45:05+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "What\u2019s Your New Year\u2019s Resolution?",
-              "url": "https://www.thedailyupside.com/advisor/industry-news/whats-your-new-years-resolution/",
-              "published_at": "2026-12-29T05:03:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Here's How Much You'd Need in Schwab's Dividend ETF to Collect $500 a Month. It's About $40,000 More Than a Year Ago.",
-              "url": "https://www.fool.com/investing/2026/12/28/here-s-how-much-you-d-need-in-schwab-s-dividend-etf-to-collect-usd500-a-month-it-s-about-usd40-000-more-than-a-year-ago/",
-              "published_at": "2026-12-28T22:58:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -3004,7 +3004,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 25.545557,
+        "pe": 25.150045,
         "forward_pe": 17.19181,
         "pb": 2.9377863,
         "roe": 0.11607,
@@ -3024,7 +3024,7 @@
         "reasons": [
           "RSI(14): 55",
           "8.9% below one-year closing high",
-          "Forward/trailing P/E: 23.1",
+          "Forward/trailing P/E: 23.3",
           "Above 50-day average"
         ],
         "rsi": 55.4,
@@ -3036,7 +3036,7 @@
       "price": 466.760009765625,
       "as_of": "2026-12-31",
       "scores": {
-        "value": 63,
+        "value": 62,
         "growth": 45,
         "income": 30,
         "speculative": 32
@@ -3047,7 +3047,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 27.882915,
-        "forward_pe": 23.13577,
+        "forward_pe": 23.255108,
         "pb": 6.8652287,
         "roe": 0.17875999,
         "margin": 0.30602,
@@ -3088,7 +3088,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 24.65295,
+        "pe": 24.485014,
         "forward_pe": 20.118322,
         "pb": 3.3541114,
         "roe": 0.14399,
@@ -3130,8 +3130,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 26.070852,
-        "forward_pe": 24.451134,
+        "pe": 26.540983,
+        "forward_pe": 24.45538,
         "pb": 4.3574214,
         "roe": 0.16131,
         "margin": 0.63482,
@@ -3172,7 +3172,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 10.227723,
+        "pe": 10.048638,
         "forward_pe": 8.797225,
         "pb": 1.3499385,
         "roe": 0.12843001,
@@ -3187,12 +3187,12 @@
     },
     {
       "opportunity": {
-        "score": 60,
-        "label": "Worth Watching",
+        "score": 59,
+        "label": "Wait / Higher Risk",
         "reasons": [
           "RSI(14): 33",
           "13.0% below one-year closing high",
-          "Forward/trailing P/E: 9.0",
+          "Forward/trailing P/E: 9.2",
           "Below 50-day average"
         ],
         "rsi": 32.9,
@@ -3204,7 +3204,7 @@
       "price": 26.40999984741211,
       "as_of": "2026-12-31",
       "scores": {
-        "value": 67,
+        "value": 66,
         "growth": 12,
         "income": 64,
         "speculative": 20
@@ -3214,8 +3214,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 38.275364,
-        "forward_pe": 8.969874,
+        "pe": 37.728573,
+        "forward_pe": 9.1723995,
         "pb": 1.6914307,
         "roe": 0.04468,
         "margin": 0.06339,
@@ -3340,8 +3340,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 17.945736,
-        "forward_pe": 14.683006,
+        "pe": 17.807693,
+        "forward_pe": 14.672119,
         "pb": 2.4025738,
         "roe": 0.13909,
         "margin": 0.17548999,
@@ -3486,7 +3486,7 @@
         "reasons": [
           "RSI(14): 55",
           "5.3% below one-year closing high",
-          "Forward/trailing P/E: 18.9",
+          "Forward/trailing P/E: 18.8",
           "Above 50-day average"
         ],
         "rsi": 55.1,
@@ -3508,8 +3508,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 22.523996,
-        "forward_pe": 18.877462,
+        "pe": 22.332031,
+        "forward_pe": 18.813702,
         "pb": 14.373514,
         "roe": 0.8019,
         "margin": 0.082320005,
@@ -3537,6 +3537,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+              "url": "https://www.fool.com/investing/2027/01/01/heres-what-10000-split-across-lockheed-martin-rtx-and-northrop-grumman-could-be-worth-by-2035/",
+              "published_at": "2027-01-01T14:20:02+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Lockheed Martin Stock: Should You Sell It Now?",
+              "url": "https://www.trefis.com/stock/lmt/articles/640908/lockheed-martin-stock-should-you-sell-it-now/2026-12-31",
+              "published_at": "2027-01-01T13:25:19+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "How Raised 2026 Guidance At Northrop Grumman Stock Has Changed Its Investment Story",
               "url": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-guidance-northrop-grumman-121026883.html",
               "published_at": "2026-12-31T12:10:26+00:00",
@@ -3547,20 +3561,6 @@
               "title": "Can Redwire's ESA Selection Expand Its In-Orbit Servicing Business?",
               "url": "https://finance.yahoo.com/technology/articles/redwires-esa-selection-expand-orbit-113300041.html",
               "published_at": "2026-12-31T11:33:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Can RTX's $53M Expansion Scale Its Advanced Radar Production?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-53m-expansion-scale-advanced-113000417.html",
-              "published_at": "2026-12-31T11:30:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Northrop Grumman (NOC) Stock May Be Fairly Priced Following Lunar Base News",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-noc-stock-may-110709106.html",
-              "published_at": "2026-12-31T11:07:09+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -3588,8 +3588,8 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 18.043089,
-        "forward_pe": 19.58646,
+        "pe": 18.504417,
+        "forward_pe": 19.57104,
         "pb": 4.4575734,
         "roe": 0.26073998,
         "margin": 0.103690006,
@@ -3630,7 +3630,7 @@
       "entry_score": 25,
       "coverage": 10,
       "metrics": {
-        "pe": 16.577684,
+        "pe": 16.406605,
         "forward_pe": 76.81603,
         "pb": 19.246973,
         "roe": null,
@@ -3659,6 +3659,13 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon",
+              "url": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
+              "published_at": "2027-01-01T14:20:35+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group",
               "url": "https://finance.yahoo.com/energy/articles/bp-conocophillips-rejoin-u-west-161954635.html",
               "published_at": "2026-12-31T16:19:54+00:00",
@@ -3676,13 +3683,6 @@
               "title": "Oil Price Risk Puts EOG Resources Stock And Energy Peers Back In Focus",
               "url": "https://finance.yahoo.com/energy/articles/oil-price-risk-puts-eog-151038069.html",
               "published_at": "2026-12-31T15:10:38+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "These 3 Energy Stocks Keep Raising Their Dividends and One Did It Twice in 2026",
-              "url": "https://247wallst.com/investing/2026/12/30/these-3-energy-stocks-keep-raising-their-dividends-and-one-did-it-twice-in-2026/",
-              "published_at": "2026-12-30T19:47:46+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -3710,7 +3710,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 14.373196,
+        "pe": 14.691254,
         "forward_pe": 12.592681,
         "pb": 2.4979396,
         "roe": 0.17656,
@@ -3752,8 +3752,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 22.645632,
-        "forward_pe": 15.155158,
+        "pe": 21.901407,
+        "forward_pe": 15.220179,
         "pb": 2.6432092,
         "roe": 0.1166,
         "margin": 0.08396,
@@ -3794,7 +3794,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 9.4490185,
+        "pe": 9.632021,
         "forward_pe": 8.998273,
         "pb": 2.3435535,
         "roe": 0.25829,
@@ -3878,7 +3878,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 21.343317,
+        "pe": 21.148401,
         "forward_pe": 18.697794,
         "pb": 2.564365,
         "roe": 0.11897001,
@@ -3920,7 +3920,7 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 18.60615,
+        "pe": 18.63343,
         "forward_pe": 17.705353,
         "pb": 1.8219616,
         "roe": 0.10099,
@@ -3962,8 +3962,8 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 14.819819,
-        "forward_pe": 18.823147,
+        "pe": 14.740144,
+        "forward_pe": 18.82444,
         "pb": 2.805061,
         "roe": 0.14064,
         "margin": 0.40370998,
@@ -4005,7 +4005,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 20.223856,
-        "forward_pe": 17.905375,
+        "forward_pe": 17.913898,
         "pb": 2.0562532,
         "roe": 0.10601,
         "margin": 0.14213,
@@ -4108,7 +4108,7 @@
         "reasons": [
           "RSI(14): 58",
           "2.2% below one-year closing high",
-          "Forward/trailing P/E: 31.3",
+          "Forward/trailing P/E: 31.2",
           "Above 50-day average"
         ],
         "rsi": 58.5,
@@ -4131,7 +4131,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 34.632965,
-        "forward_pe": 31.254726,
+        "forward_pe": 31.245314,
         "pb": 6.2317758,
         "roe": 0.1848,
         "margin": 0.12919,
@@ -4299,7 +4299,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 40.756462,
-        "forward_pe": 31.720919,
+        "forward_pe": 31.70618,
         "pb": 8.060055,
         "roe": 0.20767,
         "margin": 0.119890004,
@@ -4313,12 +4313,12 @@
     },
     {
       "opportunity": {
-        "score": 58,
+        "score": 59,
         "label": "Wait / Higher Risk",
         "reasons": [
           "RSI(14): 39",
           "12.2% below one-year closing high",
-          "Forward/trailing P/E: 16.1",
+          "Forward/trailing P/E: 16.0",
           "Below 50-day average"
         ],
         "rsi": 38.8,
@@ -4340,8 +4340,8 @@
       "entry_score": 50,
       "coverage": 12,
       "metrics": {
-        "pe": 14.268182,
-        "forward_pe": 16.063118,
+        "pe": 14.586431,
+        "forward_pe": 16.049437,
         "pb": 3.8687174,
         "roe": 0.29018998,
         "margin": 0.04488,
@@ -4553,7 +4553,7 @@
       "coverage": 12,
       "metrics": {
         "pe": 94.31579,
-        "forward_pe": 13.265353,
+        "forward_pe": 13.315921,
         "pb": 1.8915923,
         "roe": 0.02021,
         "margin": 0.01798,
@@ -4572,7 +4572,7 @@
         "reasons": [
           "RSI(14): 42",
           "63.1% below one-year closing high",
-          "Forward/trailing P/E: 42.2",
+          "Forward/trailing P/E: 41.5",
           "Below 50-day average"
         ],
         "rsi": 42.1,
@@ -4595,7 +4595,7 @@
       "coverage": 11,
       "metrics": {
         "pe": null,
-        "forward_pe": 42.186028,
+        "forward_pe": 41.511208,
         "pb": 1.7940098,
         "roe": -0.046830002,
         "margin": -0.12894,
@@ -4636,7 +4636,7 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 32.388885,
+        "pe": 32.23963,
         "forward_pe": 22.131678,
         "pb": 6.3027024,
         "roe": 0.21452999,
@@ -4715,7 +4715,7 @@
       "entry_score": 80,
       "coverage": 12,
       "metrics": {
-        "pe": 108.24528,
+        "pe": 105.58896,
         "forward_pe": 69.84615,
         "pb": 17.365553,
         "roe": 0.16833,
@@ -4800,7 +4800,7 @@
       "entry_score": 55,
       "coverage": 12,
       "metrics": {
-        "pe": 278.79166,
+        "pe": 274.9726,
         "forward_pe": 62.76716,
         "pb": 15.367477,
         "roe": 0.06426,
@@ -4820,7 +4820,7 @@
         "reasons": [
           "RSI(14): 75",
           "1.6% below one-year closing high",
-          "Forward/trailing P/E: 219.6",
+          "Forward/trailing P/E: 211.4",
           "Above 50-day average",
           "Elevated model risk"
         ],
@@ -4844,7 +4844,7 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": 219.58096,
+        "forward_pe": 211.42078,
         "pb": 100.36928,
         "roe": -0.17003,
         "margin": -0.087469995,
@@ -4885,7 +4885,7 @@
       "entry_score": 25,
       "coverage": 11,
       "metrics": {
-        "pe": 191.64626,
+        "pe": 189.07382,
         "forward_pe": 34.47145,
         "pb": 7.6388283,
         "roe": 0.04158,
@@ -4928,7 +4928,7 @@
       "coverage": 11,
       "metrics": {
         "pe": 22.999998,
-        "forward_pe": 14.094079,
+        "forward_pe": 14.061336,
         "pb": 1.4521868,
         "roe": 0.07351,
         "margin": 0.15745,
@@ -4957,30 +4957,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Xpeng Motors Has Ambitious Plans for 2027 That Make XPEV Stock Worth the Risk",
-              "url": "https://www.barchart.com/story/news/9498725/xpeng-motors-has-ambitious-plans-for-2027-that-make-xpev-stock-worth-the-risk",
-              "published_at": "2026-12-31T21:16:50+00:00",
+              "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+              "url": "https://www.tikr.com/blog/rivian-lost-35-in-2026-now-its-q4-deliveries-have-to-beat-a-record-by-31?ref=yahoofinance&tlnk=yf-270101-4x683499",
+              "published_at": "2027-01-01T16:42:49+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
-              "url": "https://247wallst.com/investing/2026/12/31/the-road-ahead-for-uber-stock-looks-more-interesting-than-ever/",
-              "published_at": "2026-12-31T18:04:37+00:00",
+              "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027\u2019s First Test",
+              "url": "https://www.tikr.com/blog/lucid-lost-75-in-2026-its-q4-delivery-report-is-2027s-first-test?ref=yahoofinance&tlnk=yf-270101-wg32rj47",
+              "published_at": "2027-01-01T16:08:12+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Rivian Is Betting on Technology Tesla Has Long Dismissed. Here's Why.",
-              "url": "https://www.fool.com/investing/2026/12/31/rivian-is-betting-on-technology-tesla-has-long-dismissed-here-s-why/",
-              "published_at": "2026-12-31T16:35:02+00:00",
+              "title": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report. What Will It Take to Get LCID Stock Back to $3.50?",
+              "url": "https://247wallst.com/investing/2027/01/01/lucid-tumbled-73-in-2026-ahead-of-its-fourth-quarter-delivery-report-what-will-it-take-to-get-lcid-stock-back-to-3-50/",
+              "published_at": "2027-01-01T16:05:44+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Rivian Just Gave Investors 12,000 Reasons to Be Optimistic",
-              "url": "https://www.fool.com/investing/2026/12/31/rivian-just-gave-investors-12-000-reasons-to-be-optimistic/",
-              "published_at": "2026-12-31T15:05:02+00:00",
+              "title": "Rivian's Gift That Keeps on Giving -- Until It Doesn't",
+              "url": "https://www.fool.com/investing/2027/01/01/rivians-gift-that-keeps-on-giving-until-it-doesnt/",
+              "published_at": "2027-01-01T15:05:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -5082,30 +5082,30 @@
           "status": "checked",
           "headlines": [
             {
-              "title": "Here's Why IonQ, Inc. (IONQ) Fell More Than Broader Market",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ionq-inc-ionq-215003837.html",
-              "published_at": "2026-12-31T21:50:03+00:00",
+              "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+              "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+              "published_at": "2027-01-01T21:35:01+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "IonQ\u2019s Index Inclusion Is Not Why I\u2019m Bullish on the Stock",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html",
-              "published_at": "2026-12-31T20:07:18+00:00",
+              "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+              "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/",
+              "published_at": "2027-01-01T19:50:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "D-Wave Quantum Is Down 5% Today and 68% in 2026 as Quantum Stocks Cool. What Will It Take to Get QBTS Stock Back to $10?",
-              "url": "https://247wallst.com/investing/2026/12/31/d-wave-quantum-is-down-5-today-and-68-in-2026-as-quantum-stocks-cool-what-will-it-take-to-get-qbts-stock-back-to-10/",
-              "published_at": "2026-12-31T16:52:45+00:00",
+              "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+              "url": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune/",
+              "published_at": "2027-01-01T17:20:02+00:00",
               "risk": false,
               "sentiment": "neutral"
             },
             {
-              "title": "Prediction: IonQ\u2019s $1.2 Billion Backlog Could Change Its Growth Story",
-              "url": "https://247wallst.com/investing/2026/12/31/prediction-ionqs-1-2-billion-backlog-could-change-its-growth-story/",
-              "published_at": "2026-12-31T16:03:57+00:00",
+              "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
+              "url": "https://www.fool.com/investing/2027/01/01/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-instead/",
+              "published_at": "2027-01-01T05:20:03+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -5195,7 +5195,7 @@
         "reasons": [
           "RSI(14): 50",
           "81.3% below one-year closing high",
-          "Forward/trailing P/E: -16.4",
+          "Forward/trailing P/E: -16.5",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
@@ -5219,7 +5219,7 @@
       "coverage": 9,
       "metrics": {
         "pe": null,
-        "forward_pe": -16.363731,
+        "forward_pe": -16.488478,
         "pb": 4.3227715,
         "roe": -0.43232,
         "margin": 0.0,
@@ -5238,7 +5238,7 @@
         "reasons": [
           "RSI(14): 55",
           "81.7% below one-year closing high",
-          "Forward/trailing P/E: -16.5",
+          "Forward/trailing P/E: -16.3",
           "Below 50-day average",
           "Valuation evidence incomplete"
         ],
@@ -5262,7 +5262,7 @@
       "coverage": 8,
       "metrics": {
         "pe": null,
-        "forward_pe": -16.537876,
+        "forward_pe": -16.292934,
         "pb": 1.0292072,
         "roe": -0.0679,
         "margin": 0.0,
@@ -5431,7 +5431,7 @@
       "entry_score": 25,
       "coverage": 12,
       "metrics": {
-        "pe": 98.18518,
+        "pe": 96.4,
         "forward_pe": 74.4778,
         "pb": 7.2126245,
         "roe": 0.07949,
@@ -5502,6 +5502,20 @@
           "status": "checked",
           "headlines": [
             {
+              "title": "Costco adds a new offer that's actually bad for members",
+              "url": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings",
+              "published_at": "2027-01-01T21:02:43+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
+              "title": "Affirm Fell 12% in 2026 While Revenue Grew 35%. February\u2019s Holiday Report Is the Test",
+              "url": "https://www.tikr.com/blog/affirm-fell-12-in-2026-while-revenue-grew-35-februarys-holiday-report-is-the-test?ref=yahoofinance&tlnk=yf-270101-m675wr2x",
+              "published_at": "2027-01-01T15:50:24+00:00",
+              "risk": false,
+              "sentiment": "neutral"
+            },
+            {
               "title": "5 Top-Ranked Stocks That Are Likely to Deliver an Earnings Beat",
               "url": "https://finance.yahoo.com/markets/stocks/articles/5-top-ranked-stocks-likely-124900283.html",
               "published_at": "2026-12-31T12:49:00+00:00",
@@ -5512,20 +5526,6 @@
               "title": "Can Sezzle's Improving Unit Economics Fuel Earnings Growth in 2027?",
               "url": "https://finance.yahoo.com/markets/stocks/articles/sezzles-improving-unit-economics-fuel-122800861.html",
               "published_at": "2026-12-31T12:28:00+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Affirm Holdings (AFRM) Faces Earnings Focus, Is It Still 31% Below Fair Value?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/affirm-holdings-afrm-faces-earnings-100744594.html",
-              "published_at": "2026-12-31T10:07:44+00:00",
-              "risk": false,
-              "sentiment": "neutral"
-            },
-            {
-              "title": "Affirm (AFRM) Stock Looks Fully Priced On Its 52% Run",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/affirm-afrm-stock-looks-fully-041946202.html",
-              "published_at": "2026-12-31T04:19:46+00:00",
               "risk": false,
               "sentiment": "neutral"
             }
@@ -5586,7 +5586,7 @@
     {
       "name": "Nasdaq Composite",
       "ticker": "^IXIC",
-      "close": 24493.16796875,
+      "close": 24493.169921875,
       "peak": 27599.7890625,
       "drawdown_pct": -11.26,
       "levels": {
@@ -5616,7 +5616,7 @@
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "close": 2621.442138671875,
+      "close": 2621.43994140625,
       "peak": 3068.419921875,
       "drawdown_pct": -14.57,
       "levels": {
@@ -5683,7 +5683,7 @@
       "max_drawdown_pct": -11.61,
       "pullback_pct": 7.15,
       "trend_pct": -1.69,
-      "risk_adjusted": 0.46364990337539064,
+      "risk_adjusted": 0.46365047527385195,
       "score": 52,
       "coverage": 5,
       "entry_score": 44,
@@ -5692,23 +5692,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5730,7 +5723,7 @@
       "max_drawdown_pct": -11.3,
       "pullback_pct": 7.26,
       "trend_pct": -1.67,
-      "risk_adjusted": 0.4757576544728034,
+      "risk_adjusted": 0.475757429149592,
       "score": 70,
       "coverage": 5,
       "entry_score": 53,
@@ -5739,23 +5732,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5777,7 +5763,7 @@
       "max_drawdown_pct": -11.62,
       "pullback_pct": 7.15,
       "trend_pct": -1.68,
-      "risk_adjusted": 0.4570600238325458,
+      "risk_adjusted": 0.4570597110692764,
       "score": 16,
       "coverage": 5,
       "entry_score": 26,
@@ -5786,23 +5772,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5824,7 +5803,7 @@
       "max_drawdown_pct": -7.85,
       "pullback_pct": 4.48,
       "trend_pct": -1.5,
-      "risk_adjusted": 1.0068992751956989,
+      "risk_adjusted": 1.0068988131575944,
       "score": 80,
       "coverage": 5,
       "entry_score": 54,
@@ -5833,23 +5812,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5871,7 +5843,7 @@
       "max_drawdown_pct": -11.47,
       "pullback_pct": 7.55,
       "trend_pct": -1.75,
-      "risk_adjusted": 0.46322366063758363,
+      "risk_adjusted": 0.46322375087283085,
       "score": 32,
       "coverage": 5,
       "entry_score": 35,
@@ -5880,23 +5852,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5918,7 +5883,7 @@
       "max_drawdown_pct": -11.39,
       "pullback_pct": 7.44,
       "trend_pct": -1.66,
-      "risk_adjusted": 0.46646873804401984,
+      "risk_adjusted": 0.46646784536956143,
       "score": 66,
       "coverage": 5,
       "entry_score": 52,
@@ -5927,23 +5892,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -5965,7 +5923,7 @@
       "max_drawdown_pct": -11.61,
       "pullback_pct": 7.24,
       "trend_pct": -1.75,
-      "risk_adjusted": 0.45915594726312065,
+      "risk_adjusted": 0.45915579343329727,
       "score": 33,
       "coverage": 5,
       "entry_score": 34,
@@ -5974,23 +5932,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6012,7 +5963,7 @@
       "max_drawdown_pct": -19.67,
       "pullback_pct": 12.76,
       "trend_pct": -0.97,
-      "risk_adjusted": 0.35026053364258225,
+      "risk_adjusted": 0.3502605321291278,
       "score": 70,
       "coverage": 5,
       "entry_score": 66,
@@ -6052,7 +6003,7 @@
       "max_drawdown_pct": -19.9,
       "pullback_pct": 12.79,
       "trend_pct": -0.98,
-      "risk_adjusted": 0.3433151776214361,
+      "risk_adjusted": 0.3433151514623682,
       "score": 48,
       "coverage": 5,
       "entry_score": 55,
@@ -6092,7 +6043,7 @@
       "max_drawdown_pct": -18.3,
       "pullback_pct": 12.24,
       "trend_pct": -1.46,
-      "risk_adjusted": 0.02043197132103475,
+      "risk_adjusted": 0.020432401456307137,
       "score": 51,
       "coverage": 5,
       "entry_score": 54,
@@ -6132,7 +6083,7 @@
       "max_drawdown_pct": -17.33,
       "pullback_pct": 11.16,
       "trend_pct": -1.39,
-      "risk_adjusted": 0.05163000733284258,
+      "risk_adjusted": 0.05162998691238361,
       "score": 70,
       "coverage": 5,
       "entry_score": 62,
@@ -6172,7 +6123,7 @@
       "max_drawdown_pct": -21.26,
       "pullback_pct": 14.3,
       "trend_pct": -1.79,
-      "risk_adjusted": -0.259452794547555,
+      "risk_adjusted": -0.2594528008890186,
       "score": 8,
       "coverage": 5,
       "entry_score": 36,
@@ -6212,7 +6163,7 @@
       "max_drawdown_pct": -19.25,
       "pullback_pct": 12.69,
       "trend_pct": -1.25,
-      "risk_adjusted": 0.04320589041158403,
+      "risk_adjusted": 0.04320587859784326,
       "score": 53,
       "coverage": 5,
       "entry_score": 56,
@@ -6261,23 +6212,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6299,7 +6243,7 @@
       "max_drawdown_pct": -8.09,
       "pullback_pct": 5.29,
       "trend_pct": -1.42,
-      "risk_adjusted": 1.1955348537975374,
+      "risk_adjusted": 1.1955354599597512,
       "score": 68,
       "coverage": 5,
       "entry_score": 49,
@@ -6308,23 +6252,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6346,7 +6283,7 @@
       "max_drawdown_pct": -9.38,
       "pullback_pct": 8.18,
       "trend_pct": -3.58,
-      "risk_adjusted": 0.760127398346941,
+      "risk_adjusted": 0.7601265363238262,
       "score": 30,
       "coverage": 5,
       "entry_score": 30,
@@ -6355,23 +6292,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6393,7 +6323,7 @@
       "max_drawdown_pct": -8.45,
       "pullback_pct": 4.98,
       "trend_pct": -1.46,
-      "risk_adjusted": 1.7439544969113987,
+      "risk_adjusted": 1.7439553925080806,
       "score": 71,
       "coverage": 5,
       "entry_score": 50,
@@ -6402,23 +6332,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6440,7 +6363,7 @@
       "max_drawdown_pct": -15.01,
       "pullback_pct": 14.58,
       "trend_pct": -5.82,
-      "risk_adjusted": 0.5524784582118036,
+      "risk_adjusted": 0.5524785864646409,
       "score": 0,
       "coverage": 5,
       "entry_score": 24,
@@ -6449,23 +6372,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6487,7 +6403,7 @@
       "max_drawdown_pct": -8.03,
       "pullback_pct": 4.67,
       "trend_pct": -1.44,
-      "risk_adjusted": 2.386247058901182,
+      "risk_adjusted": 2.3862470255378025,
       "score": 62,
       "coverage": 5,
       "entry_score": 45,
@@ -6496,23 +6412,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6534,7 +6443,7 @@
       "max_drawdown_pct": -8.14,
       "pullback_pct": 4.92,
       "trend_pct": -0.97,
-      "risk_adjusted": 1.0807867711478076,
+      "risk_adjusted": 1.0807886859816356,
       "score": 40,
       "coverage": 5,
       "entry_score": 36,
@@ -6543,23 +6452,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6590,23 +6492,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6628,7 +6523,7 @@
       "max_drawdown_pct": -7.91,
       "pullback_pct": 4.65,
       "trend_pct": -1.36,
-      "risk_adjusted": 0.962157638487787,
+      "risk_adjusted": 0.962157208077995,
       "score": 34,
       "coverage": 5,
       "entry_score": 31,
@@ -6637,23 +6532,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6675,7 +6563,7 @@
       "max_drawdown_pct": -6.41,
       "pullback_pct": 2.93,
       "trend_pct": -0.49,
-      "risk_adjusted": 2.2691900268432197,
+      "risk_adjusted": 2.2691871540252295,
       "score": 64,
       "coverage": 5,
       "entry_score": 45,
@@ -6684,23 +6572,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6722,7 +6603,7 @@
       "max_drawdown_pct": -7.67,
       "pullback_pct": 4.79,
       "trend_pct": -2.1,
-      "risk_adjusted": 1.3023942878785248,
+      "risk_adjusted": 1.30239461925957,
       "score": 45,
       "coverage": 5,
       "entry_score": 35,
@@ -6731,23 +6612,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6769,7 +6643,7 @@
       "max_drawdown_pct": -6.93,
       "pullback_pct": 6.7,
       "trend_pct": -1.35,
-      "risk_adjusted": 0.5517942271983513,
+      "risk_adjusted": 0.5517956004688008,
       "score": 76,
       "coverage": 5,
       "entry_score": 56,
@@ -6778,23 +6652,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6816,7 +6683,7 @@
       "max_drawdown_pct": -16.24,
       "pullback_pct": 12.07,
       "trend_pct": -2.1,
-      "risk_adjusted": 0.2665942551556978,
+      "risk_adjusted": 0.2665942593036349,
       "score": 34,
       "coverage": 5,
       "entry_score": 44,
@@ -6825,23 +6692,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6863,7 +6723,7 @@
       "max_drawdown_pct": -9.85,
       "pullback_pct": 7.96,
       "trend_pct": -1.84,
-      "risk_adjusted": 0.46816626424828406,
+      "risk_adjusted": 0.46816761167707555,
       "score": 42,
       "coverage": 5,
       "entry_score": 40,
@@ -6872,23 +6732,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6910,7 +6763,7 @@
       "max_drawdown_pct": -13.98,
       "pullback_pct": 12.22,
       "trend_pct": -4.08,
-      "risk_adjusted": 0.49167757878199925,
+      "risk_adjusted": 0.49167744292448085,
       "score": 52,
       "coverage": 5,
       "entry_score": 48,
@@ -6919,23 +6772,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -6957,7 +6803,7 @@
       "max_drawdown_pct": -9.08,
       "pullback_pct": 8.33,
       "trend_pct": -3.38,
-      "risk_adjusted": 0.5046031495422797,
+      "risk_adjusted": 0.5046033902806584,
       "score": 64,
       "coverage": 5,
       "entry_score": 48,
@@ -6966,23 +6812,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7004,7 +6843,7 @@
       "max_drawdown_pct": -10.36,
       "pullback_pct": 8.56,
       "trend_pct": -2.85,
-      "risk_adjusted": 0.467260677381705,
+      "risk_adjusted": 0.46726179753129643,
       "score": 32,
       "coverage": 5,
       "entry_score": 34,
@@ -7013,23 +6852,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7051,7 +6883,7 @@
       "max_drawdown_pct": -26.23,
       "pullback_pct": 19.31,
       "trend_pct": -2.65,
-      "risk_adjusted": 0.4260212313669926,
+      "risk_adjusted": 0.4260213535733503,
       "score": 30,
       "coverage": 5,
       "entry_score": 46,
@@ -7076,7 +6908,7 @@
       "max_drawdown_pct": -18.65,
       "pullback_pct": 10.4,
       "trend_pct": -0.45,
-      "risk_adjusted": 1.8319054746918064,
+      "risk_adjusted": 1.8319061224442603,
       "score": 64,
       "coverage": 5,
       "entry_score": 60,
@@ -7084,6 +6916,13 @@
       "news": {
         "status": "context",
         "headlines": [
+          {
+            "title": "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?",
+            "url": "https://www.fool.com/investing/2027/01/01/oil-whipsawed-in-2026-is-it-time-to-buy-energy-stocks-for-2027/",
+            "published_at": "2027-01-01T11:22:02+00:00",
+            "risk": false,
+            "sentiment": "neutral"
+          },
           {
             "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
             "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html",
@@ -7102,13 +6941,6 @@
             "title": "Sector Update: Energy",
             "url": "https://finance.yahoo.com/energy/articles/sector-energy-175722273.html",
             "published_at": "2026-12-31T17:57:22+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
-            "url": "https://www.trefis.com/stock/xom/articles/637776/exxon-stock-at-159-america-s-oil-reserve-is-at-a-record-low-buy/2026-12-31",
-            "published_at": "2026-12-31T16:05:10+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7130,7 +6962,7 @@
       "max_drawdown_pct": -14.79,
       "pullback_pct": 7.26,
       "trend_pct": -2.4,
-      "risk_adjusted": 0.1162043697905449,
+      "risk_adjusted": 0.11620429774074227,
       "score": 40,
       "coverage": 5,
       "entry_score": 36,
@@ -7155,7 +6987,7 @@
       "max_drawdown_pct": -10.47,
       "pullback_pct": 5.27,
       "trend_pct": -1.45,
-      "risk_adjusted": 1.0368893227276847,
+      "risk_adjusted": 1.0368890950216463,
       "score": 70,
       "coverage": 5,
       "entry_score": 50,
@@ -7209,7 +7041,7 @@
       "max_drawdown_pct": -15.93,
       "pullback_pct": 11.32,
       "trend_pct": -0.63,
-      "risk_adjusted": 0.3970025760890034,
+      "risk_adjusted": 0.3970025200729597,
       "score": 44,
       "coverage": 5,
       "entry_score": 51,
@@ -7234,7 +7066,7 @@
       "max_drawdown_pct": -14.98,
       "pullback_pct": 6.18,
       "trend_pct": -0.59,
-      "risk_adjusted": -0.0642143937749602,
+      "risk_adjusted": -0.06421410134630649,
       "score": 36,
       "coverage": 5,
       "entry_score": 37,
@@ -7267,7 +7099,7 @@
       "max_drawdown_pct": -9.69,
       "pullback_pct": 5.18,
       "trend_pct": -2.34,
-      "risk_adjusted": 1.020439713493232,
+      "risk_adjusted": 1.0204407743897541,
       "score": 64,
       "coverage": 5,
       "entry_score": 45,
@@ -7292,7 +7124,7 @@
       "max_drawdown_pct": -16.05,
       "pullback_pct": 10.71,
       "trend_pct": -1.52,
-      "risk_adjusted": 0.17206195714337796,
+      "risk_adjusted": 0.17206204042080914,
       "score": 43,
       "coverage": 5,
       "entry_score": 47,
@@ -7317,7 +7149,7 @@
       "max_drawdown_pct": -12.38,
       "pullback_pct": 9.24,
       "trend_pct": -3.99,
-      "risk_adjusted": 0.5249880669826855,
+      "risk_adjusted": 0.5249877847722505,
       "score": 44,
       "coverage": 5,
       "entry_score": 38,
@@ -7350,7 +7182,7 @@
       "max_drawdown_pct": -11.08,
       "pullback_pct": 5.02,
       "trend_pct": -0.19,
-      "risk_adjusted": 0.7957910756365242,
+      "risk_adjusted": 0.795790931734423,
       "score": 76,
       "coverage": 5,
       "entry_score": 56,
@@ -7375,7 +7207,7 @@
       "max_drawdown_pct": -16.05,
       "pullback_pct": 5.13,
       "trend_pct": 5.29,
-      "risk_adjusted": -0.10810716747853145,
+      "risk_adjusted": -0.10810751708223951,
       "score": 40,
       "coverage": 5,
       "entry_score": 51,
@@ -7415,23 +7247,15 @@
       "max_drawdown_pct": -40.19,
       "pullback_pct": 35.56,
       "trend_pct": -7.98,
-      "risk_adjusted": 0.4049937900699845,
+      "risk_adjusted": 0.4049937870475828,
       "score": 39,
       "coverage": 5,
       "entry_score": 44,
       "qualified": false,
       "news": {
-        "status": "context",
-        "headlines": [
-          {
-            "title": "Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell?",
-            "url": "https://www.trefis.com/stock/mu/articles/639518/micron-stock-is-down-39-since-june-are-cheap-chinese-chips-a-reason-to-sell/2026-12-29",
-            "published_at": "2026-12-29T12:05:41+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          }
-        ],
-        "sentiment": "neutral",
+        "status": "no_recent_headlines",
+        "headlines": [],
+        "sentiment": "unavailable",
         "proxy": "SMH"
       }
     },
@@ -7448,7 +7272,7 @@
       "max_drawdown_pct": -43.44,
       "pullback_pct": 37.86,
       "trend_pct": -5.92,
-      "risk_adjusted": 0.6369763322699573,
+      "risk_adjusted": 0.6369762189475328,
       "score": 60,
       "coverage": 5,
       "entry_score": 55,
@@ -7593,7 +7417,7 @@
       "max_drawdown_pct": -14.58,
       "pullback_pct": 12.59,
       "trend_pct": -3.58,
-      "risk_adjusted": 0.2733340677429665,
+      "risk_adjusted": 0.2733340099105921,
       "score": 54,
       "coverage": 5,
       "entry_score": 51,
@@ -7602,23 +7426,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7640,7 +7457,7 @@
       "max_drawdown_pct": -13.57,
       "pullback_pct": 11.49,
       "trend_pct": -3.18,
-      "risk_adjusted": 0.2842491274876803,
+      "risk_adjusted": 0.28424908359405904,
       "score": 67,
       "coverage": 5,
       "entry_score": 56,
@@ -7649,23 +7466,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7696,23 +7506,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7734,7 +7537,7 @@
       "max_drawdown_pct": -14.56,
       "pullback_pct": 11.51,
       "trend_pct": -2.76,
-      "risk_adjusted": 0.29261612883662996,
+      "risk_adjusted": 0.29261557197377563,
       "score": 67,
       "coverage": 5,
       "entry_score": 57,
@@ -7743,23 +7546,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7781,7 +7577,7 @@
       "max_drawdown_pct": -11.64,
       "pullback_pct": 8.93,
       "trend_pct": -1.95,
-      "risk_adjusted": 0.31470176493854185,
+      "risk_adjusted": 0.3147021869570993,
       "score": 84,
       "coverage": 5,
       "entry_score": 63,
@@ -7790,23 +7586,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7837,23 +7626,16 @@
         "status": "context",
         "headlines": [
           {
-            "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-            "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-            "published_at": "2026-12-31T20:05:12+00:00",
+            "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+            "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+            "published_at": "2027-01-01T15:50:02+00:00",
             "risk": false,
             "sentiment": "neutral"
           },
           {
-            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-            "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-            "published_at": "2026-12-31T18:02:24+00:00",
-            "risk": false,
-            "sentiment": "neutral"
-          },
-          {
-            "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-            "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-            "published_at": "2026-12-31T15:02:57+00:00",
+            "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+            "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+            "published_at": "2027-01-01T15:12:44+00:00",
             "risk": false,
             "sentiment": "neutral"
           }
@@ -7875,7 +7657,7 @@
       "max_drawdown_pct": -0.01,
       "pullback_pct": 0.27,
       "trend_pct": -0.07,
-      "risk_adjusted": 7.600229933044478,
+      "risk_adjusted": 7.600246298292879,
       "score": 75,
       "coverage": 5,
       "entry_score": null,
@@ -7908,7 +7690,7 @@
       "max_drawdown_pct": -0.01,
       "pullback_pct": 0.32,
       "trend_pct": -0.11,
-      "risk_adjusted": 7.475606711960614,
+      "risk_adjusted": 7.475570784182617,
       "score": 64,
       "coverage": 5,
       "entry_score": null,
@@ -7941,7 +7723,7 @@
       "max_drawdown_pct": -0.91,
       "pullback_pct": 2.72,
       "trend_pct": -0.53,
-      "risk_adjusted": 0.8442750090266883,
+      "risk_adjusted": 0.8442792367419334,
       "score": 55,
       "coverage": 5,
       "entry_score": null,
@@ -7974,7 +7756,7 @@
       "max_drawdown_pct": -6.81,
       "pullback_pct": 8.54,
       "trend_pct": -1.61,
-      "risk_adjusted": -0.5485936519022252,
+      "risk_adjusted": -0.5485938328542658,
       "score": 28,
       "coverage": 5,
       "entry_score": null,
@@ -8007,7 +7789,7 @@
       "max_drawdown_pct": -12.47,
       "pullback_pct": 14.35,
       "trend_pct": -3.72,
-      "risk_adjusted": -0.6396486965822954,
+      "risk_adjusted": -0.6396519544365334,
       "score": 24,
       "coverage": 5,
       "entry_score": null,
@@ -8040,7 +7822,7 @@
       "max_drawdown_pct": -4.49,
       "pullback_pct": 6.74,
       "trend_pct": -1.36,
-      "risk_adjusted": -0.407959123330018,
+      "risk_adjusted": -0.40795605510832106,
       "score": 52,
       "coverage": 5,
       "entry_score": null,
@@ -8073,7 +7855,7 @@
       "max_drawdown_pct": -4.63,
       "pullback_pct": 6.86,
       "trend_pct": -1.42,
-      "risk_adjusted": -0.33866568565261707,
+      "risk_adjusted": -0.3386678597598634,
       "score": 54,
       "coverage": 5,
       "entry_score": null,
@@ -8106,7 +7888,7 @@
       "max_drawdown_pct": -4.56,
       "pullback_pct": 6.54,
       "trend_pct": -1.05,
-      "risk_adjusted": -0.46741202239057006,
+      "risk_adjusted": -0.4674100455767307,
       "score": 49,
       "coverage": 5,
       "entry_score": null,
@@ -8139,7 +7921,7 @@
       "max_drawdown_pct": -3.95,
       "pullback_pct": 7.53,
       "trend_pct": -1.59,
-      "risk_adjusted": -0.47676282461857916,
+      "risk_adjusted": -0.4767611235953743,
       "score": 50,
       "coverage": 5,
       "entry_score": null,
@@ -8172,7 +7954,7 @@
       "max_drawdown_pct": -6.01,
       "pullback_pct": 9.09,
       "trend_pct": -1.9,
-      "risk_adjusted": -0.5742092437515658,
+      "risk_adjusted": -0.5742085846073405,
       "score": 38,
       "coverage": 5,
       "entry_score": null,
@@ -8205,7 +7987,7 @@
       "max_drawdown_pct": -3.04,
       "pullback_pct": 6.9,
       "trend_pct": -1.37,
-      "risk_adjusted": -0.10946615016319089,
+      "risk_adjusted": -0.10946888845032102,
       "score": 63,
       "coverage": 5,
       "entry_score": null,
