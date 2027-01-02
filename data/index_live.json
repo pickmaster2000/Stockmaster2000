@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:35:22.284826+00:00",
+  "updated_at": "2027-01-02T01:43:07.059130+00:00",
   "source": "Yahoo Finance via yfinance; unofficial, delayed quotes",
   "indices": [
     {
@@ -33,7 +33,7 @@
     {
       "name": "RSP (Equal Weight S&P 500)",
       "ticker": "RSP",
-      "price": 213.34,
+      "price": 213.35,
       "as_of": "2026-12-31T20:55:00+00:00",
       "session_date": "2026-12-31"
     },
